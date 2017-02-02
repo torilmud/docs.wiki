@@ -124,3 +124,15 @@ Let's breakdown all of the power settings and their possible values.
 * `type`: Valid power types are: `Spell` and `Melee`. More types will be added in the future, but for now if it's not cast as a spell, just use melee.
 * `attack`: This defines what target stat the power is trying to overcome to hit the target. Valid attack types are: `Armor`, `Strength`, `Dexterity`, `Constitution`, `Agility`, `Wisdom`, `Intelligence`, `Charisma`, `Auto`.  Use `Auto` for powers that you want to hit automatically.
 * `activate`: Cast time for spells only, zero for everything else. The time is in _pulses_, which are 1/4 of a second.
+* `recharge`: How long this power takes to recharge. The time is in _pulses_, and you can leave this as zero or omit it altogether for powers that do not have a recharge.
+* `restricts`: Restrictions that determine how the power can be used. This is an _array_ that takes as many values as needed. [Add link to full list]
+* `targets`: Determines the valid targets for this power. This tells the game whether this power is targetted at characters, objects, rooms, etc, as well as where they have to be in relation to the user. [Link to full list]
+* `stack`: Can this power be stacked? This is also evaluated at the effect level. Defaults to _0_ (or false.)
+* `component`: The object vnum of a component required to use this power. The component will be consumed upon use.
+* `implement`: An array that specifies what weapons, shields, etc need to be present in order to use this power. For instance, the bash power requires a shield implement. [Link to full list]
+* `conflicts`: An array of power names that this power conflicts with. If any of those powers are present on the target, the power will not work.
+* `hitMods`: Modifiers to the hit chances for this power. [Link to full list]
+* `inherit`: If a power name is specified here, this power will inheret all effects and settings from that power. Anything set in the current power will override the inherited values.
+* `replace`: If a power name is specified here, this power will **replace** that users power. This can be used to create custom spells or melee attacks, such as an `icy bash`.
+
+
