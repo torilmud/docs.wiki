@@ -115,6 +115,9 @@ These top-level attributes define what type of power this is, how it is invoked,
 
 Powers can contain up to 50 effects, though most have much fewer than that. Each effect defines something that this power does and the fields it must contain vary depending on what type of effect it is. In this case, we have one _damage_ effect defined. We can see that this power does 10d10 electricity damage to a single target and has accompanying damage and death messages. When a power is invoked, **each effect will be executed in the order they are defined**.
 
+## More examples
+
+See [the examples page](URL_to_wiki/Powers:-Examples) for a list of common powers to use as a starting place.
 
 ## Power settings
 
