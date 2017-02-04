@@ -117,7 +117,7 @@ Powers can contain up to 50 effects, though most have much fewer than that. Each
 
 ## More examples
 
-See [the examples page](URL_to_wiki/Powers:-Examples) for a list of common powers to use as a starting place.
+See [the examples page](https://github.com/torilmud/docs/wiki/Powers:-Examples) for a list of common powers to use as a starting place.
 
 ## Power settings
 
@@ -187,5 +187,5 @@ Effects have many possible fields, and each effect type requires different field
 * `raceAllowTarget`: A race pattern array specifying races that _can be targeted_ with this effect. [Link to race patterns section]
 * `effectMods`: An array of effect modifier objects that consist of a `name`, `value` and `target`. These are used to modify saving throws, modifiers, and durations. [link to effect mod section]
 * `saveData`: A saving throw object that consists of a `saveType`, `saveChance` and `saveMod`. [Link to saving throws section]
-* `timerData`: A timer object that consists of `timerDureation`, `timerCycles`, and `timerOptions`. [Link to timers section]
+* `timerData`: A timer object that consists of `timerDuration`, `timerCycles`, and `timerOptions`. [Link to timers section]
 * `messages`: Messages object that controls how this effect is communicated. [Link to messages section]
