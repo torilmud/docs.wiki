@@ -570,6 +570,243 @@ The following are examples of powers used in the game. Feel free to copy and pas
       ]
     }
 
+## Holy Word
+
+    {
+      "_id": "51d98a05a684bb0a62000002",
+      "name": "Holy Word",
+      "alias": "hw",
+      "type": "Spell",
+      "source": "Divine",
+      "attack": "Auto",
+      "stack": 1,
+      "inputType": 1,
+      "skill": "spellcast invocation",
+      "restricts": [
+        "Autofire",
+        "Garrote",
+        "Standing",
+        "Can Speak",
+        "Good",
+        "Target Evil"
+      ],
+      "targets": [
+        "Self",
+        "Offense",
+        "Character in room"
+      ],
+      "triggers": [
+        "None"
+      ],
+      "effects": [
+        {
+          "type": "Death",
+          "radius": "Huge",
+          "targets": [
+            "Character in room"
+          ],
+          "restricts": [
+            {
+              "name": "Level Percent",
+              "value": 33
+            }
+          ]
+        },
+        {
+          "type": "Condition",
+          "radius": "Huge",
+          "condition": "Stun",
+          "duration": 16,
+          "targets": [
+            "Character in room"
+          ],
+          "effectMods": [
+            {
+              "name": "Random Multiplier Max",
+              "value": 2,
+              "target": "Duration"
+            },
+            {
+              "name": "Random Multiplier Min",
+              "value": 1,
+              "target": "Duration"
+            }
+          ],
+          "savingThrow": {
+            "saveType": "constitution",
+            "saveMod": 100
+          }
+        },
+        {
+          "type": "Damage",
+          "radius": "Huge",
+          "damageType": "good",
+          "offensiveLevel": 13,
+          "targets": [
+            "Character in room"
+          ],
+          "savingThrow": {
+            "saveType": "spell",
+            "saveMod": 50
+          },
+          "messages": {
+            "death": {
+              "actor": "$N &+Wdies instantly from the power of your &+Yholy &+Wword.&N",
+              "target": "&+WYou hear a &+Yword&+W of &+Ypower&+W, and die instantly.&N",
+              "room": "$N &N&+Whears $n&+W's &+Yword&+W of &+Ypower&+W, and nothing more.&N"
+            },
+            "hit": {
+              "actor": "&+WYou send &N$N&N&+W reeling with your &+Yword&N&+W of &+Ypower&+W.&N",
+              "target": "&+WYou are sent reeling by $n&+W's &+Yholy&+W word.&N",
+              "room": "$n &+Wsends &N$N&N&+W reeling with a &+Yholy &+Wword.&N"
+            }
+          }
+        },
+        {
+          "type": "Status",
+          "radius": "Huge",
+          "duration": 240,
+          "statusFlags": [
+            "major paralysis"
+          ],
+          "targets": [
+            "Character in room"
+          ],
+          "restricts": [
+            {
+              "name": "Level Percent",
+              "value": 50
+            }
+          ],
+          "effectMods": [
+            {
+              "name": "Specialize",
+              "value": 100,
+              "target": "Duration"
+            }
+          ],
+          "savingThrow": {
+            "saveType": "paralysis",
+            "saveMod": 100
+          },
+          "messages": {
+            "hit": {
+              "actor": "$N #+Mceases to move.. still and lifeless.",
+              "target": "#+LYour body becomes like stone as the paralyzation takes effect.",
+              "room": "$N #+Mceases to move.. still and lifeless."
+            }
+          }
+        },
+        {
+          "type": "Status",
+          "radius": "Huge",
+          "duration": 480,
+          "statusFlags": [
+            "blind"
+          ],
+          "targets": [
+            "Character in room"
+          ],
+          "restricts": [
+            {
+              "name": "Level Percent",
+              "value": 50
+            }
+          ],
+          "effectMods": [
+            {
+              "name": "Specialize",
+              "value": 100,
+              "target": "Duration"
+            }
+          ],
+          "savingThrow": {
+            "saveType": "spell",
+            "saveMod": 100
+          },
+          "messages": {
+            "hit": {
+              "actor": "$N &N&+Lseems to be blinded!&N",
+              "target": "&+LYou have been blinded!&N",
+              "room": "$N &N&+Lseems to be blinded!&N"
+            }
+          }
+        },
+        {
+          "type": "Status",
+          "radius": "Huge",
+          "chance": 25,
+          "duration": 240,
+          "statusFlags": [
+            "major paralysis"
+          ],
+          "targets": [
+            "Character in room"
+          ],
+          "restricts": [
+            {
+              "name": "Level Difference",
+              "value": -10
+            }
+          ],
+          "effectMods": [
+            {
+              "name": "Specialize",
+              "value": 100,
+              "target": "Duration"
+            }
+          ],
+          "savingThrow": {
+            "saveType": "paralysis",
+            "saveMod": 100
+          },
+          "messages": {
+            "hit": {
+              "actor": "$N #+Mceases to move.. still and lifeless. -10 level",
+              "target": "#+LYour body becomes like stone as the paralyzation takes effect.",
+              "room": "$N #+Mceases to move.. still and lifeless."
+            }
+          }
+        },
+        {
+          "type": "Condition",
+          "radius": "Huge",
+          "condition": "Blind",
+          "chance": 25,
+          "duration": 480,
+          "statusFlags": [
+            "blind"
+          ],
+          "targets": [
+            "Character in room"
+          ],
+          "restricts": [
+            {
+              "name": "Level Difference",
+              "value": -10
+            }
+          ],
+          "effectMods": [
+            {
+              "name": "Specialize",
+              "value": 100,
+              "target": "Duration"
+            }
+          ],
+          "savingThrow": {
+            "saveType": "spell",
+            "saveMod": 100
+          },
+          "messages": {
+            "hit": {
+              "actor": "$N &N&+Lseems to be blinded!&N - 10 level",
+              "target": "&+LYou have been blinded!&N",
+              "room": "$N &N&+Lseems to be blinded!&N"
+            }
+          }
+        }
+      ]
+    }
 ## Inferno
 
       {
