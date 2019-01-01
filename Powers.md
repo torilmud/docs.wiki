@@ -128,11 +128,11 @@ Let's breakdown all of the power settings and their possible values.
 * `attack`: This defines what target stat the power is trying to overcome to hit the target. Valid attack types are: `Armor`, `Strength`, `Dexterity`, `Constitution`, `Agility`, `Wisdom`, `Intelligence`, `Charisma`, `Auto`.  Use `Auto` for powers that you want to hit automatically.
 * `activate`: Cast time for spells only, zero for everything else. The time is in _pulses_, which are 1/4 of a second.
 * `recharge`: How long this power takes to recharge. The time is in _pulses_, and you can leave this as zero or omit it altogether for powers that do not have a recharge.
-* `restricts`: Restrictions that determine how the power can be used. This is an _array_ that takes as many values as needed. [Add link to full list]
-* `targets`: Determines the valid targets for this power. This tells the game whether this power is targeted at characters, objects, rooms, etc, as well as where they have to be in relation to the user. [Link to full list]
+* `restricts`: Restrictions that determine how the power can be used. This is an _array_ that takes as many values as needed. [Link to full list](https://github.com/torilmud/docs/wiki/Powers-Restricts)
+* `targets`: Determines the valid targets for this power. This tells the game whether this power is targeted at characters, objects, rooms, etc, as well as where they have to be in relation to the user. [Link to full list](https://github.com/torilmud/docs/wiki/Powers-Targets)
 * `stack`: Can this power be stacked? This is also evaluated at the effect level. Defaults to _0_ (or false.)
 * `component`: The object vnum of a component required to use this power. The component will be consumed upon use.
-* `implement`: An array that specifies what weapons, shields, etc need to be present in order to use this power. For instance, the bash power requires a shield implement. [Link to full list]
+* `implement`: An array that specifies what weapons, shields, etc need to be present in order to use this power. For instance, the bash power requires a shield implement. [Link to full list](https://github.com/torilmud/docs/wiki/Powers-Implement)
 * `conflicts`: An array of power names that this power conflicts with. If any of those powers are present on the target, the power will not work.
 * `hitMods`: Modifiers to the hit chances for this power. This is an array of modifier objects, which have a _name_ and a _value_. [Link to full list]
 * `inherit`: If a power name is specified here, this power will inherit all effects and settings from that power. Anything set in the current power will override the inherited values.
@@ -148,7 +148,7 @@ Let's breakdown all of the power settings and their possible values.
 
 Effects have many possible fields, and each effect type requires different fields. We'll go over the possible fields here and define which ones are required for each type in the following section.
 
-* `type`: What this effect does. Damage, healing, teleportation, etc. [Link to full list]
+* `type`: What this effect does. Damage, healing, teleportation, etc. [Link to full list](https://github.com/torilmud/docs/wiki/Powers-Effect-Type)
 * `radius`: If this is set, the power will affect multiple targets. The number of targets are determined by the size of radius, which can be `Small`, `Medium`, `Large`, `Huge` or `All`.
 * `disperse`: Affects how damage is dispersed throughout a radius' targets. Possible values are `Full`, `Focal`, `Wave`, `Spread`, and `Splash`.
 * `condition`: The condition type to be used by this effect. [Link to conditions](https://github.com/torilmud/docs/wiki/Powers-condition)
@@ -175,10 +175,10 @@ Effects have many possible fields, and each effect type requires different field
 * `location`: The object apply location to be used by this effect. [Link to applys]
 * `statusSublocations`: The object apply sublocation to be used by this effect. [Link to sublocations]
 * `roomFlags`: Room flags to be used by this effect. [Link to room flags]
-* `targets`: Target type array for this effect. **Note**: Effects have to have their target values set, it isn't enough to set them on the power only. This is how an effect knows who it is supposed to hit. [Link to power targets]
+* `targets`: Target type array for this effect. **Note**: Effects have to have their target values set, it isn't enough to set them on the power only. This is how an effect knows who it is supposed to hit. [Link to power targets](https://github.com/torilmud/docs/wiki/Powers-Targets)
 * `implements`: The implement list for this effect. This tells the effect which implements are required for it, event though the power may have other effects that have different requirements.
 * `effectOptions`: Various options for effects. Some are universal, others are used only by specific effects. [Link to effect options]
-* `triggers`: Trigger types for advanced powers. [Link to trigger types]
+* `triggers`: Trigger types for advanced powers. [Link to trigger types](https://github.com/torilmud/docs/wiki/Powers-Triggers)
 * `restricts`: Restriction values for this effect. Like targeting and implements, restricts are evaluated individually for each effect, though the power's restrictions are checked first. An effect has to pass both the power and its own restricts in order to fire.
 * `values`: Array of 8 integers used by various effect types.
 * `raceRestrict`: A race pattern array specifying races that _can not_ use this effect. [Link to race patterns section]
