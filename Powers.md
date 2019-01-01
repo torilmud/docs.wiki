@@ -151,9 +151,9 @@ Effects have many possible fields, and each effect type requires different field
 * `type`: What this effect does. Damage, healing, teleportation, etc. [Link to full list]
 * `radius`: If this is set, the power will affect multiple targets. The number of targets are determined by the size of radius, which can be `Small`, `Medium`, `Large`, `Huge` or `All`.
 * `disperse`: Affects how damage is dispersed throughout a radius' targets. Possible values are `Full`, `Focal`, `Wave`, `Spread`, and `Splash`.
-* `condition`: The condition type to be used by this effect. [Link to conditions]
+* `condition`: The condition type to be used by this effect. [Link to conditions](https://github.com/torilmud/docs/wiki/Powers-condition)
 
-* `damageType`: The damage type for this effect. [Link to damage types]
+* `damageType`: The damage type for this effect. [Link to damage types](https://github.com/torilmud/docs/wiki/Powers-damageType)
 * `template`: The racial template to be used for this effect.
 * `power`: The power name to be targetted by this effect. (Not the name of the power being used.)
 * `stack`: Does this effect stack? Defaults to `0`. Putting a `1` here will make this *effect* stack. It does not affect any other effects used in this power.
