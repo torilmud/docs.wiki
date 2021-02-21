@@ -152,7 +152,3 @@ Distros are a simple collection of rooms used to distribute NPCS and items rando
 * **vnumStart**: The start of a range of vnums to add to the distro. Optional.
 * **vnumEnd**: The end of a range of vnums to add to the distro. Required if **vnumStart** is used.
 * **excludedVnums**: An array of rooms to exclude from the distro. This is only needed to exclude vnums that would otherwise be added due to the vnum ranges. In the example above, we added 98344 through 98366, but excluded 98366 even though it was in that range. This is handy because ranges of vnums aren't always dependable.
-
-### Loot Tables
-
-See: [Zone Docs - Loot Tables](https://github.com/torilmud/torilmud/wiki/Zone-Config---Loot-Tables)
