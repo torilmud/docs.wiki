@@ -149,7 +149,7 @@ This field is used in most zone commands and triggers to define a subset of room
 * **vnumStart**: Used with _vnum_end_ to create a range of vnums to choose from at random.
 * **vnumEnd**: Used with _vnum_start_ to create a range of vnums to choose from at random.
 * **sector**: A sector name to restrict the load to. Used with the vnum range fields.
-* **subzone**: A subzone number to restrict the load to. Used with the vnum range fields.
+* **subzone**: A subzone name to restrict the load to. Used with the vnum range fields.
 * **distro**: The name of a distro to use for loading. Defined in the template config file.
 
 ```
@@ -157,11 +157,11 @@ This field is used in most zone commands and triggers to define a subset of room
   "vnumStart": 98300,
   "vnumEnd": 98399,
   "sector": "desert",
-  "subzone": 5
+  "subzone": desert
 }
 ```
 
-In the following example, we load 8 burly sailors from the same command, specifying where and how many to laod in the loadRooms array:
+In the following example, we load 8 burly sailors from the same command, specifying where and how many to load in the loadRooms array:
 
 ```
   {
