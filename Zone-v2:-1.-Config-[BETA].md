@@ -116,6 +116,7 @@ Subzones are collections of rooms within a zone that are grouped together. You c
 ```
 "subzones": [
     {
+      "id": 1,
       "name": "Pirate Ship",
       "vnums": [98375],
       "vnumStart": 98344,
@@ -125,7 +126,7 @@ Subzones are collections of rooms within a zone that are grouped together. You c
     }
 ]
 ```
-
+* **id**: Id of the subzone. Required.
 * **name**: The name of the subzone. This will be used when loading NPCs/items randomly into the subzone.
 * **vnums**: An array of room numbers belonging to the subzone. Optional
 * **vnumStart**: The start of a range of vnums to add to the subzone. Optional.
@@ -134,7 +135,7 @@ Subzones are collections of rooms within a zone that are grouped together. You c
 
 ### Distros
 
-Distros are a simple collection of rooms used to distribute NPCS and items randomly to an area in your zone. Rooms can belong to an infinite number of distros. They look similar to subzones:
+Distros are a simple collection of rooms used to distribute NPCs and items randomly to an area in your zone. Rooms can belong to an infinite number of distros. They look similar to subzones:
 
 ```
 "distros": [
