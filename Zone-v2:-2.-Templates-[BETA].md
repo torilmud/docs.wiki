@@ -31,7 +31,7 @@ A template file consists of a name, a list of commands, and a list of triggers.
       "quantity": 10,
       "resetTime": 15,
       "equipment": [98310, 98309, 98311],
-      "weapon": [98335, 98336, 98337],
+      "weapons": [98335, 98336, 98337],
       "room": 21
     },
     {
