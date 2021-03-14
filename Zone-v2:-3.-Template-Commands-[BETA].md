@@ -11,7 +11,7 @@ Loads one or more NPCs in the zone.
 * **quantity** (optional): The number of NPCs to load. Defaults to 1.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 * **equipment** (optional): An array of item vnums to load on the NPC. These will be automatically worn in the best slots.
-* **weapon** (optional): An array of weapon vnums. At load time, one of the weapons will be selected at random for the NPC.
+* **weapons** (optional): An array of weapon vnums. At load time, one of the weapons will be selected at random for the NPC.
 * **flags** (optional): The standard flags field. Any NPC flags set here will be set on the NPC at load time.
 * **leaders** (optional): An array of NPC vnums. This NPC will automatically follow any of those NPCs in the room when loaded.
 * **followers** (optional): An array of NPC vnums. The listed NPCs will automatically follow the NPC loaded by this command in the room upon loading.
@@ -41,7 +41,7 @@ vnums, with some standard gear, a random weapon, and the aggressive flag:
   },
   "resetTime": 5,
   "equipment": [98310, 98309, 98311],
-  "weapon": [98335, 98336, 98337],
+  "weapons": [98335, 98336, 98337],
   "flags": {
     "npc": ["aggressive"]
   }
