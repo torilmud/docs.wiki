@@ -177,7 +177,7 @@ The following will trigger whenever a PC dies in a room set to subzone 2.
     }
 ```
 
-## Trigger: PC Power
+## Trigger: PC Use Power
 
 Trigger off of a PC using a specific power anywhere in the zone or in a room matching the filter.
 
@@ -187,7 +187,7 @@ This example will trigger whenever a PC uses the power Ice Storm in a room betwe
 
 ```
 {
-      "trigger": "PC Power",
+      "trigger": "PC Use Power",
       "name": "Ice Storm",
       "roomFilter": {
         "vnumStart": 98325,
