@@ -1,4 +1,4 @@
-[Home](https://github.com/torilmud/torilmud/wiki)
+[Home](https://github.com/torilmud/docs/wiki)
 
 <details><summary>[[Area Docs|Area-Docs]]</summary>
 <p>
