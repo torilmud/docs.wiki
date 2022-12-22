@@ -35,18 +35,18 @@
 <details><summary>Zone Squads</summary>
 <p>
 
-* [Zone Squads](Zone---Squads)
-  * [Example](Zone---Squads#the-squad-file)
-  * [Fields](Zone---Squads#fields)
-    * [Squad Options](Zone---Squads#squad-options)
-  * [Ranks](Zone---Squads#ranks)
-  * [Squad Sizes](Zone---Squads#squad-sizes)
-  * [Squad Formation](Zone---Squads#squad-formation)
+* [Zone Squads](Zone-Squads)
+  * [Example](Zone-Squads#the-squad-file)
+  * [Fields](Zone-Squads#fields)
+    * [Squad Options](Zone-Squads#squad-options)
+  * [Ranks](Zone-Squads#ranks)
+  * [Squad Sizes](Zone-Squads#squad-sizes)
+  * [Squad Formation](Zone-Squads#squad-formation)
   * [Load Squad (New)](Zone-Template-Commands#command-load-squad)
   * [Resize Squad (New)](Zone-Template-Commands#command-resize-squad)
   * [Remove Squad (New)](Zone-Template-Commands#command-remove-squad)
-  * [.zon File Commands (Old)](Zone---Squads#zone-commands)
-  * [Squad Refresh and Zone Resets](Zone---Squads#squad-refresh-and-zone-resets)
+  * [.zon File Commands (Old)](Zone-Squads#zone-commands)
+  * [Squad Refresh and Zone Resets](Zone-Squads#squad-refresh-and-zone-resets)
 
 </p>
 </details>
