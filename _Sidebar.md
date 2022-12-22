@@ -81,17 +81,17 @@
 <details><summary>[[Zone Commands|Zone-Template-Commands]]</summary>
 <p>
 
-  * [Load NPC](Zone-Template-Commands#command-load-npc)
-  * [Remove NPC](Zone-Template-Commands#command-remove-npc)
-  * [Load Item](Zone-Template-Commands#command-load-item)
-  * [Remove Item](Zone-Template-Commands#command-remove-item)
-  * [Load Squad](Zone-Template-Commands#command-load-squad)
-  * [Resize Squad](Zone-Template-Commands#command-resize-squad)
-  * [Remove Squad](Zone-Template-Commands#command-remove-squad)
-  * [Set Exit](Zone-Template-Commands#command-set-exit)
-  * [Apply Template](Zone-Template-Commands#command-apply-template)
-  * [Remove Template](Zone-Template-Commands#command-remove-template)
-  * [Message](Zone-Template-Commands#command-message)
+ * [Load NPC](Zone-Template-Commands#command-load-npc)
+ * [Remove NPC](Zone-Template-Commands#command-remove-npc)
+ * [Load Item](Zone-Template-Commands#command-load-item)
+ * [Remove Item](Zone-Template-Commands#command-remove-item)
+ * [Load Squad](Zone-Template-Commands#command-load-squad)
+ * [Resize Squad](Zone-Template-Commands#command-resize-squad)
+ * [Remove Squad](Zone-Template-Commands#command-remove-squad)
+ * [Set Exit](Zone-Template-Commands#command-set-exit)
+ * [Apply Template](Zone-Template-Commands#command-apply-template)
+ * [Remove Template](Zone-Template-Commands#command-remove-template)
+ * [Message](Zone-Template-Commands#command-message)
 
 </p>
 </details>
@@ -99,20 +99,20 @@
 <details><summary>[[Zone Triggers|Zone-Template-Triggers]]</summary>
 <p>
 
-  * [Example](Zone-Template-Triggers#example)
-  * [Fields](Zone-Template-Triggers#trigger-fields)
-  * [NPC Death](Zone-Template-Triggers#trigger-npc-death)
-  * [NPC Clear](Zone-Template-Triggers#trigger-npc-clear)
-  * [NPC Health](Zone-Template-Triggers#trigger-npc-health)
-  * [Squad Death](Zone-Template-Triggers#trigger-squad-death)
-  * [Squad Clear](Zone-Template-Triggers#trigger-squad-clear)
-  * [Room Clear](Zone-Template-Triggers#trigger-room-clear)
-  * [PC Death](Zone-Template-Triggers#trigger-pc-death)
-  * [PC Use Power](Zone-Template-Triggers#trigger-pc-use-power)
-  * [PC Enter Room](Zone-Template-Triggers#trigger-pc-enter-room)
-  * [Take Item](Zone-Template-Triggers#trigger-take-item)
-  * [Drop Item](Zone-Template-Triggers#trigger-drop-item)
-  * [Exit Change](Zone-Template-Triggers#trigger-exit-change)
+ * [Example](Zone-Template-Triggers#example)
+ * [Fields](Zone-Template-Triggers#trigger-fields)
+ * [NPC Death](Zone-Template-Triggers#trigger-npc-death)
+ * [NPC Clear](Zone-Template-Triggers#trigger-npc-clear)
+ * [NPC Health](Zone-Template-Triggers#trigger-npc-health)
+ * [Squad Death](Zone-Template-Triggers#trigger-squad-death)
+ * [Squad Clear](Zone-Template-Triggers#trigger-squad-clear)
+ * [Room Clear](Zone-Template-Triggers#trigger-room-clear)
+ * [PC Death](Zone-Template-Triggers#trigger-pc-death)
+ * [PC Use Power](Zone-Template-Triggers#trigger-pc-use-power)
+ * [PC Enter Room](Zone-Template-Triggers#trigger-pc-enter-room)
+ * [Take Item](Zone-Template-Triggers#trigger-take-item)
+ * [Drop Item](Zone-Template-Triggers#trigger-drop-item)
+ * [Exit Change](Zone-Template-Triggers#trigger-exit-change)
 
 </p>
 </details>
