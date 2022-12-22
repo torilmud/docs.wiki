@@ -32,7 +32,7 @@
 </p>
 </details>
 
-<details><summary>Zone Squads</summary>
+<details><summary>[[Zone Squads|Zone-Squads]]</summary>
 <p>
 
 * [Zone Squads](Zone-Squads)
