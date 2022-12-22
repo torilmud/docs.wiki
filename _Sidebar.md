@@ -126,12 +126,12 @@
 <p>
 
 * [Damage Type](Powers-Damage-Type)
-* [Effect Type](Powers:-Effect-Type)
-* [Examples](Powers:-Examples)
-* [Implement](Powers:-Implement)
-* [Restricts](Powers:-Restricts)
-* [Targets](Powers:-Targets)
-* [Triggers](Powers:-Triggers)
+* [Effect Type](Powers-Effect-Type)
+* [Examples](Powers-Examples)
+* [Implement](Powers-Implement)
+* [Restricts](Powers-Restricts)
+* [Targets](Powers-Targets)
+* [Triggers](Powers-Triggers)
 
 </p>
 </details>
