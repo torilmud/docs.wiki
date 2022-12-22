@@ -61,6 +61,8 @@
   * [templateLoadSingle](Zone-Config#templateloadsingle)
 * [Subzones](Zone-Config#subzones)
 * [Distros](Zone-Config#distros)
+* [Havenport Example .config](Example-.config)
+
 
 </p>
 </details>
@@ -74,6 +76,7 @@
     * [Load Rooms](Zone-Templates#load-rooms)
     * [Flags](Zone-Templates#flags)
     * [Template Load](Zone-Templates#template-load)
+* [Havenport Example .tpl](Example-.tpl)
 
 </p>
 </details>
