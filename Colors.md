@@ -5,8 +5,8 @@
 Toril supports three color terminal types:
 
 * True color (16 million colors)
-* Xterm-256 (256 colors)
-* ANSI (16 colors)
+* [[Xterm-256 (256 colors)|ANSI#extended-ansi-colors-256-colors]]
+* [[ANSI (16 colors)|ANSI#basic-ansi-colors-16-colors]]
 
 The MUD will handle downgrading colors for players using older clients. In general, you should design with the full color options available
 in True color, but check to make sure that they still look good on less capable clients. To verify colors in all terminal types, use the `color <msg>` command.
@@ -475,7 +475,46 @@ Palettes allow you to design a custom color scheme in a `.zon` file, and then re
 colors as variables in a text string. This makes it very easy to change colors throughout
 an entire zone.
 
-#### .zon syntax
+#### .config (new) syntax
+
+Add the palette section anywhere after the required fields in the zone's `.config` file.
+
+```
+{
+  "name": "God Rooms",
+  "id": 0,
+  "climate": "arid",
+  "filename": "god_rooms",
+  "resetTime": 5,
+  "resetMode": "always",
+  "lastRoom": 99,
+  "flags" : [
+    "no teleport"
+  ],
+  "templateLoadList": [
+    {
+      "name": "standard",
+      "mode": "overlay"
+    }
+  ],
+  "palette": [
+    {
+      "name": "$main",
+      "value": "#6699cc"
+    },
+    {
+      "name": "$base",
+      "value": "#6699cc"
+    },
+    {
+      "name": "$alt",
+      "value": "wheat"
+    }
+  ]
+}
+```
+
+#### .zon (old) syntax
 
 Add a palette section to a `.zon` file at the top, just below the numbers and above the
 zon commands.
