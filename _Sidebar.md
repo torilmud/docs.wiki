@@ -57,8 +57,8 @@
  * [Example](Zone-Config#example)
  * [Fields](Zone-Config#fields)
  * [Template Loads](Zone-Config#template-loads)
-  * [templateLoadList](Zone-Config#templateloadlist)
-  * [templateLoadSingle](Zone-Config#templateloadsingle)
+   * [templateLoadList](Zone-Config#templateloadlist)
+   * [templateLoadSingle](Zone-Config#templateloadsingle)
  * [Subzones](Zone-Config#subzones)
  * [Distros](Zone-Config#distros)
 
