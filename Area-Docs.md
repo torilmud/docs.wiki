@@ -27,7 +27,7 @@ These files are optional, but it is highly encouraged to add them to an area to 
 
 | Area Files | | | |
 | :--- | :--- | :--- | :--- |
-| [[Config File (New)\|Zone-Config)]] | [[Wld File\|Wld-File]] | [[Mob File\|Mob-File]] | [[Obj File\|Obj-File]] |
+| [[Config File (New)\|Zone-Config]] | [[Wld File\|Wld-File]] | [[Mob File\|Mob-File]] | [[Obj File\|Obj-File]] |
 | [[Shp File\|Shp-File]] | [[Qst File\|Qst-File]] | [[Soc File\|Soc-File]] | [[Pow File\|Pow-File]] |
 | [[Zon File (old)\|Zon-File]] | | |
 
