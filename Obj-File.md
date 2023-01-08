@@ -288,7 +288,7 @@ Ranged weapons such as bows, crossbows, thrown weapons, and flung weapons.
 * **Value[0]** -
 * **Value[1]** Number of die
 * **Value[2]** Damage per die.
-* **Value[3]** Message type (see fight.c--to be clarified in future)
+* **Value[3]** Message type (see value[3] for weapons above.)
 * **Value[4]** Speed factor delay of firing per missile. (Round delay per shot for reloading. 0 = no delay like in normal bows.)
 * **Value[5]** Max number of missiles weapon fires per round.
 * **Value[6]** Durability of Thrown weapon/Bowstring. (1-10 1=worst, 10=best)
