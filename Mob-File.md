@@ -21,7 +21,6 @@ The mob file contains all the information on NPCs in an area.
 | [[TEMPLATE:\|Templates]] (Optional templates line.) | TEMPLATE: incorporeal, feral, Size+1 |
 | [[FLAGS:\|Mob-Act]] name, name | FLAGS: archer, aggressive, sentinel |
 | EQUIPMENT: vnum, vnum | EQUIPMENT: 41209, 91237 |
-| EQUIP: vnum, vnum | EQUIP: 41209, 91237 |
 | [[AFFECTS:\|Affect-Flags#full-affect-flag-list]] name, name | AFFECTS: sneak, hide, fireshield |
 
 
@@ -30,7 +29,6 @@ The mob file contains all the information on NPCs in an area.
 * **Last line:** The mob file must have a blank line at the end.
 * **Dev Features**:
   * **EQUIPMENT:** This line will automatically equip the item vnums you list in this field, regardless of maxload. Any time the mob loads, it will load whatever you set here. 
-  * **EQUIP:** Works exactly as EQUIPMENT:, just shorter to type.
   * **FLAGS:** This line will automatically assign any flags named in this field, as though they were assigned via the Act/Aff bitvector fields above.
   * **AFFECTS:** This line is like the flags line and will accept flags from [[Affect1|Affect-Flags#special-affect-1]], [[Affect2|Affect-Flags#special-affect-2]], and [[Affect3|Affect-Flags#special-affect-3]].
 
