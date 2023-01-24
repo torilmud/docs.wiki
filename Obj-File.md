@@ -282,7 +282,7 @@ Melee weapons that you can `wield` and use to attack when in combat.
 
 ***
 
-#### 6 FIREWEAPON
+#### 6 FIREWEAPON !!Depreciated!! Use the Weapon type (5) above.
 Ranged weapons such as bows, crossbows, thrown weapons, and flung weapons.
 
 * **Value[0]** -
@@ -304,7 +304,7 @@ Ranged weapons such as bows, crossbows, thrown weapons, and flung weapons.
 
 ***
 
-#### 7 MISSILE
+#### 7 MISSILE !!Depreciated!! Use the Weapon type (5) above.
 Ammunition for ranged weapons.
 * To hit a dragon arrows need +2hit or better.
 * To sunder missile shield arrows need +3hit or better.
