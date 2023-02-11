@@ -1,6 +1,6 @@
 # Current Templates
 This is a list of the mob Templates currently in game as of Feb 10, 2023.
-A lot of these only exist to attach a SubType to a mob. See the [[SubTypes|SubTypes-List]] page for a list of those currently in game.
+A lot of these only exist to attach a SubType to a mob. See the [[SubTypes|SubType-List]] page for a list of those currently in game.
 
 ### 1. giant size
 ```
