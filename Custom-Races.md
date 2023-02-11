@@ -126,7 +126,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Example:** `SUBTYPES: fire, undead`
 
-* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See [[this list|SubType-List]]] of all current subtypes. 
+* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See [[this list|SubType-List]] of all current subtypes. 
 
 ***
 
