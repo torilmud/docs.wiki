@@ -1,6 +1,6 @@
 # Templates
 
-Templates are files that can modify something about an NPC. They are created in a [[.rac|Custom-Races]] file located in the `lib/gamedata/racedata/templates` directory. There are several templates already made that you can use so please to see if something may already exist before making a new one.
+Templates are files that can modify something about an NPC. They are created in a [[.rac|Custom-Races]] file located in the `lib/gamedata/racedata/templates` directory. There are several templates already made that you can use so please check this [[list|Template-List]] to see if something may already exist before making a new one.
 
 Templates are assigned to mobs in the [[mob file|Mob-File]] with the `TEMPLATE:` line.
 
