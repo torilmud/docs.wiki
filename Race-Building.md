@@ -1,6 +1,7 @@
 ## Building a Race in TorilMUD!
 
-Races in the game are generally built by layering things on top of each other. Typically it goes something like `ArcheType->Race->SubTypes->Completed Racial Profile`.
+Races in the game are generally built by layering things on top of each other. Typically it goes something like
+`ArcheType->Race->SubTypes->Completed Racial Profile`.
 
 For example, the `Fire Elemental` race starts with the ArcheType of `Elemental` which starts us off building on a base of the following:
 ```
