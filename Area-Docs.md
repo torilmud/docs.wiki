@@ -43,5 +43,5 @@ These files are optional, but it is highly encouraged to add them to an area to 
 
 * Stat Spoilers: http://www.grokh.com/stat.php
 
-* Old Area Building Software: http://www.icebergdryice.com/areadocs/downloads/te.zip
+* Old Area Building Software: https://github.com/torilmud/docs/releases/download/v1.0.0/te.zip
 * Flag Calculator: [Here](Flag-Calculator)
