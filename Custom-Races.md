@@ -6,7 +6,7 @@ There are many races already created, so please ask if something already exists 
 
 The `*.rac` file consists of a variable number of keywords and values.
 
-* _*Archetypes*_, _*Subtypes*_, _*Races*_, and _*Templates*_ can each be built in this filetype.
+* _*Archetypes*_, _*Subtypes*_, _*Races*_, and [[_*Templates*_|Template-List]] can each be built in this filetype.
 
 * **Location:** `*.rac` files do not go in the areas folder, they go into their corresponding folder in `lib/gamedata/racedata/`
 
