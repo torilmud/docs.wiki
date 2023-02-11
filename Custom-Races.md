@@ -4,6 +4,8 @@ We have the ability to make our own custom races in TorilMUD.
 
 There are many races already created, so please ask if something already exists before making your own.
 
+ * For an example of what a complete Race looks like and how its built, check out this [[link|Race-Building]].
+
 The `*.rac` file consists of a variable number of keywords and values.
 
 * _*[[Archetypes|ArcheType-List]]*_, _*[[Subtypes|SubType-List]]*_, _*Races*_, and _*[[Templates|Template-List]]*_ can each be built in this filetype.
