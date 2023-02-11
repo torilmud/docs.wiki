@@ -72,7 +72,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-9.Electric
+9. Electric
 ```
 Name     : Electric                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
