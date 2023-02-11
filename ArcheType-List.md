@@ -1,4 +1,5 @@
 ## ArcheTypes
+Also known as just Type.
 These are the current ArcheTypes currently in game as of Feb 10, 2023.
 
 1. Aberration
