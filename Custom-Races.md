@@ -154,6 +154,14 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Description:** These descriptors are used to setup basic race information. They're typically only used in archetypes, but you can use them in templates and races to override the basic archetype setting if needed. There is no value need with these - a blank tag with no value will set these flags on a race. If however you need to turn one of these off for a race that's inheriting it, you can set "No" as the value.
 
+***
+
+* **Keywords:** `POWER:`
+
+* **Example:** `POWER: Trip 10, Aimed Shot 25`
+
+* **Description:** Adds the named powers to the race at the given level.
+
 ## Examples
 
 **Example Races:**
