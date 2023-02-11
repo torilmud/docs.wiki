@@ -126,17 +126,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Example:** `SUBTYPES: fire, undead`
 
-* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See below for the list of all current subtypes. There are a few key subtypes that grant special abilities. Winged will allow the race to fly naturally, Aquatic will grant waterbreathing and swimming ability, and Undead should be used on all undead races. Ultimately, when the code checks to see if a mob is undead for spells and attacks, it will check this subtype.
-
-| Subtypes | | | |
-| :--- | :--- | :--- | :--- |
-| Air | Angel | Augmented | Aquatic |
-| Baatezu | Chaotic | Cold | Earth |
-| Electric | Evil | Extraplanar | Fire |
-| Goblinoid | Good | Incorporeal | Lawful |
-| Native | Reptilian | Shadow | Shapechanger |
-| Tanar'ri | Undead | Water | Winged |
-| Yugoloth | Acid | | |
+* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See [[this list|SubType-List]]] of all current subtypes. 
 
 ***
 
