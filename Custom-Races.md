@@ -122,6 +122,14 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 ***
 
+* **Keyword:** `TYPE`
+
+* **Example:** `TYPE: Humanoid`
+
+* **Description:** Name of the ArcheType this race inherits. See [[this list|ArcheType-List]] of all current ArcheTypes. 
+
+***
+
 * **Keyword:** `SUBTYPES`
 
 * **Example:** `SUBTYPES: fire, undead`
