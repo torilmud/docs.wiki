@@ -1,5 +1,6 @@
 ## SubTypes
 These are the current SubTypes currently in the game as of Feb 10, 2023.
+There are a few key subtypes that grant special abilities. `Winged` will allow the race to fly naturally, `Aquatic` will grant waterbreathing and swimming ability, and `Undead` should be used on all undead races. Ultimately, when the code checks to see if a mob is undead for spells and attacks, it will check this subtype.
 
 1. Air
 ```
