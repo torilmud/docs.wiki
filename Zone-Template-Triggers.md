@@ -16,7 +16,7 @@ The following trigger will load NPC 98305 whenever NPC 98301 is killed in the zo
           "command": "load npc",
           "vnum": 98305,
           "room": 98301,
-          "delay": 4,
+          "delay": 4
         }
       ]
     }
