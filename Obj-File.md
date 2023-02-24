@@ -820,8 +820,8 @@ An object that blocks movement in a certain direction regardless on if there are
 **NOTE:** block message is the object's [long description](#long-description).
 
 * **Value[0]** [Direction](Wld-File#exit-number) blocked (0 for north, 1 for east etc...)
-* **Value[1]** Minimum level blocked (0 blocks anybody)
-* **Value[2]** Maximum level blocked (0 blocks anybody)
+* **Value[1]** Minimum level blocked. Blocks >= to value set here. (0 blocks anybody)
+* **Value[2]** Maximum level blocked. Blocks <= to value set here. (0 blocks anybody)
 * **Value[3]** 0 = `Block Players and NPCs`, 1 = `Block Players ONLY!`, 2 = `Block NPCs ONLY!`
 
 ***
