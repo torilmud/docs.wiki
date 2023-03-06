@@ -1,8 +1,8 @@
-## SubTypes
+# SubTypes
 These are the current SubTypes currently in the game as of Feb 10, 2023.
 There are a few key subtypes that grant special abilities. `Winged` will allow the race to fly naturally, `Aquatic` will grant waterbreathing and swimming ability, and `Undead` should be used on all undead races. Ultimately, when the code checks to see if a mob is undead for spells and attacks, it will check this subtype.
 
-1. Air
+### 1. Air
 ```
 Name     : Air                      
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -10,7 +10,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-2. Angel
+### 2. Angel
 ```
 Name     : Angel                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -18,7 +18,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-3. Augmented
+### 3. Augmented
 ```
 Name     : Augmented                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -26,7 +26,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-4. Aquatic
+### 4. Aquatic
 ```
 Name     : Aquatic                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -34,7 +34,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-5. Baatezu
+### 5. Baatezu
 ```
 Name     : Baatezu                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -42,7 +42,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-6. Chaotic
+### 6. Chaotic
 ```
 Name     : Chaotic                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -50,7 +50,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-7. Cold
+### 7. Cold
 ```
 Name     : Cold                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -64,7 +64,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-8. Earth
+### 8. Earth
 ```
 Name     : Earth                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -72,7 +72,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-9. Electric
+### 9. Electric
 ```
 Name     : Electric                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -86,7 +86,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-10. Evil
+### 10. Evil
 ```
 Name     : Evil                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -94,7 +94,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-11. Extraplanar
+### 11. Extraplanar
 ```
 Name     : Extraplanar              
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -102,7 +102,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-12. Fire
+### 12. Fire
 ```
 Name     : Fire                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -116,7 +116,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-13. Goblinoid
+### 13. Goblinoid
 ```
 Name     : Goblinoid                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -124,7 +124,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-14. Good
+### 14. Good
 ```
 Name     : Good                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -132,7 +132,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-15. Incorporeal
+### 15. Incorporeal
 ```
 
 Name     : Incorporeal              
@@ -141,7 +141,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-16. Lawful
+### 16. Lawful
 ```
 Name     : Lawful                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -149,7 +149,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-17. Native
+### 17. Native
 ```
 Name     : Native                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -157,7 +157,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-18. Reptilian
+### 18. Reptilian
 ```
 Name     : Reptilian                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -165,7 +165,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-19. Shadow
+### 19. Shadow
 ```
 Name     : Shadow                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -173,7 +173,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-20. Shapechanger
+### 20. Shapechanger
 ```
 Name     : Shapechanger             
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -181,7 +181,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-21. Tanar'ri
+### 21. Tanar'ri
 ```
 Name     : Tanar'ri                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -189,7 +189,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-22. Undead
+### 22. Undead
 ```
 Name     : Undead                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -203,7 +203,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-23. Water
+### 23. Water
 ```
 Name     : Water                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -211,7 +211,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-24. Winged
+### 24. Winged
 ```
 Name     : Winged                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -219,7 +219,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-25. Yugoloth
+### 25. Yugoloth
 ```
 Name     : Yugoloth                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -227,7 +227,7 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-26. Acid
+### 26. Acid
 ```
 Name     : Acid                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
