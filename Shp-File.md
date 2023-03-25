@@ -20,10 +20,13 @@ Note that anything preceded by ;; will be treated as a comment by the code.
 | [CHEATS:](Shp-File#cheats) ALIEN | ;; everyone not of the shopkeeper's race. Buy price for ALIENs 280%, Sale price 36% of object's value. |
 | [HATES:](Shp-File#hates) NPC EVILS PM PG| ;; won't trade with NPCs, Drow, Duergar, Trolls, Ogres, Illithids, Dwarves or Gnomes. |
 | [HOURS](Shp-File#hours) CCCCCCCCOOOOCOOOOCOOOCCC| ;; Closed from 9pm to 8am, open from 8am to 9pm, with 1 hour closings at noon and 5pm, this could also have been done as: HOURS: 8-12 13-17 18-20 |
-| [PO:](Shp-File#po) 1234 2345 | ;; produces objects with Vnums 1234 and 2345 |
-| [PO:](Shp-File#po) 3456 | ;; also produces object Vnum 3456 |
-| [BT:](Shp-File#bt) 2 3 4 | ;; shop will buy scrolls, wands and staves |
-| [BT:](Shp-File#bt) 10 |;; also buys potions |
+| [PO:](Shp-File#po) 1234 | ;; produces object with Vnum 1234 |
+| [PO:](Shp-File#po) 2345 | ;; produces object with Vnum 2345 |
+| [PO:](Shp-File#po) 3456 | ;; produces object with Vnum 3456 |
+| [BT:](Shp-File#bt) 2 | ;; shop will buy scrolls |
+| [BT:](Shp-File#bt) 3 | ;; shop will buy wands |
+| [BT:](Shp-File#bt) 4 | ;; shop will buy staves |
+| [BT:](Shp-File#bt) 10 | ;; shop will buy potions |
 | [MBCASH:](Shp-File#mbcash) $n says 'Begone pauper!'|
 | [MBHAVE:](Shp-File#mbhave) $n says 'Bah! Try selling something you actually HAVE $N'|
 | [MBIGOT:](Shp-File#mbigot) $n yells 'GET OUT OF MY SHOP SCUM!'|
@@ -43,11 +46,11 @@ This is a collection of flags used in your shops presented alphabetically.
 
 ### BT:
 
-**Format:** `BT: #` or `BT: # # ...`
+**Format:** `BT: #`
 
-**Example:** `BT: 5` or `BT: 5 9 11 15`
+**Example:** `BT: 5`
 
-This is the 'Buy Types' entry, and is one of the keywords where multiple entries makes perfect sense. Use this to specify the [types of objects](Obj-File#object-types) This shop will buy. There is no limit on how many types a shop may buy, and you can place them all on one line, or one type per line, or any combination, duplicates don't matter either, code will ignore duplicates.
+This is the 'Buy Types' entry, and each type must be on its own line. Use this to specify the [types of objects](Obj-File#object-types) This shop will buy. There is no limit on how many types a shop may buy, and you MUST place them on separate lines, duplicates don't matter either, code will ignore duplicates.
 
 _**Notes:**_
 
@@ -257,11 +260,11 @@ Triggered when someone tries to buy something the shop doesn't have for sale.
 
 ### PO:
 
-**Format:** `PO: #` or `PO: # # ...`
+**Format:** `PO: #`
 
-**Example:** `PO: 364` or `PO: 364 3007 97113`
+**Example:** `PO: 364`
 
-This is the 'Produces Objects' entry, and is one of the keywords where multiple entries are sensible. Use this to specify the Vnum of the objects you wish this shop to produce is endless quantities. If you just want your shop to sell only what you load onto it, or what some character sells it, don't use any of these entries. _Note that you must load one copy of an object you wish the shop to produce into the shopkeeper's inventory, before they will start producing that item._ This is deliberate and will not change, since removing an object from a shopkeeper's inventory via the .zon file is much more difficult than loading one.
+This is the 'Produces Objects' entry, and each entry must have its own line. Use this to specify the Vnum of the objects you wish this shop to produce in endless quantities. If you just want your shop to sell only what you load onto it, or what some character sells it, don't use any of these entries. _Note that you must load one copy of an object you wish the shop to produce into the shopkeeper's inventory, before they will start producing that item._ This is deliberate and will not change, since removing an object from a shopkeeper's inventory via the .zon file is much more difficult than loading one.
 
 In general, shops tend to produce items from their own zone, but in _approved cases_, they do not have to. Either use lookup on the testmud to get the Vnum you want, or ask a higher level god what the Vnum of a desired object is.
 
