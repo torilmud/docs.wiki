@@ -4,16 +4,16 @@ We have the ability to make our own custom races in TorilMUD.
 
 There are many races already created, so please ask if something already exists before making your own.
 
- * For an example of what a complete Race looks like and how its built, check out this [[link|Race-Building]].
+* For an example of what a complete Race looks like and how its built, check out this [[link|Race-Building]].
 
 The `*.rac` file consists of a variable number of keywords and values.
 
-* _*[[Archetypes|ArcheType-List]]*_, _*[[Subtypes|SubType-List]]*_, _*Races*_, and _*[[Templates|Template-List]]*_ can each be built in this filetype.
+* _**[[Archetypes|ArcheType-List]]**_, _**[[Subtypes|SubType-List]]**_, _**Races**_, and _**[[Templates|Template-List]]**_ can each be built in this filetype.
 
 * **Location:** `*.rac` files do not go in the areas folder, they go into their corresponding folder in `lib/gamedata/racedata/`
 
-* **Format:** Custom races must begin with the `NAME:` tag and end with the `END` tag, but everything else is optional. 
- * **Comments:** Lines that start with `//` will be ignored by the code.
+* **Format:** Custom races must begin with the `NAME:` tag and end with the `END` tag, but everything else is optional.
+* **Comments:** Lines that start with `//` will be ignored by the code.
 
 ## KEYWORDS
 
@@ -43,7 +43,8 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Description:** This indicated a race that can be used by players. Do not use.
 
-----
+***
+
 * **Keyword:** `SIZE`
 
 * **Example:** `SIZE: Gargantuan`
@@ -64,7 +65,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Example:** `VISION: infravision`
 
-* **Description:** The race's vision. Only needs to be specified if they don't have "normal" human-style vision. Refer to the tables below for the possible vision values. 
+* **Description:** The race's vision. Only needs to be specified if they don't have "normal" human-style vision. Refer to the tables below for the possible vision values.
 
 ***
 
@@ -128,7 +129,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Example:** `TYPE: Humanoid`
 
-* **Description:** Name of the ArcheType this race inherits. See [[this list|ArcheType-List]] of all current ArcheTypes. 
+* **Description:** Name of the ArcheType this race inherits. See [[this list|ArcheType-List]] of all current ArcheTypes.
 
 ***
 
@@ -136,7 +137,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 * **Example:** `SUBTYPES: fire, undead`
 
-* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See [[this list|SubType-List]] of all current subtypes. 
+* **Description:** Keyword list of all subtypes that this race has. You can specify an unlimited number of subtypes in a comma delimited list. See [[this list|SubType-List]] of all current subtypes.
 
 ***
 
@@ -166,7 +167,7 @@ The `*.rac` file consists of a variable number of keywords and values.
 
 **Example Races:**
 
-```
+```text
 //////////////////////////////
 // THRIKREEN
 //////////////////////////////
@@ -190,7 +191,7 @@ CHA: -30
 END
 ```
 
-```
+```text
 //////////////////////////////
 // Phoenix
 ///////////////////////////
@@ -206,7 +207,7 @@ VISION: Infravision
 END
 ```
 
-```
+```text
 //////////////////////////////
 // Ice Elemental
 //////////////////////////
@@ -224,7 +225,7 @@ END
 
 **Example Templates:**
 
-```
+```text
 //////////////////////////////
 // DIRE
 //////////////////////////////
@@ -242,7 +243,7 @@ VISION: infravision
 END
 ```
 
-```
+```text
 //////////////////////////////
 // FERAL
 //////////////////////////////
@@ -287,8 +288,9 @@ Yes, it matters!
 | size-8 | size+8 |
 | size-9 | size+9 |
 
-**Example:** Below is a mob entry with a size adjustment template. Its a leviathan, so we want it to be a bit bigger than your average fish... With a +5 to size it becomes _*Massive*_ instead of _*Tiny*_.
-```
+**Example:** Below is a mob entry with a size adjustment template. Its a leviathan, so we want it to be a bit bigger than your average fish... With a +5 to size it becomes _**Massive**_ instead of _**Tiny**_.
+
+```text
 #424634
 leviathan~
 &+ca leviathan&N~
