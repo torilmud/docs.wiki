@@ -1,12 +1,16 @@
 # Mob Action Flags
 
 * The following flags can be attached to mobs within the *.mob file
+
 ## Method 1: ACT bitvector
+
 * You can attach these flags by adding up Bit Values for all the flags you want the mob to have, and including it in the ACT FLAG within the *.mob file entry
+
 ## Method 2: FLAG line
+
 * You can attach these flags by inserting a FLAGS: line in the *.mob file entry with a comma delimited list of the Flag Names.
-* Note: This method is the only way to add some of the new special flags 
-_*Example:*_
+* Note: This method is the only way to add some of the new special flags.
+_**Example:**_
 `FLAGS: SENTINEL, MEMORY`
 
 ## List of ACT Flags
@@ -20,8 +24,8 @@ _*Example:*_
 | AGG | 32 | 6 | Set if automatic attack on PC's |
 | STAY ZONE | 64 | 7 | MOB will not leave the zone it loads in for ANY reason |
 | WIMPY | 128 | 8 | MOB Will flee when injured |
-| AGGRESSIVE EVIL | 256	| 9 | Aggressive towards evil ALIGNMENT. See racial aggressive below. |
-| AGGRESSIVE GOOD | 512	| 10 | Aggressive towards good ALIGNMENT. See racial aggressive below. |
+| AGGRESSIVE EVIL | 256 | 9 | Aggressive towards evil ALIGNMENT. See racial aggressive below. |
+| AGGRESSIVE GOOD | 512 | 10 | Aggressive towards good ALIGNMENT. See racial aggressive below. |
 | AGGRESSIVE NEUTRAL | 1024 | 11 | Aggressive towards neutral ALIGNMENT. See racial aggressive below. |
 | MEMORY | 2048 | 12 | Mob will remember who attacked it. ALWAYS SET THIS |
 | STAY SECTOR | 4096 | 13 | Mob will not leave the sector it was loaded in, unless hunting. (maybe combat lured too) |
