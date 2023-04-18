@@ -1,1 +1,1 @@
-Welcome to the TorilMUD docs wiki!
+# Welcome to the TorilMUD docs wiki
