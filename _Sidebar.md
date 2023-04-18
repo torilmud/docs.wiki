@@ -3,7 +3,7 @@
 
 ## [Conditions](https://github.com/torilmud/docs/wiki/Conditions)
 
-## <details><summary>[Area Docs](Area-Docs.md)</summary>
+## <details><summary>[Area Docs](Area-Docs)</summary>
 
 <p>
 
