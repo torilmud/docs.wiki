@@ -1,4 +1,6 @@
-```
+# Example .config
+
+```json
 {
   "name": "Havenport",
   "id": 983,
