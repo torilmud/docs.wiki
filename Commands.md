@@ -1,3 +1,5 @@
+# Commands
+
 Here is a list of commands sorted alphabetically for your use.
 
 | Commands | Value | Comment |
