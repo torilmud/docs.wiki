@@ -1,9 +1,11 @@
 <!-- markdownlint-disable MD033 -->
-# [Home](https://github.com/torilmud/docs/wiki)
+# Quick Links
 
-## [Conditions](https://github.com/torilmud/docs/wiki/Conditions)
+[Home](https://github.com/torilmud/docs/wiki)
 
-<details><summary>[Area Docs|Area-Docs]</summary>
+[Conditions](https://github.com/torilmud/docs/wiki/Conditions)
+
+<details><summary>[[Area Docs|Area-Docs]]</summary>
 <p>
 
 * [Zone Config](Zone-Config)
