@@ -37,7 +37,8 @@ The *.obj file, or the object file, contains all the items in your zone.
 | [ANTI:](#object-anti-flags) name, name, name | ANTI: rogue, warrior, greyelf |
 | [TYPE:](#object-types) name | TYPE: weapon |
 
-#### Notes
+### Note
+
 * **Last Line:** There must be a blank line at the bottom of the file.
 
 * Dev Features:
@@ -50,29 +51,35 @@ The *.obj file, or the object file, contains all the items in your zone.
 ## Object Description Fields
 
 ### Virtual Number
+
 The unique number of that object.
 
 ### Namelist
+
 Same as for monsters, these are the keywords you use when handling the item, for taking, holding or otherwise interacting with it.
 
 _Do not use ANSI here_.
 
 ### Short Description
+
 This string will be displayed when the object is used. For example if it is _a rubber raft_, and a player drops it, then a message like: `Altherog drops a rubber raft.` would be displayed. The first letter MUST be lowercase, unless the word is a proper noun.
 
 ### Long Description
+
 This description is displayed when the object is lying on the ground. For example, if it is `A wet black rubber raft lies here.` then this message is displayed when the raft is lying on the ground.
 
 ### Action Description
-Action descriptions are generally unused in objects, save for a few item types. They are used by the code to generate a preset message to the player. They are completely optional, and at the moment only used by [switches](#switch), although more items will use them in the future. See the entry on [switches](#switch) for an example.
+
+Action descriptions are generally unused in objects, save for a few item types. They are used by the code to generate a preset message to the player. They are completely optional, and at the moment only used by [switches](#29-switch), although more items will use them in the future. See the entry on [switches](#29-switch) for an example.
 
 ### Extra Descriptions
+
 Extra descriptions are the text a player will see when they look at, or examine the object. They may or may not contain clues about the object's magical nature, or for example with a book, they might each be a page: _look page1, look page2_.
 Several extra descriptions may appear for a single object. They follow the room format exactly. All objects a player will interact with REQUIRE an extra description... adds to the realism and atmosphere of your area. We highly encourage you to get creative with the descriptions, there is a lot that you can do with them.
 
 The following is an example of an object with multiple descriptions:
 
-```
+```text
 #420006
 stiletto mithril aquamarine jeweled~
 &cLa &ccmithril &cLstiletto with an &cCaq&ccu&cCamar&cci&cCne &cLhilt&N~
@@ -116,9 +123,11 @@ A
 ## Object Types
 
 ### Value Flags
+
  **NOTE:** If a _**value**_ below is blank, then use a zero "0"
 
 #### 1 LIGHT
+
 Items that will light up your room by using them, such as torches.
 
 **NOTE:** For items lit permanently as **(illuminating)**, add it in the _extra_ obj flag.
@@ -131,6 +140,7 @@ Items that will light up your room by using them, such as torches.
 ***
 
 #### 2 SCROLL
+
 An item that can contain up to 3 spells. You can `recite` this item to unleash the spells, consuming the item in the process.
 
 * **Value[0]** Level spell will be cast at.
@@ -141,6 +151,7 @@ An item that can contain up to 3 spells. You can `recite` this item to unleash t
 ***
 
 #### 3 WAND
+
 Once equipped, you can `use` a wand to cast a spell on a target until it is out of charges.
 
 * **Value[0]** Spell Level
@@ -151,6 +162,7 @@ Once equipped, you can `use` a wand to cast a spell on a target until it is out 
 ***
 
 #### 4 STAFF
+
 Once equipped, you can `use` a staff to cast a spell that will affect all valid targets in the room until it is out of charges.
 
 * **Value[0]** Spell Level
@@ -161,6 +173,7 @@ Once equipped, you can `use` a staff to cast a spell that will affect all valid 
 ***
 
 #### 5 WEAPON
+
 Melee weapons that you can `wield` and use to attack when in combat.
 
 * **Value[0]** -
@@ -282,7 +295,8 @@ Melee weapons that you can `wield` and use to attack when in combat.
 
 ***
 
-#### 6 FIREWEAPON !!Depreciated!! Use the Weapon type (5) above.
+#### 6 FIREWEAPON !!Depreciated!! Use the Weapon type (5) above
+
 Ranged weapons such as bows, crossbows, thrown weapons, and flung weapons.
 
 * **Value[0]** -
@@ -304,8 +318,10 @@ Ranged weapons such as bows, crossbows, thrown weapons, and flung weapons.
 
 ***
 
-#### 7 MISSILE !!Depreciated!! Use the Weapon type (5) above.
+#### 7 MISSILE !!Depreciated!! Use the Weapon type (5) above
+
 Ammunition for ranged weapons.
+
 * To hit a dragon arrows need +2hit or better.
 * To sunder missile shield arrows need +3hit or better.
 
@@ -340,6 +356,7 @@ Ammunition for ranged weapons.
 ***
 
 #### 8 TREASURE
+
 A generic object type with no function.
 
 * **Value[0]** -
@@ -350,6 +367,7 @@ A generic object type with no function.
 ***
 
 #### 9 ARMOR
+
 When worn this item will grants protection from physical attacks.
 Using this item type will save you having to use the one of your 2 [obj affects](#object-affects) for AC.
 
@@ -358,13 +376,14 @@ Using this item type will save you having to use the one of your 2 [obj affects]
 * **Value[0]** Armor Improvement
   * A number greater than zero enhances the armor class _(good AC)_
   * A number less than zero reduces the armor class _(cursed armor for example, bad AC)_
-* **Value[1]** - 
-* **Value[2]** - 
+* **Value[1]** -
+* **Value[2]** -
 * **Value[3]** -
 
 ***
 
 #### 10 POTION
+
 When `quaffed` this item will grant the drinker up to 3 spells, consuming the item in the process.
 
 **NOTE:** A player can only quaff so many potions a day.
@@ -377,18 +396,20 @@ When `quaffed` this item will grant the drinker up to 3 spells, consuming the it
 ***
 
 #### 11 WORN
+
 Wearable items, especially rings and earrings if they need AC.
 
 * **Value[0]** - Armor Class
   * A number less than zero enhances the armor class _(good AC)_
   * A number greater than zero hurts the armor class _(bad AC)_
-* **Value[1]** - 
+* **Value[1]** -
 * **Value[2]** -
 * **Value[3]** -
 
 ***
 
 #### 12 OTHER
+
 A generic object type with no function.
 
 * **Value[0]** -
@@ -399,6 +420,7 @@ A generic object type with no function.
 ***
 
 #### 13 TRASH
+
 A generic object type with no function.
 
 * **Value[0]** -
@@ -409,11 +431,13 @@ A generic object type with no function.
 ***
 
 #### 14 TRAP (UNUSED)
+
 Doesn't do a thing and never will now that we have [Trap Code](Traps).
 
 ***
 
 #### 15 CONTAINER
+
 Bags, boxes, chests etc. Anything you can put items inside of or get items out of.
 
 **NOTE:** Remember don't give the _`TAKE` flag_ to containers such as chests in your zone if you don't want players picking them up. They will still be able to get items out of the container while it is on the ground.
@@ -434,11 +458,13 @@ Bags, boxes, chests etc. Anything you can put items inside of or get items out o
 ***
 
 #### 16 NOTE (UNUSED)
+
 A generic object type with no function.
 
 ***
 
 #### 17 DRINKCON
+
 Bottles, flasks, and even fountains. Anything that holds a liquid that players can `drink` from.
 
 **NOTE:** Only fountains should have unlimited capacity and should never have the _`TAKE` flag_.
@@ -447,50 +473,54 @@ Bottles, flasks, and even fountains. Anything that holds a liquid that players c
 * **Value[1]** Number of drink-units that are left in the container. -1 is infinite.
 * **Value[2]** The type of liquid in the drink-container, one of:
 
-| Type| Number| Drunkenness| Fullness | Thirst| 
+| Type| Number| Drunkenness| Fullness | Thirst|
 | :--- | :--- | :--- | :--- | :--- |
 |WATER |0| 0| 1| 10|
 |BEER |1| 3 |2| 5 |
-|WINE| 2| 5 |2 |5| 
-|ALE |3| 2| 2| 5| 
-|DARKALE |4| 1| 2| 5| 
+|WINE| 2| 5 |2 |5|
+|ALE |3| 2| 2| 5|
+|DARKALE |4| 1| 2| 5|
 |WHISKY |5| 6| 1| 4|
-|LEMONADE| 6| 0| 1| 8| 
-|FIREBREATHER |7| 10| 0| 0| 
-|LOCAL SPECIALTY|8| 3| 3| 3| 
-|SLIME |9| 0| 4| -8| 
+|LEMONADE| 6| 0| 1| 8|
+|FIREBREATHER |7| 10| 0| 0|
+|LOCAL SPECIALTY|8| 3| 3| 3|
+|SLIME |9| 0| 4| -8|
 |MILK |10| 0| 3| 6|
 |TEA |11| 0| 1 |6 |
-|COFFEE |12| 0| 1| 6| 
-|BLOOD |13| 0| 2| -1| 
-|SALTWATER |14| 0| 1| -2| 
-|COKE |15| 0| 1| 5| 
-|FOUNTAIN |16| 0| ALL| ALL| 
+|COFFEE |12| 0| 1| 6|
+|BLOOD |13| 0| 2| -1|
+|SALTWATER |14| 0| 1| -2|
+|COKE |15| 0| 1| 5|
+|FOUNTAIN |16| 0| ALL| ALL|
 |HOLYWATER |17| 0 |1 |1 |
 |MISO SOUP |18 |?|?|?|
-|MINESTRONE |19| 0| 3| 2| 
-|POTATO SOUP| 20| 0| 4| 1| 
-|SHARK SOUP|21| 0| 5| 1| 
-|CHICKEN SOUP|22| 0| 3| 2| 
+|MINESTRONE |19| 0| 3| 2|
+|POTATO SOUP| 20| 0| 4| 1|
+|SHARK SOUP|21| 0| 5| 1|
+|CHICKEN SOUP|22| 0| 3| 2|
 |CHAMPAGNE |23| 5 |1 |3 |
-|PEPSI| 24| 0| 1| 5| 
-|UNHOLYWATER|25| 0| 1| 2| 
+|PEPSI| 24| 0| 1| 5|
+|UNHOLYWATER|25| 0| 1| 2|
 |SAKE |26|?|?|?|
 |CURE |27| (pending implementation)| | |
 
-**NOTE:** The above values for drunkenness/fullness/thirst are used per four "units" drunk. The values are expressed in HOURS! 
+**NOTE:** The above values for drunkenness/fullness/thirst are used per four "units" drunk. The values are expressed in HOURS!
 
-> Example:
-> Dragon empties a bottle (say 7 units) of saltwater.
-> His Drunkenness is not changed ((7/4)*0)
-> His Fullness increases by ((7/4)*1) hours
-> His Thirst increases by ((7/4)*-2) hours, thus making him _More_ thirsty.
+Example:
+
+```text
+Dragon empties a bottle (say 7 units) of saltwater.
+His Drunkenness is not changed ((7/4)*0)
+His Fullness increases by ((7/4)*1) hours
+His Thirst increases by ((7/4)*-2) hours, thus making him _More_ thirsty.
+```
 
 * **Value[3]** Poisoned if this value is non-zero
 
 ***
 
 #### 18 KEY
+
 Any item type can be a key, but using this type will allow you to include a chance for the key to break when used.
 
 * **Value[0]** The key-type. This value must match the lock-type of the door or container.
@@ -501,6 +531,7 @@ Any item type can be a key, but using this type will allow you to include a chan
 ***
 
 #### 19 FOOD
+
 Items you can `eat` to sate hunger, consuming part or all of the item.
 
 * **Value[0]** The number of hours that this food will fill the stomach
@@ -511,6 +542,7 @@ Items you can `eat` to sate hunger, consuming part or all of the item.
 ***
 
 #### 20 MONEY
+
 A pile of money, when you `get` it will be consolidated into a player's regular money.
 
 * **Value[0]** Copper coins
@@ -521,6 +553,7 @@ A pile of money, when you `get` it will be consolidated into a player's regular 
 ***
 
 #### 21 PEN
+
 An item that when `held` can be used for `scribing` spellbooks and `writing` on paper.
 
 * **Value[0]** -
@@ -531,6 +564,7 @@ An item that when `held` can be used for `scribing` spellbooks and `writing` on 
 ***
 
 #### 22 BOAT
+
 An item that when kept in your inventory allows you to travel through certain water rooms.
 
 * **Value[0]** -
@@ -541,16 +575,19 @@ An item that when kept in your inventory allows you to travel through certain wa
 ***
 
 #### 23 BOOK (UNUSED)
+
 A generic object type with no function.
 
 ***
 
 #### 24 CORPSE (UNUSED)
+
 Don't use this. If you need a corpse, make it `type container` without a _`TAKE` flag_, they're great for hiding stuff in.
 
 ***
 
 #### 25 TELEPORT
+
 Portals and items that transport the player to a defined destination.
 
 **NOTE:** Never give teleport items the _`TAKE` flag_.
@@ -567,10 +604,11 @@ Portals and items that transport the player to a defined destination.
 ***
 
 #### 26 POISON
+
 When a character with the required skill `applies` this to a weapon, it will receive a temporary poisoning ability, eventually consuming the poison in the process.
 
 * **Value[0]** The type of poison, which can be as follows (fyi, mobs save vs para):
- * **^ Restricted:** Poisons marked with `^` require approval from an appropriate staff member.
+  * **^ Restricted:** Poisons marked with `^` require approval from an appropriate staff member.
 
 | Value[0]| Poison Type |
 | :--- | :--- |
@@ -596,6 +634,7 @@ When a character with the required skill `applies` this to a weapon, it will rec
 ***
 
 #### 27 SUMMON
+
 An item that can create a creature, consuming the item when it runs out of charges.
 
 **NOTE:** Generally summons should only have 1 charge if they are take-able. Be very careful when making the mob that this item summons. As these items can become very unbalancing depending on how they are made, you will need to seek approval for this item from an appropriate staff member.
@@ -615,6 +654,7 @@ An item that can create a creature, consuming the item when it runs out of charg
 ***
 
 #### 28 SHIP (UNUSED)
+
 Don't use this. A forger will help you make one if you need it.
 
 * **Value[0]** Hull points
@@ -625,6 +665,7 @@ Don't use this. A forger will help you make one if you need it.
 ***
 
 #### 29 SWITCH
+
 Switches are items that will unblock an exit when used by a player.
 
 **NOTE:** If item is TAKE-able then it won't work unless you're in the room with the exit.
@@ -633,12 +674,12 @@ Switches are items that will unblock an exit when used by a player.
 * **Value[1]** Room # with the blocked exit.
 * **Value[2]** [Direction](Wld-File#exit-number) of blocked exit in room (0 = North, 1 = East, etc).
 * **Value[3]** _While before switches were only able to have 0 and 1, they are now much more dynamic. By using these new values you can send out a specialized message with your switch objects. The message is contained in the [action_description](#action-description) of the object, explained in more detail below._
-  * 0: wall moves, 
-  * 1: switch item moves, 
-  * 2: [action_desc](#action-description) shown only to player who activates it + 'wall moves' to room, 
+  * 0: wall moves,
+  * 1: switch item moves,
+  * 2: [action_desc](#action-description) shown only to player who activates it + 'wall moves' to room,
   * 3: [action_desc](#action-description) shown only to player who activates it + 'switch_item moves' to room,
-  * 4: [action_desc](#action-description) shown to room + wall moves, 
-  * 5: [action_desc](#action-description) shown to room + switch item moves, 
+  * 4: [action_desc](#action-description) shown to room + wall moves,
+  * 5: [action_desc](#action-description) shown to room + switch item moves,
   * 6: [action_desc](#action-description) shown to room
 
 * **Value[4]** _This value is optional, and defaults to 0 when not set. It is used to change the displayed message when the switch is located in a different room than the blocked exit._
@@ -653,7 +694,7 @@ Anyhow, with these changes you can mix and match settings to get what you want p
 
 So where is this [action_description](#action-description) you ask? Remember that lone ~tilde that separates the objects [long_description](#long-description) from the item type, extra & wear fields? That's the [action_description](#action-description). Here's an example:
 
-```
+```text
 #1001
 button red~
 a big and shiny red button~
@@ -673,6 +714,7 @@ very hard to resist pushing it and laughing like a madman.
 ***
 
 #### 30 QUIVER
+
 A container that holds ammunition for bows and crossbows.
 
 * **Value[0]** Maximum Number of Arrows
@@ -696,6 +738,7 @@ A container that holds ammunition for bows and crossbows.
 ***
 
 #### 31 LOCKPICK
+
 An item that a character with the required skill can use to unlock doors and containers.
 
 * **Value[0]** Chance % bonus to success
@@ -706,6 +749,7 @@ An item that a character with the required skill can use to unlock doors and con
 ***
 
 #### 32 INSTRUMENT
+
 An item that a character with the required skill can play to enhance their songs.
 
 * **Value[0]** Instrument type (which spells)
@@ -726,6 +770,7 @@ An item that a character with the required skill can play to enhance their songs
 ***
 
 #### 33 SPELLBOOK
+
 Mage classes `scribe` their spells into these items and must keep them in their inventory to renew their spells.
 
 * **Value[0]** Language Number (Generally 0, this is set when the character scribes)
@@ -736,6 +781,7 @@ Mage classes `scribe` their spells into these items and must keep them in their 
 ***
 
 #### 37 PSP_CRYSTAL
+
 A psionicist with the required skill can `chargepsp` to store mana in this item.
 
 * **Value[0]** Max PSP (200 is most commonly used)
@@ -746,7 +792,9 @@ A psionicist with the required skill can `chargepsp` to store mana in this item.
 ***
 
 #### 40 DISTRO
+
 An item that will send any mobs in the room to a random destination among the rooms defined in the values.
+
 * You can load multiple distro objects in a room to distribute your mobs faster.
 * This item should NEVER be _TAKE-able_, and always be _NOSHOW_.
   * **NOTE:** If you decide to make it _NO-TAKE_ you will not be able to load more than one in the same room.
@@ -758,7 +806,7 @@ An item that will send any mobs in the room to a random destination among the ro
 * **Value[1]** First room VNUM
 * **Value[2]** Last room VNUM
 * **Value[3]** Sum of _sector types_ included
- * The _bit values_ of the [sector types](Wld-File#sector-types) of the rooms that will be distro'd to. You can select multiple sectors by adding the bit values together.
+  * The _bit values_ of the [sector types](Wld-File#sector-types) of the rooms that will be distro'd to. You can select multiple sectors by adding the bit values together.
 * **Value[4]** NO-TELEPORT rooms?
 
 | | |
@@ -776,7 +824,8 @@ An item that will send any mobs in the room to a random destination among the ro
 ***
 
 #### 41 COMPONENT BAG
-Casters need a component bag to store spell components for certain spells. 
+
+Casters need a component bag to store spell components for certain spells.
 
 * **Value[0]** Maximum weight the container can contain.
 * **Value[1]** Container flags (Add them up to combine flags):
@@ -789,11 +838,12 @@ Casters need a component bag to store spell components for certain spells.
 |PICKPROOF |16|
 
 * **Value[2]** Key: The item-number of the object which can open this. -1 means no lockability.
-* **Value[3]** 
+* **Value[3]**
 
 ***
 
 #### 42 SPELL_COMPONENT
+
 `DON'T USE`. This item type is only for the creation of new spells in the code, and not for regular area production.
 
 * **Value[0]**
@@ -804,6 +854,7 @@ Casters need a component bag to store spell components for certain spells.
 ***
 
 #### 43 PET
+
 A place holder for a shop that will sell you a creature as a pet.
 
 * **Value[0]** Mob VNUM
@@ -814,7 +865,9 @@ A place holder for a shop that will sell you a creature as a pet.
 ***
 
 #### 44 MOVE_BLOCK
+
 An object that blocks movement in a certain direction regardless on if there are mobs in the room or not. (for objects that only block when mobs are there, refer to [ATD devices](ATD-Devices))
+
 * This item should be _NOSHOW_.
 
 **NOTE:** block message is the object's [long description](#long-description).
@@ -827,6 +880,7 @@ An object that blocks movement in a certain direction regardless on if there are
 ***
 
 ### 45 RANDOM_ENCOUNTER
+
 Chance to load one of four mobs into the room when a player tries to leave the room.
 
 * **Value[0]** Percent chance to load mobs.
@@ -837,21 +891,22 @@ Chance to load one of four mobs into the room when a player tries to leave the r
 * **Value[3]** Recharge time of the encounter in game hours, now with three settings:
   * if number is **positive:** npcs are removed in 12 game hours regardless of recharge time.
   * if number is **negative:** npcs are removed in as many game hours as the object's recharge value
-  * if number is *0:* Encounter will never recharge, npcs will never be removed
-* **Value[4-7]** These 4 values are the VNUM's of possible mobs you wish to load. Code will pick one of these four to load for this encounter. Load will occur when player tries to leave the room. Player will see LONG desc of mob when it pops into room. Mobs will attack if aggro, and will disappear after 12 game hours or the time set in Value[3] if its negative. 
+  * if number is **0:** Encounter will never recharge, npcs will never be removed
+* **Value[4-7]** These 4 values are the VNUM's of possible mobs you wish to load. Code will pick one of these four to load for this encounter. Load will occur when player tries to leave the room. Player will see LONG desc of mob when it pops into room. Mobs will attack if aggro, and will disappear after 12 game hours or the time set in Value[3] if its negative.
 
 ***
 
 #### 46 FORCED_MOVE
+
 An item that forces a player to move out of the room.
 
-* **Short desc:** The message the room sees when the player is moved OUT. Player's name will be first word, so don't use caps at start. 
+* **Short desc:** The message the room sees when the player is moved OUT. Player's name will be first word, so don't use caps at start.
 * **Long desc:** The message moved player sees (with caps at start)
 * **Extra desc keyword:** Message destination sees. Will use player name just like the short desc, so no caps at start.
 
 **NOTE:** This item should always be _NOSHOW_.
 
-* **Value[0]** Exit direction you want the movement to be forced. 
+* **Value[0]** Exit direction you want the movement to be forced.
   * If you specify a value greater than 5, it will choose a random direction. If it doesn't find a valid exit after 20 checks, then no movement happens.
 * **Value[1]** 0-99 % chance for a forced movement to happen.
 * **Value[2]** The ending position the player will be in when they get to the destination room. This is just the 0-3 values for mob [position](Mob-File#position). (Example: 0 is prone)
@@ -862,11 +917,13 @@ An item that forces a player to move out of the room.
 ***
 
 #### 47 HELPER (UNUSED)
+
 No clue what this does. Don't use it.
 
 ***
 
 #### 48 GEOBOOK (UNUSED)
+
 Development of this was probably was abandoned. Don't use it.
 
 ***
@@ -876,45 +933,45 @@ Development of this was probably was abandoned. Don't use it.
 | Extra Flag | Value | Bit | Description |
 | :--- | :--- | :--- | :--- |
 | ITEM_GLOW | 1 | BIT_1 | Item gains the suffix (glowing) |
-| ITEM_NOSHOW | 2 | BIT_2 | Item will not appear visible to pcs, ever. |
-| ITEM_DARK | 4 | BIT_3 | Don't use |
-| ITEM_NOSELL | 8 | BIT_4 | /* shopkeepers won't buy it */ |
-| ITEM_ANTI_GOODRACE | 16 | BIT_5 | |
+| ITEM_NOSHOW | 2 | BIT_2 | Item will not appear visible to PCs, _**EVER**_. |
+| ITEM_DARK | 4 | BIT_3 | _**Don't Use**_ |
+| ITEM_NOSELL | 8 | BIT_4 | Shopkeepers won't buy it |
+| ITEM_ANTI_GOODRACE | 16 | BIT_5 | Good race races can't use it |
 | ITEM_INVISIBLE | 32 | BIT_6 | Item is invisible but can be dispelled |
 | ITEM_MAGIC | 64 | BIT_7 | Weapons with this quality can hit all wraithforms. All magic objects are subject to antimagic fields |
 | ITEM_NODROP | 128 | BIT_8 | Item is cursed, can't be disarmed/stolen |
 | ITEM_BLESS | 256 | BIT_9 | Blessed weapons can hit undead wraithforms |
-| ITEM_ANTI_GOOD | 512 | BIT_10 | /* not usable by good people */ |
-| ITEM_ANTI_EVIL | 1024 | BIT_11 | /* not usable by evil people */ |
-| ITEM_ANTI_NEUTRAL | 2048 | BIT_12 | /* not usable by neutral people */ |
+| ITEM_ANTI_GOOD | 512 | BIT_10 | Not usable by good people |
+| ITEM_ANTI_EVIL | 1024 | BIT_11 | Not usable by evil people |
+| ITEM_ANTI_NEUTRAL | 2048 | BIT_12 | Not usable by neutral people |
 | ITEM_SECRET | 4096 | BIT_13 | Item will load hidden, requires search |
 | ITEM_FLOAT | 8192 | BIT_14 | Item will not sink underwater |
-| ITEM_NOBURN | 16384 | BIT_15 | /* can't be destroyed with dragon breath */ |
-| ITEM_NOLOCATE | 32768 | BIT_16 | /* Item cannot be located */ |
-| ITEM_NOIDENTIFY | 65536 | BIT_17 | /* Item cannot be identified */ |
-| ITEM_UNUSED_18| 131072 | BIT_18 | /* Old NOSUMMON flag */ |
-| ITEM_LIT | 262144 | BIT_19 | /* Item has a continual light spell cast on it */ |
-| ITEM_TRANSIENT | 524288 | BIT_20 | /* Item which dissolves when dropped */ |
-| ITEM_UNUSED_21 | 1048576 | BIT_21 | /* Old NOSLEEP flag */ |
-| ITEM_UNUSED_22 | 2097152 | BIT_22 | /* Old NOCHARM flag */ |
-| ITEM_TWOHANDS | 4194304 | BIT_23 | /* item requires two hands to hold/wield */ |
-| ITEM_NORENT | 8388608 | BIT_24 | /* item cannot be rented */ |
-| ITEM_ANTI_EVILRACE | 16777216 | BIT_25 | |
-| ITEM_ANTI_WA | 33554432 | BIT_26 | Warriors, blackguards, paladins, rangers, hexblades can't use |
-| ITEM_ANTI_CL | 67108864 | BIT_27 | shamans, druids, clerics can't use |
-| ITEM_ANTI_TH | 134217728 | BIT_28 | rogues can't use, bards and battlechanters might not too.|
+| ITEM_NOBURN | 16384 | BIT_15 | Can't be destroyed with dragon breath |
+| ITEM_NOLOCATE | 32768 | BIT_16 | Item cannot be located |
+| ITEM_NOIDENTIFY | 65536 | BIT_17 | Item cannot be identified |
+| ITEM_UNUSED_18| 131072 | BIT_18 | Old NOSUMMON flag |
+| ITEM_LIT | 262144 | BIT_19 | Item has a continual light spell cast on it |
+| ITEM_TRANSIENT | 524288 | BIT_20 | Item which dissolves when dropped |
+| ITEM_UNUSED_21 | 1048576 | BIT_21 | Old NOSLEEP flag |
+| ITEM_UNUSED_22 | 2097152 | BIT_22 | Old NOCHARM flag |
+| ITEM_TWOHANDS | 4194304 | BIT_23 | Item requires two hands to hold/wield |
+| ITEM_NORENT | 8388608 | BIT_24 | Item cannot be rented |
+| ITEM_ANTI_EVILRACE | 16777216 | BIT_25 | Evil race races can't use it |
+| ITEM_ANTI_WA | 33554432 | BIT_26 | Warriors, Blackguards, Paladins, Rangers, Hexblades can't use |
+| ITEM_ANTI_CL | 67108864 | BIT_27 | Shamans, Druids, Clerics can't use |
+| ITEM_ANTI_TH | 134217728 | BIT_28 | Rogues can't use. Bards and Battlechanters might not, either.|
 | ITEM_ANTI_MU | 268435456 | BIT_29 | Mage types can't use |
 | ITEM_WHOLE_BODY | 536870912 | BIT_30 | Item occupies all body slots |
 | ITEM_WHOLE_HEAD | 1073741824 | BIT_31 | Item occupies all head slots |
-| ITEM_WAS_DISARMED | 2147483648 | BIT_32 | /* if disarmed, re-arm in perform_violence */ Don't use |
-| ITEM_ELF_FRIEND | 4294967296 | BIT_33 | /* Elf friend, wearer will be permitted to bypass the Mythal */ Don't Use |
-| ITEM_SOULBOUND | 8589934592 | BIT_34 | /* Item has to be bound to a player to function */ Don't Use |
+| ITEM_WAS_DISARMED | 2147483648 | BIT_32 | If disarmed, re-arm in perform_violence _**Don't Use**_ |
+| ITEM_ELF_FRIEND | 4294967296 | BIT_33 | Elf friend, wearer will be permitted to bypass the Mythal _**Don't Use**_ |
+| ITEM_SOULBOUND | 8589934592 | BIT_34 | Item has to be bound to a player to function _**Don't Use**_ |
 
 ## Object Wear Flags
 
 | Location | Value | Bit | Comments |
 | :--- | :--- | :--- | :--- |
-| ITEM_TAKE | 1 | BIT_1 | Item is takeable. DON'T FORGET THIS ONE |
+| ITEM_TAKE | 1 | BIT_1 | Item is takeable. _**DON'T FORGET THIS ONE**_ |
 | ITEM_WEAR_FINGER | 2 | BIT_2 | |
 | ITEM_WEAR_NECK | 4 | BIT_3 | |
 | ITEM_WEAR_BODY | 8 | BIT_4 | |
@@ -943,10 +1000,10 @@ Development of this was probably was abandoned. Don't use it.
 
 Along with the general `anti_warrior`, `anti_mage`, etc flags that restricted an entire class group, or the `anti_evilrace`, `anti_goodrace` that restricts many different races you may also wish to restrict your items so that only specific classes, races or even sexes can use them. That is where these flags come in.
 
-To make an item specific to one class/race/gender combo, it's easiest to use the old flags to eliminate broad combinations, and then use the anti flags for the specifics left over. 
+To make an item specific to one class/race/gender combo, it's easiest to use the old flags to eliminate broad combinations, and then use the anti flags for the specifics left over.
 
-Example: if I want a helm to be worn by female troll warriors only I'd make it `ANTI_MAGE`, `ANTI_THIEF`, `ANTI_CLERIC`, `ANTI_GOODRACE` with the broad [extra-flags](#object-extra-flags), and then `ANTI_OGRE`, `ANTI_DUERGAR`, `ANTI_DROWELF`, `ANTI_ILLITHID`, `ANTI_YUANTI`, `ANTI_LICH` and `ANTI_MAL`E` and that would do it. 
-You can also just add together all the applicable anti fields if you'd prefer, however keep in mind that these flags tend to clutter up the text shown when you identify an object and the result could be ugly. 
+Example: if I want a helm to be worn by female troll warriors only I'd make it `ANTI_MAGE`, `ANTI_THIEF`, `ANTI_CLERIC`, `ANTI_GOODRACE` with the broad [extra-flags](#object-extra-flags), and then `ANTI_OGRE`, `ANTI_DUERGAR`, `ANTI_DROWELF`, `ANTI_ILLITHID`, `ANTI_YUANTI`, `ANTI_LICH` and `ANTI_MAL`E` and that would do it.
+You can also just add together all the applicable anti fields if you'd prefer, however keep in mind that these flags tend to clutter up the text shown when you identify an object and the result could be ugly.
 
 While it's kind of tedious to add flags together for a specifically restricted item, the result is always  better than unrestricted gear. The more you restrict your equipment the less of a cookie-cutter feel the mud has. To do this, the TE program has a handy dandy calculator that lets you do this painlessly, and there are several excel based spreadsheets available that will do most of the work for you.
 
@@ -993,7 +1050,7 @@ If left blank, then this field defaults to zero.
 
 ### Weight
 
-The weight of the item in pounds. Pay special attention to this for weapons, particularly if you want a mob or player to be able to dual wield it. 
+The weight of the item in pounds. Pay special attention to this for weapons, particularly if you want a mob or player to be able to dual wield it.
 Try to give a weight to your items, as there is nothing quite as dull as a mud full of wt0 objects.
 
 ### Value
@@ -1007,7 +1064,7 @@ The cost to store the item in the reception overnight. (Right now is irrelevant 
 
 ## Object Affects
 
-* **Max:** Only up to 2 _affects_ may be set on an item. 
+* **Max:** Only up to 2 _affects_ may be set on an item.
 
 * **Equipped:** The affect is only applied when the character wears, wields or holds the item, fading upon removal of said item.
 
@@ -1031,12 +1088,12 @@ The cost to store the item in the reception overnight. (Right now is irrelevant 
 | ~~APPLY_AGE~~ | 9 | DO NOT USE |
 | ~~APPLY_CHAR_WEIGHT~~ | 10 | DO NOT USE |
 | ~~APPLY_CHAR_HEIGHT~~ | 11 | DO NOT USE |
-| APPLY_MANA | 12 | Adds PSP or Mana|
-| APPLY_HIT | 13 | Hit points|
-| APPLY_MOVE | 14 |Movement points|
-| ~~APPLY_GOLD~~ | 15 |DO NOT USE|
-| ~~APPLY_EXP~~ | 16 | DO NOT USE|
-| APPLY_AC | 17 |Negative value is beneficial|
+| APPLY_MANA | 12 | Adds PSP or Mana |
+| APPLY_HIT | 13 | Hit points |
+| APPLY_MOVE | 14 | Movement points |
+| ~~APPLY_GOLD~~ | 15 | DO NOT USE |
+| ~~APPLY_EXP~~ | 16 | DO NOT USE |
+| APPLY_AC | 17 | Negative value is beneficial |
 | APPLY_HITROLL | 18 | |
 | APPLY_DAMROLL | 19 | |
 | APPLY_SAVING_PARA | 20 | |
@@ -1044,73 +1101,78 @@ The cost to store the item in the reception overnight. (Right now is irrelevant 
 | APPLY_SAVING_PETRI | 22 | |
 | APPLY_SAVING_BREATH | 23 | |
 | APPLY_SAVING_SPELL | 24 | |
-| ~~APPLY_FIRE_PROT~~ | 25 |DO NOT USE|
-| ~~APPLY_AGILITY~~ | 26 | Replaced by 46|
-| ~~APPLY_POWER~~ | 27 | Replaced by 47|
-| ~~APPLY_CHARISMA~~ | 28 |Replaced by 48|
-| ~~APPLY_KARMA~~ | 29 | Replaced by 49 - NOT USED|
-| ~~APPLY_LUCK~~ | 30 | Replaced by 50 - NOT USED|
-| APPLY_STR_MAX | 31 | these will go over the 100 max|
-| APPLY_DEX_MAX | 32 |these will go over the 100 max|
-| APPLY_INT_MAX | 33 |these will go over the 100 max|
-| APPLY_WIS_MAX | 34 | these will go over the 100 max|
-| APPLY_CON_MAX | 35 | these will go over the 100 max|
-| APPLY_AGI_MAX | 36 | these will go over the 100 max|
-| APPLY_POW_MAX | 37 | these will go over the 100 max|
-| APPLY_CHA_MAX | 38 | these will go over the 100 max|
+| ~~APPLY_FIRE_PROT~~ | 25 | DO NOT USE |
+| ~~APPLY_AGILITY~~ | 26 | Replaced by 46 |
+| ~~APPLY_POWER~~ | 27 | Replaced by 47 |
+| ~~APPLY_CHARISMA~~ | 28 | Replaced by 48 |
+| ~~APPLY_KARMA~~ | 29 | Replaced by 49 - NOT USED |
+| ~~APPLY_LUCK~~ | 30 | Replaced by 50 - NOT USED |
+| APPLY_STR_MAX | 31 | These will go over the 100 max |
+| APPLY_DEX_MAX | 32 | These will go over the 100 max |
+| APPLY_INT_MAX | 33 | These will go over the 100 max |
+| APPLY_WIS_MAX | 34 | These will go over the 100 max |
+| APPLY_CON_MAX | 35 | These will go over the 100 max |
+| APPLY_AGI_MAX | 36 | These will go over the 100 max |
+| APPLY_POW_MAX | 37 | These will go over the 100 max |
+| APPLY_CHA_MAX | 38 | These will go over the 100 max |
 | ~~APPLY_KARMA_MAX~~ | 39 | NOT USED |
 | ~~APPLY_LUCK_MAX~~ | 40 | NOT USED |
 | ~~APPLY_STR_RACE~~ | 41 | NOT USED |
 | ~~APPLY_DEX_RACE~~ | 42 | NOT USED |
 | ~~APPLY_INT_RACE~~ | 43 | NOT USED |
-| ~~APPLY_WIS_RACE~~ | 44 | NOT USED|
+| ~~APPLY_WIS_RACE~~ | 44 | NOT USED |
 | ~~APPLY_CON_RACE~~ | 45 | NOT USED |
 | ~~APPLY_AGI_RACE~~ | 46 | NOT USED |
 | ~~APPLY_POW_RACE~~ | 47 | NOT USED |
 | ~~APPLY_CHA_RACE~~ | 48 | NOT USED |
-| ~~APPLY_KARMA_RACE~~ | 49 | NOT USED|
+| ~~APPLY_KARMA_RACE~~ | 49 | NOT USED |
 | ~~APPLY_LUCK_RACE~~ | 50 | NOT USED |
 | APPLY_MAGIC_RESIST | 51 | Maximum MR is 10% _untrue, think 15?_ |
-| APPLY_TRUE_STAT_STR | 53 | Adds Strength|
-| APPLY_TRUE_STAT_DEX | 54 | Adds Dexterity|
+| APPLY_TRUE_STAT_STR | 53 | Adds Strength |
+| APPLY_TRUE_STAT_DEX | 54 | Adds Dexterity |
 | APPLY_TRUE_STAT_AGI | 55 | Adds Agility |
-| APPLY_TRUE_STAT_CON | 56 |Adds Constitution |
-| APPLY_TRUE_STAT_POW | 57 |Add Power |
-| APPLY_TRUE_STAT_INT | 58 |Adds Intelligence |
-| APPLY_TRUE_STAT_WIS | 59 |Adds Wisdom |
+| APPLY_TRUE_STAT_CON | 56 | Adds Constitution |
+| APPLY_TRUE_STAT_POW | 57 | Add Power |
+| APPLY_TRUE_STAT_INT | 58 | Adds Intelligence |
+| APPLY_TRUE_STAT_WIS | 59 | Adds Wisdom |
 | APPLY_TRUE_STAT_CHA | 60 | Adds Charisma |
-| ~~APPLY_TRUE_STAT_LUCK~~ | 61 |Adds Luck - NOT USED |
+| ~~APPLY_TRUE_STAT_LUCK~~ | 61 | Adds Luck - NOT USED |
 | ~~APPLY_TRUE_STAT_KARMA~~ | 62 | Adds Karma - NOT USED |
 | SPELL_FOCUS_INVOCATION | 63 | Enhances spellcast invocation |
 | SPELL_FOCUS_ILLUSION | 64 | Enhances spellcast illusion |
 | SPELL_FOCUS_HEALING | 65 | Enhances spellcast healing |
-| SPELL_FOCUS_SUMMONING | 66 | Enhances spellcast summoning|
-| SPELL_FOCUS_PROTECTION | 67 | Enhances spellcast protection|
-| SPELL_FOCUS_NECROMANCY | 68 | Enhances spellcast necromancy|
-| SPELL_FOCUS_ENCHANT | 69 | Enhances spellcast enchantment|
-| SPELL_FOCUS_SPIRIT | 70 | Enhances spellcast spirit|
-| SPELL_FOCUS_NATURE | 71 | Enhances spellcast nature|
-| SPELL_FOCUS_ELEMENTAL | 72 | Enhances spellcast elemental|
+| SPELL_FOCUS_SUMMONING | 66 | Enhances spellcast summoning |
+| SPELL_FOCUS_PROTECTION | 67 | Enhances spellcast protection |
+| SPELL_FOCUS_NECROMANCY | 68 | Enhances spellcast necromancy |
+| SPELL_FOCUS_ENCHANT | 69 | Enhances spellcast enchantment |
+| SPELL_FOCUS_SPIRIT | 70 | Enhances spellcast spirit |
+| SPELL_FOCUS_NATURE | 71 | Enhances spellcast nature |
+| SPELL_FOCUS_ELEMENTAL | 72 | Enhances spellcast elemental |
 
 ### Affect Modifiers
 
 Below is an example of an item that will improve strength and armor class. Notice that you can choose to skip a line after for the modifiers or not, it doesn't matter:
-```
+
+```text
 A
 53 2
 A 17 -2
 ```
+
 **NOTE:** For those weird old stat adjustments #1-5, the stat will by modified by your number times 4.5 round down. Thus `A 1 2` is +9 strength, and `A 2 3` is +13 dexterity.
 
 ## Weapon Enchantments
 
-Weapon enchantments are magical properties that can be added to any weapon without the use of special procedures. There are currently 26 possible enchantments in the game, ranging from elemental damage to vampiric to keen (improved critical range) types. Some of these enchantments are invisible and work behind the scenes, while others can directly modify your damage messages. For instance, a longsword with a flaming enchantment would now show "Your powerful flaming slash barely wounds a tough old pirate". 
+Weapon enchantments are magical properties that can be added to any weapon without the use of special procedures. There are currently 26 possible enchantments in the game, ranging from elemental damage to vampiric to keen (improved critical range) types. Some of these enchantments are invisible and work behind the scenes, while others can directly modify your damage messages. For instance, a longsword with a flaming enchantment would now show "Your powerful flaming slash barely wounds a tough old pirate".
 The modifiers to damage messages are limited to two words at most, with various types taking precedence to keep the spam in check.
 
 These enchantments are currently only available to areamakers to add to new or existing weapons, but there are lots of future possibilities for customization with this system.
 
 ### Format
-**M [enchant type] [Damage%] [Frequency%] [Modifier] [Duration]**
+
+```text
+M [enchant type] [Damage%] [Frequency%] [Modifier] [Duration]
+```
 
 ### Enchantment Type
 
@@ -1143,22 +1205,27 @@ These enchantments are currently only available to areamakers to add to new or e
 | ENCHANT_W_FORCE | 26 | bash |
 
 ### Damage%
+
 Defaults to 100 if not set. Does nothing on certain enchantments.
 
 ### Frequency%
+
 How often this object's enchantment will fire.
 
 ### Modifier
+
 Values set here make it either easier or harder to get past a mob's natural resistances.
 
 ### Duration
+
 This is a special field that will work in different ways for some enchantments. Only those mentioned below will have any effect from this.
+
 * **Thundering** Duration measured in combat rounds
 * **Brilliant** Duration measured in "minutes" (based on ticks just like the spell)
 * **Force** Duration measured in pulses the mob is lagged (4 pulses = 1 second)
-	
 
 #### Notes
+
 * Weapon enchantments can be placed on any weapon from the object file just by adding a line. No coding is required.
   * You can mix and match any enchantments
   * You can't stack the same enchantment twice on a weapon.
@@ -1182,6 +1249,7 @@ This is a special field that will work in different ways for some enchantments. 
 * A negative resist will _increase_ damage from that source to the wearer.
 * Be mindful of the spelling and case of the names/abbreviations. For example: Resist type Slashing will not work, nor will resist type slash.
 
-## Related Pages:
+## Related Pages
+
 * [Generic Objects](Generic-Objects)
 * [ATD Devices](ATD-Devices)
