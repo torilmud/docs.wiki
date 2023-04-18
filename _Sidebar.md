@@ -1,27 +1,29 @@
-[Home](https://github.com/torilmud/docs/wiki)
+<!-- markdownlint-disable MD033 -->
+# [Home](https://github.com/torilmud/docs/wiki)
 
-[Conditions](https://github.com/torilmud/docs/wiki/Conditions)
+## [Conditions](https://github.com/torilmud/docs/wiki/Conditions)
 
-<details><summary>[[Area Docs|Area-Docs]]</summary>
+## <details><summary>[Area Docs](Area-Docs.md)</summary>
+
 <p>
 
-* [Zone Config](Zone-Config)
+* [Zone Config](Zone-Config.md)
 
-* [Zon File](Zon-File)
+* [Zon File](Zon-File.md)
 
-* [Wld File](Wld-File)
+* [Wld File](Wld-File.md)
 
-* [Mob File](Mob-File)
+* [Mob File](Mob-File.md)
 
-* [Obj File](Obj-File)
+* [Obj File](Obj-File.md)
 
-* [Shp File](Shp-File)
+* [Shp File](Shp-File.md)
 
-* [Qst File](Qst-File)
+* [Qst File](Qst-File.md)
 
-* [Soc File](Soc-File)
+* [Soc File](Soc-File.md)
 
-* [Pow File](Pow-File)
+* [Pow File](Pow-File.md)
 
 </p>
 </details>
@@ -64,7 +66,6 @@
 * [Subzones](Zone-Config#subzones)
 * [Distros](Zone-Config#distros)
 * [Havenport Example .config](Example-.config)
-
 
 </p>
 </details>
