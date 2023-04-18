@@ -3,27 +3,26 @@
 
 ## [Conditions](https://github.com/torilmud/docs/wiki/Conditions)
 
-## <details><summary>[Area Docs](Area-Docs)</summary>
-
+<details><summary>[Area Docs](Area-Docs)</summary>
 <p>
 
-* [Zone Config](Zone-Config.md)
+* [Zone Config](Zone-Config)
 
-* [Zon File](Zon-File.md)
+* [Zon File](Zon-File)
 
-* [Wld File](Wld-File.md)
+* [Wld File](Wld-File)
 
-* [Mob File](Mob-File.md)
+* [Mob File](Mob-File)
 
-* [Obj File](Obj-File.md)
+* [Obj File](Obj-File)
 
-* [Shp File](Shp-File.md)
+* [Shp File](Shp-File)
 
-* [Qst File](Qst-File.md)
+* [Qst File](Qst-File)
 
-* [Soc File](Soc-File.md)
+* [Soc File](Soc-File)
 
-* [Pow File](Pow-File.md)
+* [Pow File](Pow-File)
 
 </p>
 </details>

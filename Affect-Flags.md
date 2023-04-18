@@ -6,7 +6,7 @@ The 1st set of special affects for mobs and objects.
 
 The Special Affect 1, 2, and 3 flags apply to both objects AND mobs.
 
-Since you can also use them in [[powers|Pow-File]] and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
+Since you can also use them in [powers](Pow-File) and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
 
 | Flag Name | Bit Value | Description |
 | :--- | :--- | :--- |
@@ -41,7 +41,7 @@ The 2nd set of special affects for mobs and objects.
 
 The Special Affect 1, 2, and 3 flags apply to both objects AND mobs.
 
-Since you can also use them in [powers](Pow-File.md) and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
+Since you can also use them in [powers](Pow-File) and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
 
 | Flag Name | Bit Value | Description |
 | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ The 3rd set of special affects for mobs and objects.
 
 The Special Affect 1, 2, and 3 flags apply to both objects AND mobs.
 
-Since you can also use them in [powers](Pow-File.md) and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
+Since you can also use them in [powers](Pow-File) and procs with SET_CBIT() a full list of these flags can be found [below](#full-affect-flag-list).
 
 | Flag Name  | Bit Value | Description |
 | :--- | :--- | :--- |
