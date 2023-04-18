@@ -1,4 +1,6 @@
-```
+# Example .tpl
+
+```json
 {
   "name": "default",
   "commands": [
