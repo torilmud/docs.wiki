@@ -47,7 +47,7 @@ _*Example:*_
 
 ## Special Flags
 
-| Flag Name | These can only be set using the method 2 [detailed above](https://github.com/torilmud/torilmud/wiki/Mob-Act#method-2-flag-line) |
+| Flag Name | These can only be set using the method 2 [detailed above](https://github.com/torilmud/docs/wiki/Mob-Act#method-2-flag-line) |
 | :--- | :--- |
 | AUTO_HUNT | new mob flag that will add all players inside of the mob's zone to their memory. If the mob is also flagged as a hunter, they will automatically start hunting. Note that they only add into their memory those players that they would be aggressive to according to their flags, like AGG_EVIL, AGG_GOODRACE and related flags. |
 | STAY_SUBZONE | new mob flag that will ensure the mob is confined to the [subzone](Wld-File#subzone) it's loaded in. |

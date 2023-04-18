@@ -42,7 +42,7 @@ for loading zone templates, which contain all of the commands used to load NPCs,
 
 ## Color Palette
 
-See: [Colors - Palettes](https://github.com/torilmud/torilmud/wiki/Colors#palettes)
+See: [Colors - Palettes](https://github.com/torilmud/docs/wiki/Colors#palettes)
 
 ## Zone Templates
 

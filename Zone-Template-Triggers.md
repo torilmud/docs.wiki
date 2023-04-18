@@ -30,7 +30,7 @@ examples and trigger-specific fields.
 * **trigger**: The type of trigger.
 * **resetTime** (optional): The amount of time in _pulses_ (1/4th of a second) before this trigger can reset after being activated.
 * **chance** (optional): The percentage chance for this trigger to activate when triggered.
-* **roomFilter** (optional): Only activate if the event takes place in a room that matches this filter. Uses the standard [room target field](https://github.com/torilmud/torilmud/wiki/Zone-Templates-%5BWIP%5D#load-rooms).
+* **roomFilter** (optional): Only activate if the event takes place in a room that matches this filter. Uses the standard [room target field](https://github.com/torilmud/docs/wiki/Zone-Templates#load-rooms).
 * **npcVnum**: The vnum of the NPC to trigger on.
 * **itemVnum**: The vnum of the item to trigger on.
 * **roomVnum**: The vnum of the room to trigger on.
