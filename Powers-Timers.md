@@ -1,3 +1,6 @@
+
+[//]: # (Info for timerOptions is found in 5.json under domains)
+
 # Powers: Timers
 
 The timer option is an array of options that can contain up to three values.
