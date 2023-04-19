@@ -1,3 +1,5 @@
+# Zone Templates
+
 Zone templates are where zones come alive. A template is a collection of commands and triggers that handle loading NPCs and items throughout the zone. Templates, combined with config files, replace the old `.zon` files.
 
 ## Features
@@ -21,7 +23,7 @@ Zone templates are where zones come alive. A template is a collection of command
 
 A template file consists of a name, a list of commands, and a list of triggers.
 
-```
+```json
 {
   "name": "example",
   "commands": [
@@ -82,7 +84,7 @@ The following fields are standard and can be used in any zone command:
 
 * **chance**: The percentage chance from 1-100 that this command will be executed at each reset. If omitted, the default chance is 100%.
 
- * **delay**: The time in ticks (1/4 of a second) until the command is executed. You can use this to delay loading something until some time after a boot or a reset.
+* **delay**: The time in ticks (1/4 of a second) until the command is executed. You can use this to delay loading something until some time after a boot or a reset.
 
 * **chain**: If `true`, the current command will only execute if the previous command was successful. This is useful for chaining together multiple commands triggered by a single rare load.
 
@@ -100,7 +102,7 @@ The items field is commonly used when loading NPCs or filling chests and the lik
 * **reload**: Controls whether this item can reload after the first execution. Optional. Defaults to `false`.
 * **quantity**: Use this when loading a limited amount of items with a zone command whose quantity is greater than 1. The item will then only load x number of times regardless of how many NPCs are loaded from the command. If left blank, the item will load the same number of times specified in the command quantity. See the second example below.
 
-```
+```json
   {
       "comment": "Master Chef",
       "command": "load npc",
@@ -117,7 +119,7 @@ The items field is commonly used when loading NPCs or filling chests and the lik
 
 In the next example, we load 8 burly sailors all over the zone. Only one of them has a shiny golden ring that loads at boot though, so by setting the `quantity` on the `item` field to 1, it will limit loading them on just the first sailor. If omitted, it would load 8 of them at boot.
 
-```
+```json
   {
       "comment": "Burly Sailors",
       "command": "load npc",
@@ -152,18 +154,18 @@ This field is used in most zone commands and triggers to define a subset of room
 * **subzone**: A subzone name to restrict the load to. Used with the vnum range fields.
 * **distro**: The name of a distro to use for loading. Defined in the template config file.
 
-```
+```json
 "loadRooms": {
   "vnumStart": 98300,
   "vnumEnd": 98399,
   "sector": "desert",
-  "subzone": desert
+  "subzone": "desert"
 }
 ```
 
 In the following example, we load 8 burly sailors from the same command, specifying where and how many to load in the loadRooms array:
 
-```
+```json
   {
       "comment": "Burly Sailors",
       "command": "load npc",
@@ -188,7 +190,7 @@ This field contains all of the flags used throughout the game.
 * **templates**: A list of racial templates to apply.
 * **exitFlags**: A list of exit flags to apply.
 
-```
+```json
 "flags": {
   "npc": ["aggressive"],
   "templates": ["undead"],
@@ -204,7 +206,7 @@ The template load field contains a few standard fields used in template loading.
 * **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are _overlay_ or _replace_. It will default to _overlay_.
 * **chance**: This is the 0-100% chance to load the template. Defaults to 100.
 
-```
+```json
 "template": {
   "name": "NPCs",
   "mode": "overlay"
