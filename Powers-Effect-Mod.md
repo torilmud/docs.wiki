@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 8.json under domains)
+
 # Powers: Effect Mods
 
 * `Spiked Shield`
