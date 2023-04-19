@@ -1,12 +1,15 @@
+# Zone Template Triggers
+
 Zone triggers allow you to execute a list of command based on some kind of event occurring in the zone. Any zone command can
 be executed by a trigger. These triggers are a great way to create dynamic events in zones.
 
 Triggers are stored in the `.tpl` zone template files. See the documentation for zone templates for more information.
 
 ## Example
+
 The following trigger will load NPC 98305 whenever NPC 98301 is killed in the zone. It will only go off once every 10 seconds.
 
-```
+```json
   {
       "trigger": "NPC Death",
       "npcVnum": 98301,
@@ -36,12 +39,11 @@ examples and trigger-specific fields.
 * **roomVnum**: The vnum of the room to trigger on.
 * **squadVnum**: The vnum of the squad to trigger on.
 
-
 ## Trigger: NPC Death
 
 Trigger off an NPC's death.
 
-```
+```json
 {
       "trigger": "NPC Death",
       "npcVnum": 98301,
@@ -58,7 +60,7 @@ Trigger off an NPC's death.
 
 Trigger when all NPCs have been cleared from the zone or rooms matching the filter.
 
-```
+```json
 {
       "trigger": "NPC Clear",
       "npcVnum": 98301,
@@ -83,7 +85,7 @@ of the NPC healing.
 
 This example will trigger when NPC 98301 hits 50% health for the first time:
 
-```
+```json
 {
       "trigger": "NPC Health",
       "npcVnum": 98301,
@@ -101,7 +103,7 @@ This example will trigger when NPC 98301 hits 50% health for the first time:
 
 Trigger off a squad's death.
 
-```
+```json
 {
       "trigger": "Squad Death",
       "npcVnum": 98301,
@@ -118,7 +120,7 @@ Trigger off a squad's death.
 
 Trigger when all squads have been cleared from the zone or rooms matching the filter.
 
-```
+```json
 {
       "trigger": "Squad Clear",
       "npcVnum": 98301,
@@ -140,7 +142,7 @@ Trigger when all NPCs have been cleared from the rooms matching the filter.
 
 This example will trigger when all NPCs are cleared from 98300, 98325, and 98375.
 
-```
+```json
 {
       "trigger": "Room Clear",
       "roomFilter": {
@@ -161,7 +163,7 @@ Trigger off of a PC's death either in the whole zone or rooms matching the filte
 
 The following will trigger whenever a PC dies in a room set to subzone 2.
 
-```
+```json
 {
       "trigger": "PC Death",
       "roomFilter": {
@@ -184,7 +186,7 @@ Trigger off of a PC using a specific power anywhere in the zone or in a room mat
 
 This example will trigger whenever a PC uses the power Ice Storm in a room between 98325 and 98330.
 
-```
+```json
 {
       "trigger": "PC Use Power",
       "name": "Ice Storm",
@@ -201,12 +203,11 @@ This example will trigger whenever a PC uses the power Ice Storm in a room betwe
     }
 ```
 
-
 ## Trigger: PC Enter Room
 
 Triggers whenever a PC enters the specified room.
 
-```
+```json
 {
       "trigger": "PC Enter Room",
       "roomVnum": 98350,
@@ -224,12 +225,13 @@ Triggers whenever a PC enters the specified room.
 Triggers whenever a PC takes an item from a room matching the filter.
 
 This example will trigger when item 98301 is taken from room 98325.
-```
+
+```json
 {
       "trigger": "Take Item",
       "itemVnum": 98301,
       "roomFilter": {
-        vnum: 98325
+        "vnum": 98325
       },
       "commands": [
         {
@@ -245,12 +247,13 @@ This example will trigger when item 98301 is taken from room 98325.
 Triggers whenever a PC drops an item in a room matching the filter.
 
 This example will trigger when item 98301 is dropped in a forest sector room.
-```
+
+```json
 {
       "trigger": "Drop Item",
       "itemVnum": 98301,
       "roomFilter": {
-        sector: "forest"
+        "sector": "forest"
       },
       "commands": [
         {
@@ -266,7 +269,8 @@ This example will trigger when item 98301 is dropped in a forest sector room.
 Triggers whenever an exit flag is changed to the matching state.
 
 This example will trigger whenever the south exit in 98325 is opened.
-```
+
+```json
 {
       "trigger": "Exit Change",
       "state": "open",
