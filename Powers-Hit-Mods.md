@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 6.json under domains)
+
 # Powers: Hit Mods
 
 * `Mounted Target`
