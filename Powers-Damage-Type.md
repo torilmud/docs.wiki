@@ -1,3 +1,5 @@
+# Powers: Damage Types
+
 * `slashing`
 * `bludgeoning`
 * `piercing`
