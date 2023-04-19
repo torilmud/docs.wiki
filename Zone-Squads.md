@@ -11,7 +11,7 @@ Squads are a simple way to load groups of ranked mobs. They have several advanta
 
 Squads are defined in a JSON file with the naming convention `zonename.squad`, and bundled alongside the other area files.  Here's an example file, followed by explanations of each field:
 
-````
+```json
 {
   "squads": [
     {
@@ -49,7 +49,7 @@ Squads are defined in a JSON file with the naming convention `zonename.squad`, a
     }
   ]
 }
-````
+```
 
 ### Fields
 
@@ -81,7 +81,7 @@ The available squad ranks are, in order:
 
 There are higher mob ranks, but they are reserved for non-squad mobs, like zone bosses. To set the rank on a mob, put a `RANK: <rank name>` line at the end of their mob file entry, like this:
 
-````
+```text
 #91555
 watchman guard captain~
 &+Lthe elite captain of the watch&N~
@@ -98,7 +98,7 @@ PH 0 0 US.U.UV
 0.5.31.10 75000
 131 131 1
 RANK: Elite
-````
+```
 
 ### Squad sizes
 
@@ -127,41 +127,41 @@ By default, the highest ranking mob in a squad is the leader. If that leader die
 
 Squads are loaded in the .zon file with the `Q` command, which follows this format:
 
-````
+```text
 Q <if flag> <squad id> <room> <squad size>
-````
+```
 
 For example, this command will load a medium sized squad 91100 in room 21:
 
-````
+```text
 Q 0 91100 21 4
-````
+```
 
 You can also resize an existing squad with the `U` command, which follows this format:
 
-````
+```text
 U <if flag> <squad id> <room> <new size>
-````
+```
 
 This one is a little more complex. Only the `new size` argument is required here, because this command can resize either: all squads in the zone, all squads matching the squad id in the zone,  all squads in a particular room, or all squads matching the squad id in a room. Here's a few examples:
 
 Resize all squads in zone to be large:
 
-````
+```text
 U 0 0 0 5
-````
+```
 
 Resize all 91100 id squads to be large:
 
-````
+```text
 U 0 91100 0 5
-````
+```
 
 Resize all 91100 id squads in room 21 to be large:
 
-````
+```text
 U 0 91100 21 5
-````
+```
 
 ### Squad refresh and zone resets
 
@@ -171,7 +171,6 @@ For example. let's say you loaded a medium squad in room 21. That squad wandered
 
 ### Squad options
 
-Squads have a single special option at the moment, that can be specified in the `options` field. 
+Squads have a single special option at the moment, that can be specified in the `options` field.
 
-* **Fixed ranks**: When set, this will choose just one mob vnum for each rank. This creates more uniform looking squads, and can be helpful if you'd like to have a lot of different options for minions or veterans, but you only want one type for each squad. 
-
+* **Fixed ranks**: When set, this will choose just one mob vnum for each rank. This creates more uniform looking squads, and can be helpful if you'd like to have a lot of different options for minions or veterans, but you only want one type for each squad.
