@@ -1,3 +1,5 @@
+# Powers: Triggers
+
 * `Combat Hit`
 * `Combat Message`
 * `Critical hit`
