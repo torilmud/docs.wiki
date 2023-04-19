@@ -1,9 +1,11 @@
+# Zone Config
+
 The zone config file is used to set overall zone flags and settings. It also serves as the initial entry point
 for loading zone templates, which contain all of the commands used to load NPCs, items, squads, etc.
 
 ## Example
 
-```
+```json
 {
   "name": "God Rooms",
   "id": 0,
@@ -24,6 +26,7 @@ for loading zone templates, which contain all of the commands used to load NPCs,
 }
 
 ```
+
 ## Fields
 
 * **name**: The name of the zone.
@@ -56,13 +59,13 @@ Zones can have as many templates as needed, and they can be stored in subdirecto
 
 Wherever you load a template, the format follows a standard JSON object that looks like this:
 
-````
+```json
 {
   "name": "standard",
   "mode": "overlay",
   "chance": 100
 }
-````
+```
 
 * **name**: This is the name of the template to load. This should match the `name` field in the template file that you want to load. You can also load your old .zon file using this as well to make a hybrid of both versions. The name must be `legacy` to load that file as a template.
 * **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are _overlay_ or _replace_. It will default to _overlay_.
@@ -72,7 +75,7 @@ Wherever you load a template, the format follows a standard JSON object that loo
 
 Use this field to load a list of templates. You can assign a chance to template loads here to handle rare events. For instance, you may want to load all of your standard templates here as well as an "invasion" style template that has a chance to load, like this:
 
-```
+```json
   "templateLoadList": [
     {
       "name": "Doors",
@@ -94,7 +97,7 @@ Use this field to load a list of templates. You can assign a chance to template 
 
 Use this field to randomly load just one template from a list. This can be used in conjunction with `templateLoadList`. This could be used for selecting between various invasions or are load patterns in a boot.  For example, you could use something like the below to randomly select between a different invasion each boot. Note that the `chance` field is processed _after_ a template has been selected. So in this case, there is an equal chance to select any of the invasions below, but each one then has to pass a 5% check to actually be loaded.
 
-```
+```json
   "templateLoadSingle": [
     {
       "name": "Fire Giant Invasion",
@@ -118,7 +121,7 @@ Use this field to randomly load just one template from a list. This can be used 
 
 Subzones are collections of rooms within a zone that are grouped together. You can use limit NPCs to these subzones and also use them as a target for loading NPCs and items. Subzones can be defined in the `.config` file and the specified rooms will be automatically configured as belonging to their subzone. A room can only belong to one subzone at a time.
 
-```
+```json
 "subzones": [
     {
       "id": 1,
@@ -144,7 +147,7 @@ Subzones are collections of rooms within a zone that are grouped together. You c
 
 Distros are a simple collection of rooms used to distribute NPCs and items randomly to an area in your zone. Rooms can belong to an infinite number of distros. They look similar to subzones:
 
-```
+```json
 "distros": [
     {
       "name": "Exterior Beach",
