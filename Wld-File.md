@@ -1,19 +1,18 @@
-#Wld File
+# Wld File
 
 The *.wld file, or the world file, contains all the rooms in your zone. It is loaded once and only once at boot.
 
-
 _**Notes:**_
-* **First Line:** The first line of the file should be: _<*> File Version 1 <*>_
-* **Last Line:** There must be a blank line at the bottom of the file.
 
+* **First Line:** The first line of the file should be: _<\*> File Version 1 <\*>_
+* **Last Line:** There must be a blank line at the bottom of the file.
 
 ## Wld File Format
 
 | Room Format | Example Room |
 | :--- | :--- |
-| #[room number](#room-number) | #70004 | 
-| [room title](#room-title)~ | &+RThe Main Road&N~ | 
+| #[room number](#room-number) | #70004 |
+| [room title](#room-title)~ | &+RThe Main Road&N~ |
 | [room description](#room-description) | &+L This road is the vital vein of the community. Wagons |
 | | &+Land packages are carried down this road from the northern |
 | | &+Lstores on Market Square to the gates towards the south. |
@@ -22,8 +21,8 @@ _**Notes:**_
 | | &+Loff to the east, and the bones of dead humans litter the |
 | | &+Lroadway. A hatch is visible against the side of a building |
 | | &+Lto the east, and you see a sign at the end of the road.&N |
-| ~ | ~ | 
-| [\<zone #\>](#zone-number) [\<room flags\>](#room-flags) [\<sector type\>](#sector-types) [\<Length\> \<Width\> \<Height\>](#length-width-height) | 700 1 1 30 75 500 | 
+| ~ | ~ |
+| [\<zone #\>](#zone-number) [\<room flags\>](#room-flags) [\<sector type\>](#sector-types) [\<Length\> \<Width\> \<Height\>](#length-width-height) | 700 1 1 30 75 500 |
 | Human Readable Fields: | |
 | (optional) [FLAGS:](#room-flags) | FLAGS: magic light, heal |
 | (optional) [SECTOR:](#sector-types) | SECTOR: city |
@@ -33,35 +32,41 @@ _**Notes:**_
 | | ~ |
 | | 0 0 70007 |
 | [trap fields](Traps#trapped-exits) (optional) | door trap trapdoor secret hatch~ |
-| | 17 0 70005 1 1 10 100 0 0 100 | 
+| | 17 0 70005 1 1 10 100 0 0 100 |
 | [extra descriptions] | E |
 | | sign~ |
 | | &+rA smear of blood covers the name of the town.&N|
 | | ~ |
-| S _**Must be capitalized**_ | S| 
+| S _**Must be capitalized**_ | S|
 
 * **Human Readable Fields:** These are new and are completely optional. If used, the flags should be delimited by commas. They can take the place of the additive flags or be used in addition to them.
 
 ## Room Basics
 
 ### Room Number
+
 A unique number for the given room. No two rooms may have the same number. The room number must always increase when browsing down the world file (but increments can be larger than one).
 Placing rooms in your .wld file out of order or out of your zone's range will lead to bootup errors.
 
 ### Room Title
+
 This name is the "title" of the room. Please note that all room titles should be capitalized. i.e. all the major words except ones like, and, the, of, etc need to be capitalized. You can use [ANSI](Colors) here.
 
 ### Room Description
+
 This is the general description of the room.
+
 * It must be indented with 3 spaces on the first line (don't use tab) as well as at least 5 lines long.
 * Reusing descriptions is discouraged.
 * Descriptions should be objective, avoid the use of personal pronouns. Don't assume the player is in the room when writing the description as there are many ways to see into a room from elsewhere. (Example: Clairvoyance)
 * Don't put actions or activity into the room description, save these for echoes in the social file.
 
 ### Zone Number
+
 The number of the zone in which this room is located. This number is used for resetting zones and monster zone movement. The number usually equals the room numbers divided by 100 , i.e. zone 700 would contain rooms 70000-70099.
 
 ### Length, Width, Height
+
 _**No Longer Used**_
 
 The length, width and height of rooms can be set manually or auto-created on by testmud when the files are converted. Make sure you talk to your areas supervisor before manually setting these values as they can affect your zone in very subtle ways, for example: aggro archer's not firing from adjacent rooms, falling damage increasing by too much, rooms becoming single file without the actual flag.
@@ -86,18 +91,18 @@ The length, width and height of rooms can be set manually or auto-created on by 
 | JAIL | 16384 | 15 | This is a jail cell, used only in hometowns! |
 | NO_TELEPORT | 32768 | 16 | Can't teleport/gate to or from these rooms. |
 | NO_CAMP | 65536 | 17 | Voiding or camping here will send players to a safe room |
-| HEAL | 131072 | 18 | /* You regain stats twice as fast here */ _I call bullshit on psp regen with this flag, go ahead prove me wrong -G_ |
+| HEAL | 131072 | 18 | _**You regain stats twice as fast here**_ _I call bullshit on psp regen with this flag, go ahead prove me wrong -G_ |
 | NO_HEAL | 262144 | 19 | Inhibits all regeneration. _Confirmed for hp regen at least_ |
 | DOCKABLE | 1048576 | 21 | Room is used by ocean going ships to load and unload. |
 | MAGIC_DARK | 2097152 | 22 | Room has a magic darkness cast on it. |
 | MAGIC_LIGHT | 4194304 | 23 | Room has a magic light spell cast on it. |
 | NO_SUMMON | 8388608 | 24 | Cannot summon or be summoned to or from this room |
 | BURNING | 67108864 | 27 | Room on fire, players take damage unless protected |
-| ROOM_AIRY_WATER | 536870912 | 30 | /* Breathable underwater room */ Underwater but you can breath |
+| ROOM_AIRY_WATER | 536870912 | 30 | _**Breathable underwater room**_ Underwater but you can breath |
 | ROOM_SOLID_FOG | 1073741824 | 31 | Blocks farsee, archery missiles, pc's track skill, sunblind and scanning. |
 | MAGIC_OK | 2147483648 | 32 | Magic OK to use if zone is !magic |
-| PSPREGEN | 34359738368 | 36 | /* accelerated PSP regeneration rate */ _looks like it works_ |
-| ROOM_GLOBE_OF_DARKNESS | 137438953472 | 38 | /* room is under the effect of a globe of darkness, wankers using ultravision wont be blinded */ |
+| PSPREGEN | 34359738368 | 36 | _**accelerated PSP regeneration rate**_ _looks like it works_ |
+| ROOM_GLOBE_OF_DARKNESS | 137438953472 | 38 | _**room is under the effect of a globe of darkness, wankers using ultravision wont be blinded**_ |
 | ROOM_MUD | 2199023255552 | 42 | Affected by _rock to mud_ spell, (can't bash) |
 | ROOM_ROCK | 4398046511104 | 43 | Affected by _mud to rock_ spell |
 | ROOM_INN | 17592186044416 | 45 | This flag is required for the storage command to work. |
@@ -155,12 +160,12 @@ Sector type has an influence on many things, not just movement cost and a mob's 
 
 ## Subzones
 
-Sub zones are a new way or expressing arbitrary sections inside of a zone. Each room can be tagged with a subzone number from 1 to 32,768. Mobs with the new [STAY_SUBZONE](Mob-Act) flag will respect their subzone boundaries just as they do with zone boundaries - they won't hunt or move outside of their subzone for any reason. We can use this to set up sections inside of zones where patrols and hunters will not leave. This also works nicely with the new AUTO_HUNT flag. 
+Sub zones are a new way or expressing arbitrary sections inside of a zone. Each room can be tagged with a subzone number from 1 to 32,768. Mobs with the new [STAY_SUBZONE](Mob-Act) flag will respect their subzone boundaries just as they do with zone boundaries - they won't hunt or move outside of their subzone for any reason. We can use this to set up sections inside of zones where patrols and hunters will not leave. This also works nicely with the new AUTO_HUNT flag.
 
-Note: Subzones are exclusive to each zone, so even if two zones connect to each other, and both rooms in zone A and zone B are marked with the same sub zone number, the mob will not cross over. 
+Note: Subzones are exclusive to each zone, so even if two zones connect to each other, and both rooms in zone A and zone B are marked with the same sub zone number, the mob will not cross over.
 
-```
-#70004	
+```text
+#70004
 &+RThe Main Road&N~ 
 &+L This road is the vital vein of the community. Wagons 
 &+Land packages are carried down this road from the northern 
@@ -170,8 +175,8 @@ Note: Subzones are exclusive to each zone, so even if two zones connect to each 
 &+Loff to the east, and the bones of dead humans litter the 
 &+Lroadway. A hatch is visible against the side of a building 
 &+Lto the east, and you see a sign at the end of the road.&N 
-~	
-700 1 1 30 75 500	
+~
+700 1 1 30 75 500
 FLAGS: magic light, heal 
 SECTOR: city 
 SUBZONE: 23 
@@ -187,8 +192,10 @@ S
 ```
 
 ## Direction Fields
+
 **Format:**
-```
+
+```text
 D[exit number]
 [exit description, (*optional*)]
 ~
@@ -197,6 +204,7 @@ D[exit number]
 ```
 
 ### Exit number
+
 The direction the exit leads to. It is one of:
 
 | | |
@@ -209,12 +217,15 @@ The direction the exit leads to. It is one of:
 | Down | 5 |
 
 ### Exit Description
+
 Exit descriptions are currently not visible thanks to the "scan" command.
 
 ### Keyword list
+
 Used for commands like open and close. Should be 'door' for ordinary doors but can have multiple entries, like door, secret, entrance, trapdoor - all separated by spaces....
 
 ### Door Flag
+
 | | |
 | :--- | :--- |
 | These first four values are not additive, pick only one.| |
@@ -230,8 +241,10 @@ Used for commands like open and close. Should be 'door' for ordinary doors but c
 The state of the doors after reset may be controlled by a command in the [door reset-command table](Zon-File#door-zone-commands) (see the [zon](Zon-File) file). The default state of a door is open (0).
 
 ### Key Number
-The number of the object which can unlock/lock the door. If [Door flag] is 0, the value of this field is ignored. 
+
+The number of the object which can unlock/lock the door. If [Door flag] is 0, the value of this field is ignored.
 _To make the door magical and open only when a special word is spoken (like the magic gate east of WD), make this field -2. The last word in the door [keyword list] will be the triggering word._
 
 ### To Room
+
 The virtual number of the room to which the exit leads.
