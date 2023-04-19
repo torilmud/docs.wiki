@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 15.json under domains)
+
 # Powers: Effect Options
 
 * `Heal Over Max`
