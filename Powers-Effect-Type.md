@@ -1,3 +1,5 @@
+# Powers: Effect Types
+
 * `Age`
 * `Animate Corpse`
 * `Attack`
