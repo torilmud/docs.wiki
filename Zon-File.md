@@ -1,4 +1,5 @@
 <!-- markdownlint-disable MD033 -->
+<!-- markdownlint-disable MD036 -->
 # Zon File
 
 _**This file is being retired in favor of the new .config and .tpl files**_
