@@ -1,14 +1,15 @@
+<!-- markdownlint-disable MD026 -->
 # General Social File Fields
 
 These are the general fields for social commands. The PATH type has a few special commands listed towards the bottom of the page.
 
-#### MOB:
+## MOB:
 
 **Format:** `MOB: [vnum] [social type]`
 
-Lists the vnum of the mob that will perform, and the type of social the entry refers to, be it [LIST](Soc-File#periodic-action-lists-1), [PATH](Soc-File#paths-1), [PERIODIC](Soc-File#periodic-actions-1), [TIMED](Soc-File#timed-actions-1), or [TRIGGER](Soc-File#reply-triggers-1).
+Lists the vnum of the mob that will perform, and the type of social the entry refers to, be it [LIST](Soc-File#periodic-action-lists), [PATH](Soc-File#paths), [PERIODIC](Soc-File#periodic-actions), [TIMED](Soc-File#timed-actions), or [TRIGGER](Soc-File#reply-triggers).
 
-#### FLAG:
+## FLAG:
 
 **Format:** `FLAG: [value] [description]`
 
@@ -25,44 +26,44 @@ This flag value specifies the conditions under which the action will be performe
 
 * **Note:** The way the flags work, targeting flags cannot be used in conjunction with wands effectively, because the arguments pass  as _Command -> USE_TARGET -> Arguments_ effectively resulting in _'use' 'pc name' 'wand name'_
 
-#### CHANCE:
+## CHANCE:
 
 **Format:** `CHANCE: [value]`
 
 The chance that the action will be performed. The chance works by specifying a number, then the computer rolls a random number between 0 and the number you picked, and if it picks 0, the command is performed. So, a chance of 0 means it always happens, 1 = 50% of the time the action will happen, 2 = 33%, and so on.
 
-#### DELAY:
+## DELAY:
 
 **Format:** `DELAY: [value]`
 
 This sets the delay (in ticks) before the action is performed. 4 ticks = 1 second, so multiply the number of seconds you want the mob to delay by 4. For example, putting "20" in this field would result in the mob delaying for 5 seconds.
 _Note that for social chains the delay is always counted from the moment the first action is performed, not the last action._
 
-#### HOUR:
+## HOUR:
 
 **Format:** `HOUR: [value]`
 
 The mud hour to trigger on. Valid hours are 0-23.
 
-#### TRIGGER:
+## TRIGGER:
 
 **Format:** `TRIGGER: [command #]`
 
 The [command number](Commands) of the trigger.
 
-#### ACTION:
+## ACTION:
 
 **Format:** `ACTION: [command #]`
 
 The [command number](Commands) of the action to be performed
 
-#### Arguments/Parameters
+## Arguments/Parameters
 
-These are the arguments for the action to be performed. Basically, whatever you put in here is appended to the end of the command. For example, if the Action was _"say"_, you would type in the message here, resulting in _"say [message]"_. If the Action was _"cast"_, you would type in "_'spell name'_" here, resulting in _"cast '[spell name]'"_. You can also specify another mob for a target in here, for example, if the Action was _"poke"_ and the argument was _"captain"_, the final command would be _"poke captain"_. See the examples on each social type for more details. 
-[ANSI](Colors) color is allowed in this field, and it may take up as many lines as you need. 
+These are the arguments for the action to be performed. Basically, whatever you put in here is appended to the end of the command. For example, if the Action was _"say"_, you would type in the message here, resulting in _"say [message]"_. If the Action was _"cast"_, you would type in "_'spell name'_" here, resulting in _"cast '[spell name]'"_. You can also specify another mob for a target in here, for example, if the Action was _"poke"_ and the argument was _"captain"_, the final command would be _"poke captain"_. See the examples on each social type for more details.
+[ANSI](Colors) color is allowed in this field, and it may take up as many lines as you need.
 This field is followed by a `~` on the following line.
 
-#### DONE
+## DONE
 
 **Format:** `DONE`
 
@@ -72,14 +73,14 @@ Signifies the end of the current entry.
 
 These fields are specific to the Path type of social.
 
-#### ID:
+## ID:
 
 **Format:** `ID: [number]`
 
-Specifies the ID number of the Path as it relates to this MOB. Every path that you define for a specific mob must have a unique ID as this is how you will call the path from a [TRIGGER](Soc-File#reply-triggers-1) or [PERIODIC](Soc-File#periodic-actions-1). 
-If the [PATH](Soc-File#paths-1) is meant to be an automatic patrol, set the ID to '0'. Otherwise, it must be a positive number. _Paths with an ID greater than zero will NOT activate until they are called from another command._
+Specifies the ID number of the Path as it relates to this MOB. Every path that you define for a specific mob must have a unique ID as this is how you will call the path from a [TRIGGER](Soc-File#reply-triggers) or [PERIODIC](Soc-File#periodic-actions).
+If the [PATH](Soc-File#paths) is meant to be an automatic patrol, set the ID to '0'. Otherwise, it must be a positive number. _Paths with an ID greater than zero will NOT activate until they are called from another command._
 
-#### TYPE:
+## TYPE:
 
 **Format:** `TYPE: [number]`
 
@@ -94,14 +95,15 @@ This field specifies the type of PATH. Use the number of the path type below.
 * **PATHTYPE_SEEK:** `4`
   * This path type is a little different. In SEEK you define only the target room you want the mob to go to. The mob will then track to that room via the shortest route possible, and then stop moving.
 
-#### ROOMS:
+## ROOMS:
 
 **Format:** `ROOMS: [comma separated list of room vnums]`
 
-This field is the meat of the PATH. In this field, list every room vnum in the path IN ORDER, from start to finish. These are the rooms that the MOB will travel through. List each room vnum separated by a space *all on one line*. _Note that `PATHTYPE_SEEK` only requires one room in this field - the room to seek to._
+This field is the meat of the PATH. In this field, list every room vnum in the path IN ORDER, from start to finish. These are the rooms that the MOB will travel through. List each room vnum separated by a space _all on one line_. _Note that `PATHTYPE_SEEK` only requires one room in this field - the room to seek to._
+
 * There is currently a maximum of 50 rooms per path, speak to a coder if you need more.
 
-#### DIRS:
+## DIRS:
 
 **Format:** `DIRS: [comma separated list of directions]`
 
