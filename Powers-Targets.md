@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 4.json under domains)
+
 # Powers: Targets
 
 * `Ally Attacker`
@@ -32,3 +35,4 @@
 * `Room`
 * `Self`
 * `Toggle`
+* `Power`
