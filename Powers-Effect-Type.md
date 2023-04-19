@@ -1,61 +1,74 @@
+
+[//]: # (This info is found in 7.json under domains)
+
 # Powers: Effect Types
 
-* `Age`
-* `Animate Corpse`
-* `Attack`
-* `Bless Water`
-* `Blink`
-* `Charm`
-* `Clear Memory`
-* `Condition`
-* `Control Weather`
-* `Create Pet`
-* `Damage`
-* `Death`
-* `Disguise`
-* `Dispel Magic`
-* `Doppelganger`
-* `Erase Spellbook`
-* `Fill Drink`
-* `Flee`
-* `Forget Spells`
-* `Fumble`
-* `Heal`
-* `Identify`
-* `Implement Damage`
-* `Item Apply`
-* `Item Create`
-* `Lag`
-* `Locate Item`
-* `Message`
-* `Minor Create`
-* `Modifier`
-* `Modify Corpse`
-* `Modify Weapon Dice`
-* `Movement`
-* `Portal`
 * `Position`
-* `Random List`
-* `Remove Bit`
-* `Remove Condition`
-* `Remove Cursed Items`
-* `Remove Power`
-* `Remove Status`
-* `Resurrect`
-* `Room Status`
-* `Setbit`
-* `Show Room`
-* `State`
-* `Status`
-* `Stop Attackers`
-* `Stop Casting`
-* `Stop Combat`
+* `Damage`
 * `Stun`
-* `Summon`
-* `Taunt`
-* `Teleport`
+* `Lag`
+* `Implement Damage`
+* `Heal`
+* `Status`
+* `Message`
+* `Attack`
+* `Remove Status`
 * `Template`
+* `Death`
 * `Timer`
-* `Transfer Damage`
+* `Setbit`
+* `Modifier`
+* `Movement`
+* `Age`
+* `State`
+* `Flee`
+* `Stop Attackers`
 * `Trigger Modifier`
 * `Vampiric Heal`
+* `Dispel Magic`
+* `Forget Spells`
+* `Random List`
+* `Clear Memory`
+* `Stop Casting`
+* `Stop Combat`
+* `Remove Power`
+* `Fumble`
+* `Resurrect`
+* `Condition`
+* `Remove Condition`
+* `Room Status`
+* `Teleport`
+* `Summon`
+* `Portal`
+* `Bless Water`
+* `Charm`
+* `Remove Bit`
+* `Minor Create`
+* `Item Create`
+* `Fill Drink`
+* `Modify Corpse`
+* `Item Apply`
+* `Locate Item`
+* `Show Room`
+* `Control Weather`
+* `Erase Spellbook`
+* `Identify`
+* `Modify Weapon Dice`
+* `Remove Cursed Items`
+* `Disguise`
+* `Doppelganger`
+* `Create Pet`
+* `Animate Corpse`
+* `Blink`
+* `Taunt`
+* `Transfer Damage`
+* `Periodic`
+* `Generate Combo`
+* `Activation Time`
+* `Recharge Power`
+* `Recharge Time`
+* `Combo Cost`
+* `Absorb Damage`
+* `Apply Power`
+* `Swap Power`
+* `Free Power`
