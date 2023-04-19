@@ -12,7 +12,7 @@ The *.qst file, or the quest file, contains the dialogue and item transactions f
 | [D](#d) | Command used to make the mob disappear after that quest entry (step) is complete |
 | [S](#s) | Signals end of that mob's quest file |
 
-Take some time to familiarize yourself with the types of entries above, and click on them for an in depth look. 
+Take some time to familiarize yourself with the types of entries above, and click on them for an in depth look.
 
 Don't worry if you are still confused, that is why we added a whole section with complete examples of each [here](#examples).
 
@@ -24,7 +24,8 @@ Don't worry if you are still confused, that is why we added a whole section with
 ### VNUM
 
 **Format:**
-```
+
+```text
 #[mobnumber]
 ```
 
@@ -32,7 +33,7 @@ The mob's vnum entry should be the very first thing you add to the file. Each mo
 
 **Example:**
 
-```
+```text
 #1000
 M
 hi hello~
@@ -44,7 +45,8 @@ S
 ### M
 
 **Format:**
-```
+
+```text
 M
 keywords~
 The mob's response to the keywords above.
@@ -56,7 +58,8 @@ When a player encounters your creatures, they have the option to talk to them by
 Basic dialogue for all mobs starts with an entry for "hi hello". Whether the creature talks or not, a small message for each mob should be included in response to the player asking the mob "hi hello".
 
 **Example:**
-```
+
+```text
 M
 hi hello~
 The enslaved areas staffer looks at you and says "Help! I'm being oppressed! Buy me a beer?"
@@ -66,7 +69,8 @@ The enslaved areas staffer looks at you and says "Help! I'm being oppressed! Buy
 ### Q
 
 **Format:**
-```
+
+```text
 Q
 Text shown after turning in what the mob asked for in previous entries.
 ~
@@ -77,7 +81,8 @@ G [give type] [vnum of the item you want players to turn in or amount of coins i
 The Q entry signals an exchange, which might not necessarily result in a resulting Reward entry as you may want mobs to just trade information for coins or items. What is essential is the [Give](#g) entry as there can be no `Q` without turning in something to the quest mob. The R command in the above example is optional. Refer to the [Reward Section](#r) for more information on how to use it.
 
 **Example:**
-```
+
+```text
 Q
 The enslaved areas staffer says "Thanks for the beer. Here's some money. Now, bring me more beers."
 ~
@@ -88,7 +93,8 @@ R C 15
 ### A
 
 **Format:**
-```
+
+```text
 A [Destination Room's Vnum]
 The quest mob's text upon arrival in the destination room.
 ~
@@ -99,7 +105,8 @@ Precedes the arrival in a destination room. This is a reward type, just like `Q`
 The R command in the above example is optional. Refer to the [Reward Section](#r) for more information on how to use it.
 
 **Example:**
-```
+
+```text
 A 1006
 The enslaved areas staffer follows you outside and takes a breath of fresh air. "Thanks for releasing me mortal, now here's some artifacts and phat lootz... oops, they're no-rent!"
 ~
@@ -109,12 +116,16 @@ R I 1007
 ```
 
 ### G
+
 **Format:**
-```
+
+```text
 G I [vnum of the item to be turned in]
 ```
+
 _**`OR`**_
-```
+
+```text
 G C [amount in copper coins]
 ```
 
@@ -122,9 +133,11 @@ Give lines are inserted into Q entries, and can refer to two types, either for a
 
 _**Remember, 1 platinum = 10 gold = 100 silver = 1000 copper coins.**_
 
-## R
+### R
+
 **Format:**
-```
+
+```text
 R [reward type] [reward value]
 ```
 
@@ -149,9 +162,11 @@ There are many different types of Rewards:
 
 **Do not use these alignment changes without approval from an appropriate areas staff member.**
 
-## D
+### D
+
 **Format:**
-```
+
+```text
 D
 The text the mob will say as it disappears.
 ~
@@ -160,7 +175,8 @@ The text the mob will say as it disappears.
 This command used to make the mob disappear after that quest entry's requirements have been met. It is placed following the [Give](#g) or if there is one, the [Reward](#r) line after a [Q](#q) or an [A](#a) type entry.
 
 **Example:**
-```
+
+```text
 Q
 The enslaved areas staffer says "Was that all the beer you could afford? What a loser, here have some change."
 ~
@@ -171,16 +187,19 @@ Chugging the beer can, the areas staffer belches loudly and walks away, yelling 
 ~
 ```
 
-## S
+### S
+
 **Format:**
-```
+
+```text
 S
 ```
 
 This is one of the most important entries in your quest file. It marks the end of a mob's quest entries and must always be present.
 
-**Example: **
-```
+**Example:**
+
+```text
 #1000
 M
 hi hello~
@@ -189,7 +208,8 @@ The enslaved areas staffer looks at you and says "Learn this yet? No? Then watch
 S
 ```
 
-## ~ Tildes ~
+### ~ Tildes ~
+
 While not quite a quest entry, they are important (and some would say annoying) enough to be included here.
 The biggest problem when doing QST files is tilde (~) mistakes. As you'll see from the examples below, there are tildes flying all over the place, and the misplacement of just one will keep your zone from loading at all. There's a simple formula you can use after you've done your QST file to check it over and make sure you have the right number of tildes:
 
@@ -199,24 +219,23 @@ For each [D](#d), there should be 1 tilde per vnum.
 
 Instead of telling you where to put the tildes, I'll let the examples below illustrate that, as monkey see/monkey do is by far the best way to learn how to operate the quest file.
 
-# Examples
+## Examples
 
 Still having trouble understanding the quest file? Not to worry, these examples will clear everything up, but before we can get to the examples, we have to have some mobs and objects to do stuff with. Let's pretend that you have an area called "Village", and you've already completed village.zon, village.mob, village.obj, and village.wld. Some of the mobs and objects with their vnums are listed below:
 
 | VNUM | MOB | VNUM | OBJ | VNUM | ROOM |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1000 | the little boy | 1000 | the ball | 1000 | the dining room |
-| 1001 | the salt merchant | 1001 | the lollipop | 
-| 1002 | the dog | 1002 | the potato | 
-| 1003 | the farmer | 1003 | the bone | 
-| 1004 | the mother | 1004 | the paddle | 
-| 1005 | the father | 1005 | a bowl of stew | 
-| 1006 | the sister | 1006 | a hunk of salt | 
-
+| 1001 | the salt merchant | 1001 | the lollipop |
+| 1002 | the dog | 1002 | the potato |
+| 1003 | the farmer | 1003 | the bone |
+| 1004 | the mother | 1004 | the paddle |
+| 1005 | the father | 1005 | a bowl of stew |
+| 1006 | the sister | 1006 | a hunk of salt |
 
 ### Example 1: How to do a simple conversation--
 
-```
+```text
 #1000
 M
 hi hello~
@@ -233,10 +252,11 @@ The little boy starts to cry and says "Yeah, no one else loves me...I'm such a p
 S
 ```
 
-### Example 2: How to do a simple conversation ending with an exchange of items. 
+### Example 2: How to do a simple conversation ending with an exchange of items--
+
 (This assumes that you already have the item called "lollipop".)
 
-```
+```text
 #1000
 M
 hi hello~
@@ -261,10 +281,11 @@ R I 1000
 S
 ```
 
-### Example 3: An example of an exchange of items and money and a mob that disappears at the end. 
+### Example 3: An example of an exchange of items and money and a mob that disappears at the end--
+
 This assumes that you have the item "paddle".
 
-```
+```text
 #1005
 M
 hi hello~
@@ -292,11 +313,11 @@ With a last wicked grin, the father rushes off, calling out "I have a surprise f
 S
 ```
 
-### Example 4: Putting it all together.
+### Example 4: Putting it all together--
 
 Note that I've used a couple of tricks in this one to avoid having to put together a shop file for just one or two items. Since these are arranged by the mob's vnum, sometimes it can get confusing especially since you'll have to go from one mob to another as a player to gather up the items. I make up a list with three headings: mob, wants, and gives. That way I have everything diagrammed out in advance.
 
-```
+```text
 #1001
 M
 hi hello~
@@ -393,7 +414,7 @@ S
 
 In this example, note that the player engages the mob in conversation, performs a basic task of retrieving an item, and then when it is brough to the mob, she follows the player. When he arrives in room 1006, it triggers the reward portion via the A command. Using this technique, you can create escort quests designed to bring mobs to different locations.
 
-```
+```text
 #1006
 M
 hi hello~
