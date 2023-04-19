@@ -10,7 +10,7 @@ Templates are assigned to mobs in the [[mob file|Mob-File]] with the `TEMPLATE:`
 
 **Examples:** Here's a couple mobs that have templates.
 
-```
+```text
 #18452
 asp shadow snake~
 &+La &Cws&CLhadow &cwa&cLsp&N~
@@ -30,7 +30,7 @@ RS 0 0
 TEMPLATE: umbral
 ```
 
-```
+```text
 #18407
 boy child son lost victim exhausted terrorized~
 &+wa &cLterrorized&cw boy&N~
@@ -50,7 +50,7 @@ PH 0 0
 TEMPLATE: Young
 ```
 
-```
+```text
 #18448
 raven dire~
 &+La dire raven&N~
@@ -69,9 +69,11 @@ TEMPLATE: size-2, dire
 ```
 
 ### "Rank" Templates
-Rank templates are used to beef up mobs of unusual significance. 
-* Ranks should be used sparingly. Mobs that receive ranks should be clearly significant from the player perspective before they engage in combat with it. 
- * This goes double for the Legend rank: can this creature kill Tiamat? If not, you probably shouldn't use this rank.
+
+Rank templates are used to beef up mobs of unusual significance.
+
+* Ranks should be used sparingly. Mobs that receive ranks should be clearly significant from the player perspective before they engage in combat with it.
+  * This goes double for the Legend rank: can this creature kill Tiamat? If not, you probably shouldn't use this rank.
 
 | Rank Templates (In order of power) |
 | :--- |
@@ -82,6 +84,7 @@ Rank templates are used to beef up mobs of unusual significance.
 | Legend |
 
 **Ranks can affect the following stats:**
+
 * Ability scores (Strength, Dexterity, etc.)
 * Hitroll
 * Damroll
