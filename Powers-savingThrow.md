@@ -1,3 +1,6 @@
+
+[//]: # (Info about saveTypes is found in 9.json under domains)
+
 # Powers: Saving Throws
 
 The savingThrows option consists of an array of up to three options.
