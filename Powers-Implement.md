@@ -1,3 +1,5 @@
+# Powers: Implements
+
 * `Bludgeoning`
 * `Bow`
 * `Crossbow`
