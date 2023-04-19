@@ -1,4 +1,5 @@
 # Special Keywords
+
 Keywords on mobs and objects can affect some behind the scenes stuff you should be aware of as an area maker. Here we provide a list of the known ones.
 
 * **nogate** - will prevent demons, devils & eventually other planar creatures from gating in followers
