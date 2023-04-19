@@ -1,3 +1,5 @@
+# Powers: Restricts
+
 * `Affected by`
 * `Autofire`
 * `Can See`
