@@ -1,3 +1,5 @@
+# Zone Template Commands
+
 These commands are used in zone `.tpl` files. See the Zone Template documentation for more information
 on standard fields like `roomTarget`, and `flags`.
 
@@ -18,7 +20,7 @@ Loads one or more NPCs in the zone.
 
 The following simple example will load 1 NPC 98301 in room 98325.
 
-```
+```json
   {
     "command": "load npc",
     "vnum": 98301,
@@ -29,7 +31,7 @@ The following simple example will load 1 NPC 98301 in room 98325.
 This more complex example will load 10 of 98301 and distribute them throughout forest sectors in a range of
 vnums, with some standard gear, a random weapon, and the aggressive flag:
 
-```
+```json
 {  
   "command": "load npc",
   "vnum": 98301,
@@ -62,7 +64,7 @@ Loads one or more items in the zone.
 
 This simple example loads 98301 in room 98325:
 
-```
+```json
 {
   "command": "load item",
   "vnum": 98301,
@@ -72,11 +74,11 @@ This simple example loads 98301 in room 98325:
 
 This loads 10 of 98301 and scatters them throughout a range of rooms:
 
-```
+```json
 {
   "command": "load item",
   "vnum": 98301,
-  "quantity": 10
+  "quantity": 10,
   "loadRooms": {
     "vnumStart": 98300,
     "vnumEnd": 98350
@@ -86,7 +88,7 @@ This loads 10 of 98301 and scatters them throughout a range of rooms:
 
 This will load a chest (98310) with 20 arrows (98315) inside of it:
 
-```
+```json
 {
   "command": "load item",
   "vnum": 98310,
@@ -107,7 +109,7 @@ Loads one or more squads in the zone.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 * **val1**: The size of the squad to load. See the squad docs for details.
 
-```
+```json
 {
   "command": "load squad",
   "vnum": 98300,
@@ -125,7 +127,7 @@ Resizes a squads in the zone.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 * **room** (optional): The vnum of the room the squad is in. Omit this to resize all of the squads.
 
-```
+```json
 {
   "command": "resize squad",
   "vnum": 98300,
@@ -145,7 +147,7 @@ Set exit flags on an exit in the zone.
 
 This example sets the south exit in room 98325 to closed:
 
-```
+```json
 {
   "command": "set exit",
   "room": 98325,
@@ -166,7 +168,8 @@ Remove an NPC from the zone, or from a specific room.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
 The following example will remove NPC 98301 from the rooms 98325 and 98350.
-```
+
+```json
 {
   "command": "remove npc",
   "vnum": 98301,
@@ -186,7 +189,8 @@ Remove an item from the zone, or from a specific room.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
 The following example will remove OBJ 98301 from the room 98325
-```
+
+```json
 {
   "command": "remove item",
   "vnum": 98301,
@@ -203,7 +207,7 @@ Remove a squad from the zone, or from a specific room.
 * **loadRooms** (optional): The standard room target field. If set, the squad will only be removed from rooms that match.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
-```
+```json
 {
   "command": "remove squad",
   "vnum": 98301,
@@ -220,7 +224,8 @@ no effect if the template is already applied in the zone.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
 The following example will load the template "Extra Rares" in overlay mode.
-```
+
+```json
 {
   "command": "apply template",
   "template": {
@@ -240,7 +245,8 @@ will be removed along with the template, not including items that have been pick
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
 The following example will load the template "Extra Rares" in overlay mode.
-```
+
+```json
 {
   "command": "remove template",
   "template": {
@@ -258,7 +264,7 @@ Shows a message in the zone. Can be limited to just a single room or a pattern o
 * **loadRooms** (optional): The standard room target field.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
-```
+```json
 {
   "command": "message",
   "text": "Everyone gazes in wonder at the fantastical zone message."
