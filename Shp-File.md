@@ -1,3 +1,4 @@
+<!-- markdownlint-disable MD026 -->
 # Shp File
 
 The *.shp file, or shop file, contains all the information to make any shops in your zone functional.
@@ -39,7 +40,6 @@ Note that anything preceded by ;; will be treated as a comment by the code.
 | [MSHAVE:](Shp-File#mshave) $n looks around quickly.$n says 'Where do you see that $N? I don't have any!'|
 | ;; Optional end comment | ;; End of Shop 12345|
 
-
 ## Shop Flags
 
 This is a collection of flags used in your shops presented alphabetically.
@@ -58,7 +58,7 @@ _**Notes:**_
 * Stick to item types that make sense, do not make your shops buy keys and switch type objects.
 * General stores are discouraged, if you have a weapon shop, don't make it buy food if you can help it.
 * The following item types are not allowed to be bought by shopkeepers without staff approval and even then are only allowed in specialty shops, never in general stores: `13 TRASH`, `14 TRAP`, `16 NOTE`, `23 BOOK`, `24 CORPSE`, `25 TELEPORT`, `28 SHIP`
-* Item types that will never be allowed to be bought by shopkeepers under any circumstance: `18 KEY` `29 SWITCH` `40 DISTRO` `43 PET` `44 MOVE_BLOCK` `45 RANDOM_ENCOUNTER` `46 FORCED_MOVE` `47 HELPER` `48 GEOBOOK` 
+* Item types that will never be allowed to be bought by shopkeepers under any circumstance: `18 KEY` `29 SWITCH` `40 DISTRO` `43 PET` `44 MOVE_BLOCK` `45 RANDOM_ENCOUNTER` `46 FORCED_MOVE` `47 HELPER` `48 GEOBOOK`
 
 ### CASTING:
 
@@ -66,8 +66,8 @@ _**Notes:**_
 
 **Example:** `CASTING:`
 
-This flag is special, as it has no arguments, and if set, will allow players to cast spells in the room where the shopkeeper is. 
-The default for ALL shops is _'no CASTING'_, so unless you specifically want to change that, leave this out of the shop definition. 
+This flag is special, as it has no arguments, and if set, will allow players to cast spells in the room where the shopkeeper is.
+The default for ALL shops is _'no CASTING'_, so unless you specifically want to change that, leave this out of the shop definition.
 
 ### CHEATS:
 
@@ -81,7 +81,7 @@ Any [code](#the-cheat--hate-codes) listed after [CHEATS:](#cheats) will result i
 
 Any match with a [code](#the-cheat--hate-codes) listed after [HATES:](#hates) will stop the shop from dealing with that customer at all. (see [MBIGOT:](#mbigot)).
 
-[HATES:](#hate) overrides [CHEATS:](#cheats), and duplicates are ignored.  As with [PO:](#po) and [BT](#bt), you can list all the [codes](#the-cheat--hate-codes) on one line, or list them one per keyword, or any combination.
+[HATES:](#hates) overrides [CHEATS:](#cheats), and duplicates are ignored.  As with [PO:](#po) and [BT](#bt), you can list all the [codes](#the-cheat--hate-codes) on one line, or list them one per keyword, or any combination.
 
 ### DEADBEAT:
 
@@ -99,6 +99,7 @@ These used to be the 'temper' values, for when a buyer didn't have enough money 
 
 This determines the shopkeepers prices, the default value is 100 (which means this shop sells things for 100% of their value). If you do not include a GREED entry, it will be set to 100. Valid values range from 10 to 1000, and you had better have a damn good reason to ever set it below 100. Multiple entries will override each other.
 _**Notes:**_
+
 * Make sure your shops have at least some greed factor, even if there are no [CHEATS:](#cheats) flags set. Shopkeepers who sell items at cost not only make no sense, but they also destroy one of the uses for `MAX_CHARISMA` items.
 
 ### HATES:
@@ -113,7 +114,7 @@ Any [code](#the-cheat--hate-codes) listed after [CHEATS:](#cheats) will result i
 
 Any match with a [code](#the-cheat--hate-codes) listed after [HATES:](#hates) will stop the shop from dealing with that customer at all. (see [MBIGOT:](#mbigot)).
 
-[HATES:](#hate) overrides [CHEATS:](#cheats), and duplicates are ignored.  As with [PO:](#po) and [BT](#bt), you can list all the [codes](#the-cheat--hate-codes) on one line, or list them one per keyword, or any combination.
+[HATES:](#hates) overrides [CHEATS:](#cheats), and duplicates are ignored.  As with [PO:](#po) and [BT](#bt), you can list all the [codes](#the-cheat--hate-codes) on one line, or list them one per keyword, or any combination.
 
 ### HOURS:
 
@@ -121,8 +122,8 @@ Any match with a [code](#the-cheat--hate-codes) listed after [HATES:](#hates) wi
 
 **Example:** `HOURS: 7,18` or `HOURS: 7-18` or `HOURS: 7,12 13-18`
 
-This entry specifies the shop's operating hours. If you leave out all HOURS: entries, the shop is assumed to be always open. This is a keyword where multiple lines are fine. 
-Valid hours are from 0 (midnight) to 23 (11 pm). 
+This entry specifies the shop's operating hours. If you leave out all HOURS: entries, the shop is assumed to be always open. This is a keyword where multiple lines are fine.
+Valid hours are from 0 (midnight) to 23 (11 pm).
 This keyword has a special, optional case. Rather than using numbers, you may use a string of 'O' (open) and 'C' (closed), one per hour.
 Example:
 HOURS: CCCCCCCOOOOOOCOOOOOCOOOC
@@ -133,8 +134,8 @@ In the above example, the entry would mean that the shop is closed from 11pm to 
 
 **Format:** `KILLABLE:`
 
-This flag is special, as it has no arguments, and if set, will allow players to attack and kill the shopkeeper. 
-The default for ALL shops is _'not KILLABLE'_, so unless you specifically want to change that, leave this out of the shop definition. 
+This flag is special, as it has no arguments, and if set, will allow players to attack and kill the shopkeeper.
+The default for ALL shops is _'not KILLABLE'_, so unless you specifically want to change that, leave this out of the shop definition.
 _**Note:**_ Killable shopkeepers are not allowed unless in very specific circumstances, check with your areas supervisor before setting this flag in a shop.
 
 ## Shop Responses
@@ -144,9 +145,9 @@ _**Note:**_ Killable shopkeepers are not allowed unless in very specific circums
 **Example:** `MBIGOT: I don't deal with your kind $N!`
 
 `MBCASH`, `MBHAVE`, `MBIGOT`, `MBUY`, `MCLOSE`, `MNBUY`, `MOPEN`, `MSCASH`, `MSELL`, `MSHAVE`
-These are all grouped, because they share the same basic format. They will allow you to personalize your shopkeeper's responses to common situations, as the examples below will show. 
+These are all grouped, because they share the same basic format. They will allow you to personalize your shopkeeper's responses to common situations, as the examples below will show.
 
-The `$N` is what's referred to as a [pronoun variable](Pronouns), a useful set of variables that you will use extensively here and in other areas of your zone. Refer to the [chart](Pronouns) for a list and explanation of them
+The `$N` is what's referred to as a [pronoun variable](Pronouns), a useful set of variables that you will use extensively here and in other areas of your zone. Refer to the [chart](Pronouns) for a list and explanation of them.
 
 ### MBCASH:
 
@@ -187,6 +188,7 @@ This message comes out looking like:
 Triggered when shop buys something from the player.
 
 ### MCLOSE:
+
 **Default:** `$n says 'We are closed, we'll reopen at %s.'`
 
 This message comes out looking like:
@@ -242,6 +244,7 @@ Triggered when the shop sells something to the player.
 The %s here will be replaced with a 'coins' string # plat, # gold, # silver and # copper coins with 0 for any suppressing the word too (You'll never see 0 platinum, 3 gold, 0 silver...).  
 
 ### MSHAVE:
+
 **Default:** `$n says 'Sorry $N, but I don't have any $p to sell!'`
 
 This message comes out looking like:
@@ -287,7 +290,7 @@ A shop has default [GREED](#greed) 100 and [PROFIT](#profit) 100 (the defaults),
 **Example:** `ROADMING:`
 
 This flag is special, as it has no arguments, and if set, will allow the shopkeeper to move around the zone and still peddle it's merchandise, (assuming the mob is not flagged `ACT_SENTINEL`)
-The default for ALL shops is _'no ROAMING'_, so unless you specifically want to change that, leave this out of the shop definition. 
+The default for ALL shops is _'no ROAMING'_, so unless you specifically want to change that, leave this out of the shop definition.
 
 ### ROOM:
 
@@ -312,20 +315,20 @@ These are the codes that `CHEATS:` and `HATES:` will use to determine who they w
 
 | Code | Target | Code | Target | Code | Target |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-|	CA	|	WARRIOR 	|	CB 	|	RANGER 	|	CC 	|	BERSERKER	|
-|	CD	|	PALADIN 	|	CE 	|	ANTIPALADIN 	|	CF 	|	CLERIC 	|
-|	CU	|	ILLUSIONIST 	|	CH 	|	DRUID 	|	CI 	|	SHAMAN 	|
-|	CS	|	INVOKER 	|	CK 	|	NECROMANCER 	|	CL 	|	CONJURER 	|
-|	CM	|	THIEF/ROGUE 	|	CN 	|	ASSASSIN 	|	CT 	|	ENCHANTER	|
-|	CP	|	BARD 	|	CQ 	|	PSIONICIST 	|	CR 	|	LICHCLASS	|
-|	CZ	|	ELEMENTALIST	|	CV 	|	DIRERAIDER 	|				|
-|	PH	|	HUMAN 	|	PB 	|	BARBARIAN 	|	PL 	|	DROW ELF 	|
-|	PE	|	GREY ELF 	|	PM 	|	MOUNTAIN DWARF	|	PD 	|	DUERGAR 	|
-|	PF	|	HALFLING 	|	PG 	|	GNOME 	|	PO 	|	OGRE 	|
-|	PT	|	TROLL 	|	P2 	|	HALF ELF 	|	PI 	|	ILLITHID 	|
-|	PY	|	YUANTI 	|	PZ 	|	LICHRACE 	|	PR 	|	ORC 	|
-|	NPC	|	Mobs in general	|	OWN	|	Shopkeeper's own race	|	ALIEN	|	Not of shopkeeper's race	|
-|	EVILS	|	Evilraces _not alignment_	|	GOODS	|	Goodraces _not alignment_	|	ALL	|	Everyone	|
+| CA | WARRIOR | CB | RANGER | CC | BERSERKER |
+| CD | PALADIN | CE | ANTIPALADIN | CF | CLERIC |
+| CU | ILLUSIONIST | CH | DRUID | CI | SHAMAN |
+| CS | INVOKER | CK | NECROMANCER | CL | CONJURER |
+| CM | THIEF/ROGUE | CN | ASSASSIN | CT | ENCHANTER |
+| CP | BARD | CQ | PSIONICIST | CR | LICHCLASS |
+| CZ | ELEMENTALIST | CV | DIRERAIDER | |
+| PH | HUMAN | PB | BARBARIAN | PL | DROW ELF |
+| PE | GREY ELF | PM | MOUNTAIN DWARF | PD | DUERGAR |
+| PF | HALFLING| PG | GNOME | PO | OGRE |
+| PT | TROLL | P2 | HALF ELF | PI | ILLITHID |
+| PY | YUANTI | PZ | LICHRACE | PR | ORC |
+| NPC | Mobs in general | OWN | Shopkeeper's own race | ALIEN | Not of shopkeeper's race |
+| EVILS | Evilraces _not alignment_ | GOODS | Goodraces _not alignment_ | ALL | Everyone |
 
  Almost any combination of the above is possible and legal, but note that there is no way to negate a code, so make sure you pick the ones you really want.
 
