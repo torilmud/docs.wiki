@@ -1,9 +1,11 @@
 # Current Templates
+
 This is a list of the mob Templates currently in game as of Feb 10, 2023.
 A lot of these only exist to attach a SubType to a mob. See the [[SubTypes|SubType-List]] page for a list of those currently in game.
 
-### 1. giant size
-```
+## 1. giant size
+
+```text
 Name     : giant size               
 Size     : None        Variable: +1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -11,8 +13,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 2. dwarf size
-```
+## 2. dwarf size
+
+```text
 Name     : dwarf size               
 Size     : None        Variable: -1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -20,8 +23,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 3. Lycanthrope
-```
+## 3. Lycanthrope
+
+```text
 Name     : Lycanthrope              
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +10    Dex: +20    Agi: +0     Con: +20 
@@ -33,8 +37,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 4. Ghost
-```
+## 4. Ghost
+
+```text
 Name     : Ghost                    
 Subtypes : Incorporeal, Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -45,8 +50,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 5. Vampire
-```
+## 5. Vampire
+
+```text
 Name     : Vampire                  
 Subtypes : Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -67,8 +73,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 6. Skeleton
-```
+## 6. Skeleton
+
+```text
 Name     : Skeleton                 
 Subtypes : Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -85,8 +92,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 7. Lich
-```
+## 7. Lich
+
+```text
 Name     : Lich                     
 Subtypes : Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -107,8 +115,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 8. Zombie
-```
+## 8. Zombie
+
+```text
 Name     : Zombie                   
 Subtypes : Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -125,16 +134,18 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 9. poison tolerance
-```
+## 9. poison tolerance
+
+```text
 Name     : poison tolerance         
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 10. Infant
-```
+## 10. Infant
+
+```text
 Name     : Infant                   
 Size     : None        Variable: -2
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -147,8 +158,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 11. Young
-```
+## 11. Young
+
+```text
 Name     : Young                    
 Size     : None        Variable: -1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -161,8 +173,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 12. blademaster
-```
+## 12. blademaster
+
+```text
 Name     : blademaster              
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +0     Dex: +25    Agi: +0     Con: +0  
@@ -181,8 +194,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 13. Dire
-```
+## 13. Dire
+
+```text
 Name     : Dire                     
 Size     : None        Variable: +1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -197,8 +211,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 14. Faerzress
-```
+## 14. Faerzress
+
+```text
 Name     : Faerzress                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +25    Dex: +10    Agi: +25    Con: +25 
@@ -218,8 +233,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-### 15. Feathered
-```
+## 15. Feathered
+
+```text
 Name     : Feathered                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Unarmd:    0% Slash :    0% Bludgn:    0% Pierce:    0% Range :    0% 
@@ -232,8 +248,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 16. Feral
-```
+## 16. Feral
+
+```text
 Name     : Feral                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +25    Dex: -10    Agi: +25    Con: +0  
@@ -248,8 +265,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 17. Fiendish
-```
+## 17. Fiendish
+
+```text
 Name     : Fiendish                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +10    Dex: +10    Agi: +0     Con: +10 
@@ -265,8 +283,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 18. Juggler
-```
+## 18. Juggler
+
+```text
 Name     : Juggler                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +0     Dex: +500   Agi: +0     Con: +0  
@@ -276,8 +295,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 19. Nether
-```
+## 19. Nether
+
+```text
 Name     : Nether                   
 Type     : (null)                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -296,8 +316,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 20. Phase
-```
+## 20. Phase
+
+```text
 Name     : Phase                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Unarmd:   50% Slash :   50% Bludgn:   50% Pierce:   50% Range :   50% 
@@ -310,8 +331,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 21. illithidae
-```
+## 21. illithidae
+
+```text
 Name     : illithidae               
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: -40    Dex: +10    Agi: -20    Con: -20 
@@ -327,8 +349,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 22. Wildtalent
-```
+## 22. Wildtalent
+
+```text
 Name     : Wildtalent               
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +0     Dex: +0     Agi: +0     Con: +0  
@@ -344,8 +367,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 23. Thrall
-```
+## 23. Thrall
+
+```text
 Name     : Thrall                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +25    Dex: +0     Agi: +0     Con: +25 
@@ -365,8 +389,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 24. Astral Projection
-```
+## 24. Astral Projection
+
+```text
 Name     : Astral Projection        
 Subtypes : Incorporeal
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -385,8 +410,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 25. Lieutenant
-```
+## 25. Lieutenant
+
+```text
 Name     : Lieutenant               
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +25   Dam: +25   Armor: +25
@@ -397,8 +423,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 26. Captain
-```
+## 26. Captain
+
+```text
 Name     : Captain                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +33   Dam: +33   Armor: +33
@@ -410,8 +437,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 27. Champion
-```
+## 27. Champion
+
+```text
 Name     : Champion                 
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +50   Dam: +50   Armor: +50
@@ -423,8 +451,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 28. Boss
-```
+## 28. Boss
+
+```text
 
 Name     : Boss                     
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -437,8 +466,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-### 29. Legend
-```
+## 29. Legend
+
+```text
 Name     : Legend                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +100   Dam: +100   Armor: +100
@@ -450,8 +480,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-### 30. Veteran
-```
+## 30. Veteran
+
+```text
 Name     : Veteran                  
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +25   Dam: +25   Armor: +25
@@ -462,8 +493,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 31. Elite
-```
+## 31. Elite
+
+```text
 Name     : Elite                    
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +33   Dam: +33   Armor: +33
@@ -475,8 +507,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 32. Legendary
-```
+## 32. Legendary
+
+```text
 Name     : Legendary                
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Hit: +100   Dam: +100   Armor: +100
@@ -488,8 +521,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : Y
 ```
 
-### 33. size+1
-```
+## 33. size+1
+
+```text
 Name     : size+1                   
 Size     : None        Variable: +1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -497,8 +531,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 34. size+2
-```
+## 34. size+2
+
+```text
 Name     : size+2                   
 Size     : None        Variable: +2
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -506,8 +541,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 35. size+3
-```
+## 35. size+3
+
+```text
 Name     : size+3                   
 Size     : None        Variable: +3
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -515,8 +551,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 36. size+4
-```
+## 36. size+4
+
+```text
 Name     : size+4                   
 Size     : None        Variable: +4
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -524,8 +561,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 37. size+5
-```
+## 37. size+5
+
+```text
 Name     : size+5                   
 Size     : None        Variable: +5
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -533,8 +571,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 38. size+6
-```
+## 38. size+6
+
+```text
 Name     : size+6                   
 Size     : None        Variable: +6
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -542,8 +581,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 39. size+7
-```
+## 39. size+7
+
+```text
 Name     : size+7                   
 Size     : None        Variable: +7
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -551,8 +591,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 40. size+8
-```
+## 40. size+8
+
+```text
 Name     : size+8                   
 Size     : None        Variable: +8
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -560,8 +601,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 41. size+9
-```
+## 41. size+9
+
+```text
 Name     : size+9                   
 Size     : None        Variable: +9
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -569,8 +611,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 42. size-1
-```
+## 42. size-1
+
+```text
 Name     : size-1                   
 Size     : None        Variable: -1
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -578,8 +621,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 43. size-2
-```
+## 43. size-2
+
+```text
 Name     : size-2                   
 Size     : None        Variable: -2
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -587,8 +631,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 44. size-3
-```
+## 44. size-3
+
+```text
 Name     : size-3                   
 Size     : None        Variable: -3
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -596,8 +641,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 45. size-4
-```
+## 45. size-4
+
+```text
 Name     : size-4                   
 Size     : None        Variable: -4
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -605,8 +651,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 46. size-5
-```
+## 46. size-5
+
+```text
 Name     : size-5                   
 Size     : None        Variable: -5
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -614,8 +661,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 47. size-6
-```
+## 47. size-6
+
+```text
 Name     : size-6                   
 Size     : None        Variable: -6
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -623,8 +671,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 48. size-7
-```
+## 48. size-7
+
+```text
 Name     : size-7                   
 Size     : None        Variable: -7
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -632,8 +681,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 49. size-8
-```
+## 49. size-8
+
+```text
 Name     : size-8                   
 Size     : None        Variable: -8
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -641,8 +691,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 50. size-9
-```
+## 50. size-9
+
+```text
 Name     : size-9                   
 Size     : None        Variable: -9
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -650,8 +701,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 51. Spellstitched
-```
+## 51. Spellstitched
+
+```text
 Name     : Spellstitched            
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Str: +10    Dex: +10    Agi: +10    Con: +10 
@@ -667,8 +719,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 52. Acid
-```
+## 52. Acid
+
+```text
 Name     : Acid                     
 Subtypes : Acid
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -676,8 +729,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 53. Cold
-```
+## 53. Cold
+
+```text
 Name     : Cold                     
 Subtypes : Cold
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -685,8 +739,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 54. Air
-```
+## 54. Air
+
+```text
 Name     : Air                      
 Subtypes : Air
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -694,8 +749,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 55. Angel
-```
+## 55. Angel
+
+```text
 Name     : Angel                    
 Subtypes : Angel
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -703,8 +759,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 56. Augmented
-```
+## 56. Augmented
+
+```text
 Name     : Augmented                
 Subtypes : Augmented
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -712,8 +769,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 57. aquatic
-```
+## 57. aquatic
+
+```text
 Name     : aquatic                  
 Subtypes : Aquatic
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -721,8 +779,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 58. Baatezu
-```
+## 58. Baatezu
+
+```text
 Name     : Baatezu                  
 Subtypes : Baatezu
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -730,8 +789,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 59. Chaotic
-```
+## 59. Chaotic
+
+```text
 Name     : Chaotic                  
 Subtypes : Chaotic
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -739,9 +799,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 60. Earth
-```
+## 60. Earth
 
+```text
 Name     : Earth                    
 Subtypes : Earth
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -749,8 +809,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 61. Electric
-```
+## 61. Electric
+
+```text
 Name     : Electric                 
 Subtypes : Electric
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -758,8 +819,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 62. Evil
-```
+## 62. Evil
+
+```text
 Name     : Evil                     
 Subtypes : Evil
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -767,8 +829,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 63. Extraplanar
-```
+## 63. Extraplanar
+
+```text
 Name     : Extraplanar              
 Subtypes : Extraplanar
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -776,8 +839,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 64. fire
-```
+## 64. fire
+
+```text
 Name     : fire                     
 Subtypes : Fire
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -785,8 +849,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 65. Goblinoid
-```
+## 65. Goblinoid
+
+```text
 Name     : Goblinoid                
 Subtypes : Goblinoid
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -794,8 +859,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 66. Good
-```
+## 66. Good
+
+```text
 Name     : Good                     
 Subtypes : Good
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -803,8 +869,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 67. Incorporeal
-```
+## 67. Incorporeal
+
+```text
 Name     : Incorporeal              
 Subtypes : Incorporeal
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -812,8 +879,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 68. Lawful
-```
+## 68. Lawful
+
+```text
 Name     : Lawful                   
 Subtypes : Lawful
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -821,8 +889,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 69. Native
-```
+## 69. Native
+
+```text
 Name     : Native                   
 Subtypes : Native
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -830,8 +899,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 70. Reptilian
-```
+## 70. Reptilian
+
+```text
 Name     : Reptilian                
 Subtypes : Reptilian
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -839,8 +909,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 71. Shadow
-```
+## 71. Shadow
+
+```text
 Name     : Shadow                   
 Subtypes : Shadow
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -848,8 +919,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 72. Shapechanger
-```
+## 72. Shapechanger
+
+```text
 Name     : Shapechanger             
 Subtypes : Shapechanger
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -857,8 +929,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 73. Tanar'ri
-```
+## 73. Tanar'ri
+
+```text
 Name     : Tanar'ri                 
 Subtypes : Tanar'ri
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -866,8 +939,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 74. undead
-```
+## 74. undead
+
+```text
 Name     : undead                   
 Subtypes : Undead
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -875,8 +949,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 75. water
-```
+## 75. water
+
+```text
 Name     : water                    
 Subtypes : Water
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -884,8 +959,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 76. winged
-```
+## 76. winged
+
+```text
 Name     : winged                   
 Subtypes : Winged
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -893,8 +969,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 77. Yugoloth
-```
+## 77. Yugoloth
+
+```text
 Name     : Yugoloth                 
 Subtypes : Yugoloth
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
@@ -902,8 +979,9 @@ Humanoid: N   Animal: N   Hands   : N   Legs    : N
 Talk    : N   Heat  : N   No stun : N
 ```
 
-### 78. Umbral
-```
+## 78. Umbral
+
+```text
 Name     : Umbral                   
 -=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 Humanoid: N   Animal: N   Hands   : N   Legs    : N
