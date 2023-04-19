@@ -1,10 +1,10 @@
-# Power examples
+# Power Examples
 
 The following are examples of powers used in the game. Feel free to copy and paste these examples to use them as a root for starting your powers.
 
-
 ## Bash
 
+```json
     {
       "name": "Bash",
       "alias": "bh",
@@ -135,10 +135,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
-
+```
 
 ## Blazing Beam
 
+```json
     {
       "name": "Blazing Beam",
       "alias": "bb",
@@ -214,9 +215,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Earthblood
 
+```json
     {
       "name": "Earthblood",
       "alias": "eb",
@@ -323,9 +326,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Full Heal
 
+```json
     {
       "name": "Full Heal",
       "type": "Spell",
@@ -381,9 +386,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Furious Assault
 
+```json
     {
       "name": "Furious Assault",
       "alias": "fa",
@@ -458,9 +465,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Fireball
 
+```json
     {
       "name": "Fireball",
       "alias": "fbl",
@@ -518,8 +527,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Haste
+
+```json
     {
       "name": "Haste",
       "alias": "hs",
@@ -569,9 +581,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
 
 ## Holy Word
 
+```json
     {
       "_id": "51d98a05a684bb0a62000002",
       "name": "Holy Word",
@@ -807,8 +821,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
+
 ## Inferno
 
+```json
       {
         "name": "Inferno",
         "alias": "inf",
@@ -951,9 +968,11 @@ The following are examples of powers used in the game. Feel free to copy and pas
           }
         ]
       }
+```
 
 ## Magic Missile
 
+```json
     {
       "name": "Magic Missile",
       "alias": "mg",
@@ -1013,3 +1032,4 @@ The following are examples of powers used in the game. Feel free to copy and pas
         }
       ]
     }
+```
