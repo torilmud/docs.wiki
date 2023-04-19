@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 3.json under domains)
+
 # Powers: Restricts
 
 * `Affected by`
