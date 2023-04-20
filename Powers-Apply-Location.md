@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 20.json under domains. Please do not alphabetize to allow easy updating!)
+
 # Powers: Apply Locations
 
 * `strength`
