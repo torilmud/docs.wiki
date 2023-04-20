@@ -1,38 +1,38 @@
 
-[//]: # (This info is found in 4.json under domains)
+[//]: # (This info is found in 4.json under domains. Please do not alphabetize to allow easy updating!)
 
 # Powers: Targets
 
-* `Ally Attacker`
-* `Anchor Room`
-* `Args`
-* `Bind location`
-* `Character home`
-* `Character in adjacent room`
+* `Self`
+* `Offense`
 * `Character in room`
 * `Character in world`
-* `Character in zone`
-* `Character on plane`
-* `Consent`
-* `Corpse in room`
-* `Corpse in world`
-* `Group`
-* `Ignore`
-* `Miss`
-* `No dispel`
-* `NPC corpse in room`
-* `NPC only`
-* `Obj in room`
-* `Obj in slot`
-* `Obj in world`
 * `Obj on character`
-* `Offense`
+* `Obj in room`
+* `Obj in world`
+* `Obj in slot`
+* `Consent`
+* `Random zone room`
+* `Character on plane`
+* `Args`
+* `Miss`
+* `Ignore`
+* `Group`
+* `No dispel`
+* `Room`
 * `Plane`
+* `Character in zone`
+* `Bind location`
+* `Character home`
+* `Corpse in world`
 * `Player in world`
 * `Player in zone`
 * `Player on plane`
-* `Random zone room`
-* `Room`
-* `Self`
+* `NPC only`
+* `Corpse in room`
+* `NPC corpse in room`
+* `Anchor Room`
+* `Character in adjacent room`
+* `Ally Attacker`
 * `Toggle`
 * `Power`
