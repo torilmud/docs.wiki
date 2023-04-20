@@ -1,19 +1,30 @@
+
+[//]: # (This info is found in 17.json under domains. Please do not alphabetize to allow easy updating!)
+
 # Powers: Triggers
 
+* `Critical hit`
+* `Hitroll`
+* `Target Hitroll`
+* `Was Hit`
+* `Melee Damaged`
+* `Number of Attacks`
+* `HP Regen`
+* `Melee Power Damage`
 * `Combat Hit`
 * `Combat Message`
-* `Critical hit`
-* `Dodge Attempts`
-* `Hitroll`
-* `HP Regen`
 * `Inflict Combat Damage`
-* `Melee Damaged`
-* `Melee Power Damage`
-* `Number of Attacks`
-* `Parry Attempts`
-* `Receive All Damage`
-* `Receive Combat Damage`
-* `Target Hitroll`
 * `Threat`
+* `Parry Attempts`
+* `Receive Combat Damage`
+* `Receive All Damage`
 * `Vampiric Heal`
-* `Was Hit`
+* `Dodge Attempts`
+* `Combo Generation`
+* `Activation Time`
+* `Recharge Time`
+* `Combo Cost`
+* `Spell Complete`
+* `Inflict Spell Damage`
+* `Swap Power`
+* `Recharge Bypass`
