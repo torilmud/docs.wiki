@@ -1,3 +1,6 @@
+
+[//]: # (This info is found in 23.json under domains. Please do not alphabetize to allow easy updating!)
+
 # Conditions
 
 * `Stun` - Target is unable to perform a lot of common actions.
