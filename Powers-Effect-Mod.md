@@ -1,7 +1,30 @@
+# Powers: Effect Mods
+
+**Example:**
+
+```json
+"effectMods": [
+    {
+        "name": "Int Target",
+        "value": -99,
+        "target": "Modifier"
+    },
+    {
+        "name": "Wis Target",
+        "value": -3,
+        "target": "Save"
+    },
+    {
+        "name": "Specialize",
+        "value": 100,
+        "target": "Duration"
+    }
+]
+```
 
 [//]: # (This info is found in 8.json under domains. Please do not alphabetize to allow easy updating!)
 
-# Powers: Effect Mods
+## Effect Names
 
 * `Spiked Shield`
 * `Heavy Shield`
@@ -49,3 +72,11 @@
 * `Level Multiplier`
 * `MR Target Max`
 * `HP Target Pct`
+
+[//]: # (This info is found in 22.json under domains. Please do not alphabetize to allow easy updating!)
+
+## Effect Targets
+
+* `Modifier`
+* `Duration`
+* `Save`
