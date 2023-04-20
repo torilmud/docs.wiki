@@ -1,5 +1,5 @@
 
-[//]: # (This info is found in 6.json under domains)
+[//]: # (This info is found in 6.json under domains. Please do not alphabetize to allow easy updating!)
 
 # Powers: Hit Mods
 

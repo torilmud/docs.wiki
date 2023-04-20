@@ -1,5 +1,5 @@
 
-[//]: # (Info about saveTypes is found in 9.json under domains)
+[//]: # (Info about saveTypes is found in 9.json under domains. Please do not alphabetize to allow easy updating!)
 
 # Powers: Saving Throws
 

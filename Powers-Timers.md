@@ -1,5 +1,5 @@
 
-[//]: # (Info for timerOptions is found in 5.json under domains)
+[//]: # (Info for timerOptions is found in 5.json under domains. Please do not alphabetize to allow easy updating!)
 
 # Powers: Timers
 

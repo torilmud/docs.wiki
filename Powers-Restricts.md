@@ -1,5 +1,5 @@
 
-[//]: # (This info is found in 3.json under domains)
+[//]: # (This info is found in 3.json under domains. Please do not alphabetize to allow easy updating!)
 
 # Powers: Restricts
 
