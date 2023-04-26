@@ -270,6 +270,8 @@ Triggers whenever an exit flag is changed to the matching state.
 
 This example will trigger whenever the south exit in 98325 is opened.
 
+Current allowed states are: `open`, `close`, `lock`, `unlock`.
+
 ```json
 {
       "trigger": "Exit Change",
