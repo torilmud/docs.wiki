@@ -143,7 +143,7 @@ You can also resize an existing squad with the `U` command, which follows this f
 U <if flag> <squad id> <room> <new size>
 ```
 
-This one is a little more complex. Only the `new size` argument is required here, because this command can resize either: all squads in the zone, all squads matching the squad id in the zone,  all squads in a particular room, or all squads matching the squad id in a room. Here's a few examples:
+This one is a little more complex. Only the `new size` argument is required here, because this command can resize either: all squads in the zone, all squads matching the squad id in the zone, all squads in a particular room, or all squads matching the squad id in a room. Here's a few examples:
 
 Resize all squads in zone to be large:
 

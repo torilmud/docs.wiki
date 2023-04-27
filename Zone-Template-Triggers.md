@@ -106,7 +106,7 @@ Trigger off a squad's death.
 ```json
 {
       "trigger": "Squad Death",
-      "npcVnum": 98301,
+      "squadVnum": 98301,
       "commands": [
         {
           "command": "message",
@@ -118,12 +118,12 @@ Trigger off a squad's death.
 
 ## Trigger: Squad Clear
 
-Trigger when all squads have been cleared from the zone or rooms matching the filter.
+Trigger when all squad members have been cleared from the zone or rooms matching the filter.
 
 ```json
 {
       "trigger": "Squad Clear",
-      "npcVnum": 98301,
+      "squadVnum": 98301,
       "roomFilter": {
         "sector": "desert"
       },
