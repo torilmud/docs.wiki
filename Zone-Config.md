@@ -67,7 +67,7 @@ Wherever you load a template, the format follows a standard JSON object that loo
 }
 ```
 
-* **name**: This is the name of the template to load. This should match the `name` field in the template file that you want to load. You can also load your old .zon file using this as well to make a hybrid of both versions. The name must be `legacy` to load that file as a template.
+* **name**: This is the name of the template to load. This should match the `name` field in the template file that you want to load. You can also load your old .zon file using this as well to make a hybrid of both versions. The name must be `legacy` to load that file as a template. If you are loading the old .zon file as a legacy template, you MUST load a new .tpl file as well. This can be as simple as a single npc or door load.
 * **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are _overlay_ or _replace_. It will default to _overlay_.
 * **chance**: This is the 0-100% chance to load the template. Defaults to 100.
 
