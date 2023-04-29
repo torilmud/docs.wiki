@@ -17,6 +17,7 @@ Loads one or more NPCs in the zone.
 * **flags** (optional): The standard flags field. Any NPC flags set here will be set on the NPC at load time.
 * **leaders** (optional): An array of NPC vnums. This NPC will automatically follow any of those NPCs in the room when loaded.
 * **followers** (optional): An array of NPC vnums. The listed NPCs will automatically follow the NPC loaded by this command in the room upon loading.
+* **lootTables** (optional): An array of loot tables the npc may have. See [Loot Tables](Zone-Config-Loot-Tables) for more information.
 
 The following simple example will load 1 NPC 98301 in room 98325.
 
