@@ -167,3 +167,7 @@ Distros are a simple collection of rooms used to distribute NPCs and items rando
 * **excludeSector**: Sector types to exclude loading NPCs or Items into. Optional.
 * **includeRoomFlags**: Room flags to load NPCs or Items into. Optional.
 * **excludeRoomFlags**: Room flags to exclude NPCs or Items from loading into. Optional.
+
+### Loot Tables
+
+See: [Zone Docs - Loot Tables](https://github.com/torilmud/docs/wiki/Zone-Config-Loot-Tables)
