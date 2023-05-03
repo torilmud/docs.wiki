@@ -126,6 +126,8 @@ Select the races that your mob will attack from the [[Race Table|Races]] and lis
 
 * **NOTE:** Separate each race with a period `.`, but no spaces, as seen in the above example.
 
+* **NOTE2:** Hated races must be one of the first 88 races in the table.
+
 ## Level
 
 Set the mob's level. This will influence many of the mobs stats such as hp and damage.
