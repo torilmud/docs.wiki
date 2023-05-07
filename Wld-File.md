@@ -73,42 +73,44 @@ The length, width and height of rooms can be set manually or auto-created on by 
 
 ## Room Flags
 
-| Room Flag | Bit Value | Bit # | Comments |
-| :--- | :--- | :--- | :--- |
-| DARK | 1 | 1 | The room is dark, a light must be used to see anything without ultravision. |
-| NO_MOB | 4 | 3 | Mobiles will not wander into the room. |
-| INDOORS | 8 | 4 | This is inside (a house,cave or dungeon for example). |
-| ROOM_SILENT | 16 | 5 | No speaking in this room. |
-| UNDERWATER | 32 | 6 | Underwater room, need water breathing |
-| NORECALL | 64 | 7 | Cannot recall from here |
-| NO_MAGIC | 128 | 8 | No magical spells will work here. |
-| TUNNEL | 256 | 9 | Also known as _No-Fly_ rooms|
-| PRIVATE | 512 | 10 | Only two people allowed in here, not recommended. |
-| ARENA | 1024 | 11 | Flag for arena rooms ONLY. |
-| SAFE_ZONE | 2048 | 12 | Peace rooms, no combat or stealing of any kind here. Use with care. Note: Aggressive Sentinel mobs loaded in peace rooms will wander in and out randomly. |
-| NO_PRECIP | 4096 | 13 | If it's outdoors, but there's some sort of covering. |
-| SINGLE_FILE | 8192 | 14 | Where people cant go around each other in a room. **Room MUST have 2 exits for single_file to work.** |
-| JAIL | 16384 | 15 | This is a jail cell, used only in hometowns! |
-| NO_TELEPORT | 32768 | 16 | Can't teleport/gate to or from these rooms. |
-| NO_CAMP | 65536 | 17 | Voiding or camping here will send players to a safe room |
-| HEAL | 131072 | 18 | _**You regain stats twice as fast here**_ _I call bullshit on psp regen with this flag, go ahead prove me wrong -G_ |
-| NO_HEAL | 262144 | 19 | Inhibits all regeneration. _Confirmed for hp regen at least_ |
-| DOCKABLE | 1048576 | 21 | Room is used by ocean going ships to load and unload. |
-| MAGIC_DARK | 2097152 | 22 | Room has a magic darkness cast on it. |
-| MAGIC_LIGHT | 4194304 | 23 | Room has a magic light spell cast on it. |
-| NO_SUMMON | 8388608 | 24 | Cannot summon or be summoned to or from this room |
-| BURNING | 67108864 | 27 | Room on fire, players take damage unless protected |
-| ROOM_AIRY_WATER | 536870912 | 30 | _**Breathable underwater room**_ Underwater but you can breath |
-| ROOM_SOLID_FOG | 1073741824 | 31 | Blocks farsee, archery missiles, pc's track skill, sunblind and scanning. |
-| MAGIC_OK | 2147483648 | 32 | Magic OK to use if zone is !magic |
-| PSPREGEN | 34359738368 | 36 | _**accelerated PSP regeneration rate**_ _looks like it works_ |
-| ROOM_GLOBE_OF_DARKNESS | 137438953472 | 38 | _**room is under the effect of a globe of darkness, wankers using ultravision wont be blinded**_ |
-| ROOM_MUD | 2199023255552 | 42 | Affected by _rock to mud_ spell, (can't bash) |
-| ROOM_ROCK | 4398046511104 | 43 | Affected by _mud to rock_ spell |
-| ROOM_INN | 17592186044416 | 45 | This flag is required for the storage command to work. |
-| ROOM_SUN_SHADOW | 35184372088832 | 46 | Blocks sunblind |
-| ROOM_EARTH_FOG | 70368744177664 | 47 | Earth Fog Spell, blocks sunblind |
-| ROOM_FIRE_FOG | 140737488355328 | 48 | Fire Fog Spell, lights up room |
+[//]: # (This info is found in 24.json under domains. This section updated as of 5/7/2023.)
+
+| Room Flag | Bit Value | Bit # | Human Readable | Comments |
+| :--- | :--- | :--- | :--- | :--- |
+| DARK | 1 | 1 | "Dark" | The room is dark, a light must be used to see anything without ultravision. |
+| NO_MOB | 4 | 3 | "No Mob" | Mobiles will not wander into the room. |
+| INDOORS | 8 | 4 | "Indoors" | This is inside (a house,cave or dungeon for example). |
+| ROOM_SILENT | 16 | 5 | "Silent" | No speaking in this room. |
+| UNDERWATER | 32 | 6 | "Underwater" | Underwater room, need water breathing |
+| NORECALL | 64 | 7 | "No Recall" | Cannot recall from here |
+| NO_MAGIC | 128 | 8 | "No Magic" | No magical spells will work here. |
+| TUNNEL | 256 | 9 | "Tunnel" | Also known as _No-Fly_ rooms|
+| PRIVATE | 512 | 10 | "Private" | Only two people allowed in here, not recommended. |
+| ARENA | 1024 | 11 | "Arena" | Flag for arena rooms ONLY. |
+| SAFE_ZONE | 2048 | 12 | "Safe Zone" | Peace rooms, no combat or stealing of any kind here. Use with care. Note: Aggressive Sentinel mobs loaded in peace rooms will wander in and out randomly. |
+| NO_PRECIP | 4096 | 13 | "No Precipitation" | If it's outdoors, but there's some sort of covering. |
+| SINGLE_FILE | 8192 | 14 | "Single File" | Where people cant go around each other in a room. **Room MUST have 2 exits for single_file to work.** |
+| JAIL | 16384 | 15 | "Jail" | This is a jail cell, used only in hometowns! |
+| NO_TELEPORT | 32768 | 16 | "No Teleport" | Can't teleport/gate to or from these rooms. |
+| NO_CAMP | 65536 | 17 | "No Camp" | Voiding or camping here will send players to a safe room |
+| HEAL | 131072 | 18 | "Heal" | _**You regain stats twice as fast here**_ _I call bullshit on psp regen with this flag, go ahead prove me wrong -G_ |
+| NO_HEAL | 262144 | 19 | "No Heal" | Inhibits all regeneration. _Confirmed for hp regen at least_ |
+| DOCKABLE | 1048576 | 21 | "Dockable"  | Room is used by ocean going ships to load and unload. |
+| MAGIC_DARK | 2097152 | 22 | "Magic Dark" | Room has a magic darkness cast on it. |
+| MAGIC_LIGHT | 4194304 | 23 | "Magic Light" | Room has a magic light spell cast on it. |
+| NO_SUMMON | 8388608 | 24 | "No Summon"  | Cannot summon or be summoned to or from this room |
+| BURNING | 67108864 | 27 | "Burning" | Room on fire, players take damage unless protected |
+| ROOM_AIRY_WATER | 536870912 | 30 | "Airy Water" | _**Breathable underwater room**_ Underwater but you can breath |
+| ROOM_SOLID_FOG | 1073741824 | 31 | "Solid Fog" | Blocks farsee, archery missiles, pc's track skill, sunblind and scanning. |
+| MAGIC_OK | 2147483648 | 32 | "Magic Ok" | Magic OK to use if zone is !magic |
+| PSPREGEN | 34359738368 | 36 | "PSP Regen" | _**accelerated PSP regeneration rate**_ _looks like it works_ |
+| ROOM_GLOBE_OF_DARKNESS | 137438953472 | 38 | "Globe of Darkness" | _**room is under the effect of a globe of darkness, wankers using ultravision wont be blinded**_ |
+| ROOM_MUD | 2199023255552 | 42 | "Mud" | Affected by _rock to mud_ spell, (can't bash) |
+| ROOM_ROCK | 4398046511104 | 43 | "Rock" | Affected by _mud to rock_ spell |
+| ROOM_INN | 17592186044416 | 45 | "Inn" | This flag is required for the storage command to work. |
+| ROOM_SUN_SHADOW | 35184372088832 | 46 | "Sun Shadow" | Blocks sunblind |
+| ROOM_EARTH_FOG | 70368744177664 | 47 | "Earth Fog" | Earth Fog Spell, blocks sunblind |
+| ROOM_FIRE_FOG | 140737488355328 | 48 | "Fire Fog" | Fire Fog Spell, lights up room |
 
 ## Sector Types
 
@@ -118,40 +120,42 @@ Sector type has an influence on many things, not just movement cost and a mob's 
 
 * Use the _Bit Value_ to assign sectors to a [Distro Machine](Obj-File#40-distro). You can add more than one of these together to include multiple sectors in your distro.
 
-| Bit Value | Sector Name | Bit # | Brief Description |
-| :--- | :--- | :--- | :--- |
-|1| SECT_INSIDE | 0 | Uses as if walking indoors |
-|2| SECT_CITY | 1 | Uses as if walking in a city |
-|4| SECT_FIELD | 2 | Uses as if walking in a field |
-|8| SECT_FOREST | 3 | Uses as if walking in a forest |
-|16| SECT_HILLS | 4 | Uses as if walking in hills |
-|32| SECT_MOUNTAIN | 5 | Uses as if climbing in mountains |
-|64| SECT_WATER_SWIM | 6 | Uses as if swimming |
-|128| SECT_WATER_NOSWIM | 7 | Impossible to swim water - requires a boat |
-|256| SECT_NO_GROUND | 8 | Must be flying/levitating |
-|512| SECT_UNDERWATER | 9 | Need water breathing here |
-|1024| SECT_UNDERWATER_GR | 10 | Underwater, on the bottom, can bash |
-|2048| SECT_FIREPLANE | 11 | Used in the elemental plane of fire. |
-|4096| SECT_OCEAN | 12 | Use if in the ocean or vast seas only! |
-|8192| SECT_UNDRWLD_WILD | 13 | [underworld flags: intended to be used for |
-|16384| SECT_UNDRWLD_CITY | 14 | underground settings; drow, duergars, mind |
-|32768| SECT_UNDRWLD_INSIDE | 15 | flayers, etc] |
-|65536| SECT_UNDRWLD_WATER | 16 | |
-|131072| SECT_UNDRWLD_NOSWIM | 17 | |
-|262144| SECT_UNDRWLD_NOGROUND | 18 | |
-|524288| SECT_AIR_PLANE | 19 | Used in Elemental Plane of Air |
-|1048576| SECT_WATER_PLANE | 20 | Used in Elemental Plane of Water |
-|2097152| SECT_EARTH_PLANE | 21 | Used in Elemental Plane of Earth |
-|4194304| SECT_ETHEREAL | 22 | Used in Ethereal Plane |
-|8388608| SECT_ASTRAL | 23 | Used in Astral Plane |
-|16777216| SECT_ICE_PLANE | 24 | Used in Elemental Plane of Ice |
-|33554432| SECT_UD_UNDERWATER | 25 | Underworld Underwater |
-|67108864| SECT_UD_UNDERWATER_GR | 26 | Underworld Underwater with Ground |
-|1073741824| SECT_SMOKE_PLANE | 30 | Used in the Plane of Smoke |
-|2147483648| SECT_MAGMA_PLANE | 31 | |
-|4294967296| SECT_TOXIC | 32 | Players can not breathe - need prot gas |
-|8589934592| SECT_ICEPLANE | 33 | Used in the Plane of Ice (need prot cold or take damage) |
-|17179869184| SECT_FREEZING_WATER | 34 | Need both prot cold AND waterbreathing |
+[//]: # (This info is found in 35.json under domains. This section updated as of 5/7/2023.)
+
+| Bit Value | Sector Name | Bit # | Human Readable | Brief Description |
+| :--- | :--- | :--- | :--- | :--- |
+|1| SECT_INSIDE | 0 | "Inside" | Uses as if walking indoors |
+|2| SECT_CITY | 1 | "City" | Uses as if walking in a city |
+|4| SECT_FIELD | 2 | "Field" | Uses as if walking in a field |
+|8| SECT_FOREST | 3 | "Forest" | Uses as if walking in a forest |
+|16| SECT_HILLS | 4 | "Hills" | Uses as if walking in hills |
+|32| SECT_MOUNTAIN | 5 | "Mountains" | Uses as if climbing in mountains |
+|64| SECT_WATER_SWIM | 6 | "Water Swim" | Uses as if swimming |
+|128| SECT_WATER_NOSWIM | 7 | "Water No Swim" | Impossible to swim water - requires a boat |
+|256| SECT_NO_GROUND | 8 | "No Ground" | Must be flying/levitating |
+|512| SECT_UNDERWATER | 9 | "Underwater" | Need water breathing here |
+|1024| SECT_UNDERWATER_GR | 10 | "Underwater Ground" | Underwater, on the bottom, can bash |
+|2048| SECT_FIREPLANE | 11 | "Plane of Fire" | Used in the elemental plane of fire. |
+|4096| SECT_OCEAN | 12 | "Ocean" | Use if in the ocean or vast seas only! |
+|8192| SECT_UNDRWLD_WILD | 13 | "Underdark Wild" | [underworld flags: intended to be used for |
+|16384| SECT_UNDRWLD_CITY | 14 | "Underdark City" | underground settings; drow, duergars, mind |
+|32768| SECT_UNDRWLD_INSIDE | 15 | "Underdark Inside" | flayers, etc] |
+|65536| SECT_UNDRWLD_WATER | 16 | "Underdark Water Swim" | |
+|131072| SECT_UNDRWLD_NOSWIM | 17 | "Underdark Water No Swim" | |
+|262144| SECT_UNDRWLD_NOGROUND | 18 | "Underdark No Ground"| |
+|524288| SECT_AIR_PLANE | 19 | "Plane of Air" | Used in Elemental Plane of Air |
+|1048576| SECT_WATER_PLANE | 20 | "Plane of Water" | Used in Elemental Plane of Water |
+|2097152| SECT_EARTH_PLANE | 21 | "Plane of Earth" | Used in Elemental Plane of Earth |
+|4194304| SECT_ETHEREAL | 22 | "Ethereal Plane" | Used in Ethereal Plane |
+|8388608| SECT_ASTRAL | 23 | "Astral Plane" | Used in Astral Plane |
+|16777216| SECT_ICE_PLANE | 24 | "Ice" | Used in Elemental Plane of Ice |
+|33554432| SECT_UD_UNDERWATER | 25 | "Underdark Underwater" | Underworld Underwater |
+|67108864| SECT_UD_UNDERWATER_GR | 26 | "Underdark Underwater Ground" | Underworld Underwater with Ground |
+|1073741824| SECT_SMOKE_PLANE | 30 | "Plane of Smoke" | Used in the Plane of Smoke |
+|2147483648| SECT_MAGMA_PLANE | 31 | "Plane of Magma" | Used in the Plane of Magma |
+|4294967296| SECT_TOXIC | 32 | "Toxic" | Players can not breathe - need prot gas |
+|8589934592| SECT_ICEPLANE | 33 | "Plane of Ice" | Used in the Plane of Ice (need prot cold or take damage) |
+|17179869184| SECT_FREEZING_WATER | 34 | "Underwater Freezing" | Need both prot cold AND waterbreathing |
 
 * Setting a sector related to the planes will cause the room to be ignored when gating prime/planeshifting prime, the reverse is not however, true. Setting your zone with the sector FIRE_PLANE will not make portals to your zone open upon gating fire/planeshifting fire.
 * Using Sector NO_GROUND with no down exit equals a death trap, players who are not flying _will die_ with no warning.
@@ -228,22 +232,23 @@ Used for commands like open and close. Should be 'door' for ordinary doors but c
 
 | | |
 | :--- | :--- |
-| These first four values are not additive, pick only one.| |
-| 0 | there is no door leading that way, just a passageway |
-| 1 | the exit can be opened/closed only |
-| 2 | the exit can be locked/unlocked/opened/closed/picked w/ lockpick |
-| 3 | then same as 2, but un-pickable/un-doorbashable |
+| These first four values are not additive, pick only one. | |
+| 0 | There is no door leading that way, just a passageway |
+| 1 | The exit can be opened/closed only |
+| 2 | The exit can be locked/unlocked/opened/closed/picked w/ lockpick |
+| 3 | Then same as 2, but un-pickable/un-doorbashable |
 | The next three are additive, so add their values to your above choice. | |
-| 4 | for secret doors. The search command will be required before the door can be found |
-| 8 | for blocked exits. A [switch item](Obj-File#object-types) will be needed to open the exit ask a god for help if you wish to make blocked exits. |
-| 16 | for [trapped exits](Traps#trapped-exits),  will require the disarm skill before the door can be opened |
+| 4 | For secret doors. The search command will be required before the door can be found |
+| 8 | For blocked exits. A [switch item](Obj-File#object-types) will be needed to open the exit ask a god for help if you wish to make blocked exits. |
+| 16 | For [trapped exits](Traps#trapped-exits),  will require the disarm skill before the door can be opened |
 
-The state of the doors after reset may be controlled by a command in the [door reset-command table](Zon-File#door-zone-commands) (see the [zon](Zon-File) file). The default state of a door is open (0).
+The state of the doors after reset may be controlled by a command in the .zon or .tpl files (see the [zon](Zon-File#door-zone-commands) file or [Zone Commands](Zone-Template-Commands#command-set-exit)). The default state of a door is open (0).
 
 ### Key Number
 
 The number of the object which can unlock/lock the door. If [Door flag] is 0, the value of this field is ignored.
-_To make the door magical and open only when a special word is spoken (like the magic gate east of WD), make this field -2. The last word in the door [keyword list] will be the triggering word._
+
+* _To make the door magical and open only when a special word is spoken (like the magic gate east of WD), make this field -2. The last word in the door [keyword list] will be the triggering word._
 
 ### To Room
 
