@@ -32,9 +32,9 @@ for loading zone templates, which contain all of the commands used to load NPCs,
 * **name**: The name of the zone.
 * **id**: The zone's vnum.
 * **filename**: The filename prefix of the zone.
-* **climate**: The zone's weather pattern. Valid options are: _none_, _polar_, _cold_, _temperate_, _arid_, or _tropical_.
+* **climate**: The zone's weather pattern. Valid options are: `none`, `polar`, `cold`, `temperate`, `arid`, or `tropical`.
 * **resetTime**: The number of minutes until the zone refreshes.
-* **resetMode**: The type of zone refresh. Valid options are: _never_, _empty_, _always_.
+* **resetMode**: The type of zone refresh. Valid options are: `never`, `empty`, `always`.
 * **lastRoom**: The vnum of the highest room in the zone.
 * **flags**: A list of zone flags.
 * **palette**: Color palette for the zone.
@@ -42,6 +42,26 @@ for loading zone templates, which contain all of the commands used to load NPCs,
 * **templateLoadSingle**: A list of templates where only one will be chosen to load at boot time.
 * **distros**: A list of room distro definitions.
 * **subzones**: A list of subzone definitions.
+
+## Zone Flags
+
+The following flags can be set, with their values being additive:
+
+| Flag Name | Comments |
+| :--- | :--- |
+| "silent" | Entire zone is silent |
+| "safe" | Entire zone is safe |
+| "hometown" | Zone is a hometown |
+| "auto convert" | |
+| "no teleport" | |
+| "no magic" | |
+| "no recall" | |
+| "no summon" | |
+| "newbie recall" | (RESTRICTED USE) allows -20 to recall to scardale |
+| "evermeet" | For zones located on evermeet |
+| "high circle teleport" | (summon, dimension door, dimensional fold and teleport won't work) |
+| "no camp" | (RESTRICTED USE) Voiding or camping here will send players to a safe room |
+| "no clairvoyance" | Can't use clairvoyance on players inside this zone |
 
 ## Color Palette
 
@@ -68,7 +88,7 @@ Wherever you load a template, the format follows a standard JSON object that loo
 ```
 
 * **name**: This is the name of the template to load. This should match the `name` field in the template file that you want to load. You can also load your old .zon file using this as well to make a hybrid of both versions. The name must be `legacy` to load that file as a template. If you are loading the old .zon file as a legacy template, you MUST load a new .tpl file as well. This can be as simple as a single npc or door load.
-* **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are _overlay_ or _replace_. It will default to _overlay_.
+* **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are `overlay` or `replace`. It will default to `overlay`.
 * **chance**: This is the 0-100% chance to load the template. Defaults to 100.
 
 ### templateLoadList
@@ -101,7 +121,7 @@ Use this field to randomly load just one template from a list. This can be used 
   "templateLoadSingle": [
     {
       "name": "Fire Giant Invasion",
-      "mode": "replace"
+      "mode": "replace",
       "chance": 5
     },
     {
