@@ -924,77 +924,79 @@ No clue what this does. Don't use it.
 
 #### 48 GEOBOOK (UNUSED)
 
-Development of this was probably was abandoned. Don't use it.
+Development of this was abandoned. Don't use it.
 
 ***
 
 ## Object Extra Flags
 
-| Extra Flag | Value | Bit | Description |
-| :--- | :--- | :--- | :--- |
-| ITEM_GLOW | 1 | BIT_1 | Item gains the suffix (glowing) |
-| ITEM_NOSHOW | 2 | BIT_2 | Item will not appear visible to PCs, _**EVER**_. |
-| ITEM_DARK | 4 | BIT_3 | _**Don't Use**_ |
-| ITEM_NOSELL | 8 | BIT_4 | Shopkeepers won't buy it |
-| ITEM_ANTI_GOODRACE | 16 | BIT_5 | Good race races can't use it |
-| ITEM_INVISIBLE | 32 | BIT_6 | Item is invisible but can be dispelled |
-| ITEM_MAGIC | 64 | BIT_7 | Weapons with this quality can hit all wraithforms. All magic objects are subject to antimagic fields |
-| ITEM_NODROP | 128 | BIT_8 | Item is cursed, can't be disarmed/stolen |
-| ITEM_BLESS | 256 | BIT_9 | Blessed weapons can hit undead wraithforms |
-| ITEM_ANTI_GOOD | 512 | BIT_10 | Not usable by good people |
-| ITEM_ANTI_EVIL | 1024 | BIT_11 | Not usable by evil people |
-| ITEM_ANTI_NEUTRAL | 2048 | BIT_12 | Not usable by neutral people |
-| ITEM_SECRET | 4096 | BIT_13 | Item will load hidden, requires search |
-| ITEM_FLOAT | 8192 | BIT_14 | Item will not sink underwater |
-| ITEM_NOBURN | 16384 | BIT_15 | Can't be destroyed with dragon breath |
-| ITEM_NOLOCATE | 32768 | BIT_16 | Item cannot be located |
-| ITEM_NOIDENTIFY | 65536 | BIT_17 | Item cannot be identified |
-| ITEM_UNUSED_18| 131072 | BIT_18 | Old NOSUMMON flag |
-| ITEM_LIT | 262144 | BIT_19 | Item has a continual light spell cast on it |
-| ITEM_TRANSIENT | 524288 | BIT_20 | Item which dissolves when dropped |
-| ITEM_UNUSED_21 | 1048576 | BIT_21 | Old NOSLEEP flag |
-| ITEM_UNUSED_22 | 2097152 | BIT_22 | Old NOCHARM flag |
-| ITEM_TWOHANDS | 4194304 | BIT_23 | Item requires two hands to hold/wield |
-| ITEM_NORENT | 8388608 | BIT_24 | Item cannot be rented |
-| ITEM_ANTI_EVILRACE | 16777216 | BIT_25 | Evil race races can't use it |
-| ITEM_ANTI_WA | 33554432 | BIT_26 | Warriors, Blackguards, Paladins, Rangers, Hexblades can't use |
-| ITEM_ANTI_CL | 67108864 | BIT_27 | Shamans, Druids, Clerics can't use |
-| ITEM_ANTI_TH | 134217728 | BIT_28 | Rogues can't use. Bards and Battlechanters might not, either.|
-| ITEM_ANTI_MU | 268435456 | BIT_29 | Mage types can't use |
-| ITEM_WHOLE_BODY | 536870912 | BIT_30 | Item occupies all body slots |
-| ITEM_WHOLE_HEAD | 1073741824 | BIT_31 | Item occupies all head slots |
-| ITEM_WAS_DISARMED | 2147483648 | BIT_32 | If disarmed, re-arm in perform_violence _**Don't Use**_ |
-| ITEM_ELF_FRIEND | 4294967296 | BIT_33 | Elf friend, wearer will be permitted to bypass the Mythal _**Don't Use**_ |
-| ITEM_SOULBOUND | 8589934592 | BIT_34 | Item has to be bound to a player to function _**Don't Use**_ |
+[//]: # (This info is found in 33.json under domains. This section updated as of 5/7/2023.)
+
+| Extra Flag | Value | Bit | Human Readable | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| ITEM_GLOW | 1 | BIT_1 | "glow" | Item gains the suffix (glowing) |
+| ITEM_NOSHOW | 2 | BIT_2 | "no show" | Item will not appear visible to PCs, _**EVER**_. |
+| ITEM_DARK | 4 | BIT_3 | "dark" | _**Don't Use**_ |
+| ITEM_NOSELL | 8 | BIT_4 | "no sell" | Shopkeepers won't buy it |
+| ITEM_ANTI_GOODRACE | 16 | BIT_5 | "anti-goodrace" | Good race races can't use it |
+| ITEM_INVISIBLE | 32 | BIT_6 | "invisible" | Item is invisible but can be dispelled |
+| ITEM_MAGIC | 64 | BIT_7 | "magic" | Weapons with this quality can hit all wraithforms. All magic objects are subject to antimagic fields |
+| ITEM_NODROP | 128 | BIT_8 | "no drop" | Item is cursed, can't be disarmed/stolen |
+| ITEM_BLESS | 256 | BIT_9 | "bless" | Blessed weapons can hit undead wraithforms |
+| ITEM_ANTI_GOOD | 512 | BIT_10 | "anti-good" | Not usable by good people |
+| ITEM_ANTI_EVIL | 1024 | BIT_11 | "anti-evil"| Not usable by evil people |
+| ITEM_ANTI_NEUTRAL | 2048 | BIT_12 | "anti-neutral" | Not usable by neutral people |
+| ITEM_SECRET | 4096 | BIT_13 | "secret" | Item will load hidden, requires search |
+| ITEM_FLOAT | 8192 | BIT_14 | "float" | Item will not sink underwater |
+| ITEM_NOBURN | 16384 | BIT_15 | "no burn" | Can't be destroyed with dragon breath |
+| ITEM_NOLOCATE | 32768 | BIT_16 | "no locate" | Item cannot be located |
+| ITEM_NOIDENTIFY | 65536 | BIT_17 | "no identify" | Item cannot be identified |
+| ITEM_UNUSED_18| 131072 | BIT_18 | | Old NOSUMMON flag |
+| ITEM_LIT | 262144 | BIT_19 | "lit" | Item has a continual light spell cast on it |
+| ITEM_TRANSIENT | 524288 | BIT_20 | "transient" | Item which dissolves when dropped |
+| ITEM_UNUSED_21 | 1048576 | BIT_21 | | Old NOSLEEP flag |
+| ITEM_UNUSED_22 | 2097152 | BIT_22 | | Old NOCHARM flag |
+| ITEM_TWOHANDS | 4194304 | BIT_23 | "two hands" | Item requires two hands to hold/wield |
+| ITEM_NORENT | 8388608 | BIT_24 | "no rent" | Item cannot be rented |
+| ITEM_ANTI_EVILRACE | 16777216 | BIT_25 | "anti-evilrace" | Evil race races can't use it |
+| ITEM_ANTI_WA | 33554432 | BIT_26 | "no warrior" | Warriors, Blackguards, Paladins, Rangers, Hexblades can't use |
+| ITEM_ANTI_CL | 67108864 | BIT_27 | "no cleric" | Shamans, Druids, Clerics can't use |
+| ITEM_ANTI_TH | 134217728 | BIT_28 | "no thief" | Rogues can't use. Bards and Battlechanters might not, either.|
+| ITEM_ANTI_MU | 268435456 | BIT_29 | "no mage" | Mage types can't use |
+| ITEM_WHOLE_BODY | 536870912 | BIT_30 | "whole body" | Item occupies all body slots |
+| ITEM_WHOLE_HEAD | 1073741824 | BIT_31 | "whole head" | Item occupies all head slots |
+| ITEM_WAS_DISARMED | 2147483648 | BIT_32 | "was disarmed" | If disarmed, re-arm in perform_violence _**Don't Use**_ |
 
 ## Object Wear Flags
 
-| Location | Value | Bit | Comments |
-| :--- | :--- | :--- | :--- |
-| ITEM_TAKE | 1 | BIT_1 | Item is takeable. _**DON'T FORGET THIS ONE**_ |
-| ITEM_WEAR_FINGER | 2 | BIT_2 | |
-| ITEM_WEAR_NECK | 4 | BIT_3 | |
-| ITEM_WEAR_BODY | 8 | BIT_4 | |
-| ITEM_WEAR_HEAD | 16 | BIT_5 | Headgear with a keyword 'spiked' _might_ cause 2x damage on headbutt |
-| ITEM_WEAR_LEGS | 32 | BIT_6 | |
-| ITEM_WEAR_FEET | 64 | BIT_7 | |
-| ITEM_WEAR_HANDS | 128 | BIT_8 | |
-| ITEM_WEAR_ARMS | 256 | BIT_9 | |
-| ITEM_WEAR_SHIELD | 512 | BIT_10 | Shields with a keyword of 'spiked' will cause double damage on a bash attack. |
-| ITEM_WEAR_ABOUT | 1024 | BIT_11 | |
-| ITEM_WEAR_WAIST | 2048 | BIT_12 | |
-| ITEM_WEAR_WRIST | 4096 | BIT_13 | |
-| ITEM_WIELD | 8192 | BIT_14 | |
-| ITEM_HOLD | 16384 | BIT_15 | |
-| ITEM_THROW | 32768 | BIT_16 | Unused |
-| ITEM_LIGHT_SOURCE | 65536 | BIT_17 | Unused |
-| ITEM_WEAR_EYES | 131072 | BIT_18 | |
-| ITEM_WEAR_FACE | 262144 | BIT_19 | |
-| ITEM_WEAR_EARRING | 524288 | BIT_20 | |
-| ITEM_WEAR_QUIVER | 1048576 | BIT_21 | |
-| ITEM_WEAR_BADGE | 2097152 | BIT_22 | |
-| ITEM_WEAR_TAIL | 4194304 | BIT_23 | Obviously only works for yuanti |
-| ITEM_WEAR_COMPONENT_BAG | 8388608 | BIT_24 | |
+[//]: # (This info is found in 32.json under domains. This section updated as of 5/7/2023.)
+
+| Location | Value | Bit | Human Readable | Comments |
+| :--- | :--- | :--- | :--- | :--- |
+| ITEM_TAKE | 1 | BIT_1 | "take" | Item is takeable. _**DON'T FORGET THIS ONE**_ |
+| ITEM_WEAR_FINGER | 2 | BIT_2 | "finger" | |
+| ITEM_WEAR_NECK | 4 | BIT_3 | "neck" | |
+| ITEM_WEAR_BODY | 8 | BIT_4 | "body" | |
+| ITEM_WEAR_HEAD | 16 | BIT_5 | "head" | Headgear with a keyword 'spiked' _might_ cause 2x damage on headbutt |
+| ITEM_WEAR_LEGS | 32 | BIT_6 | "legs" | |
+| ITEM_WEAR_FEET | 64 | BIT_7 | "feet" | |
+| ITEM_WEAR_HANDS | 128 | BIT_8 | "hands" | |
+| ITEM_WEAR_ARMS | 256 | BIT_9 | "arms" | |
+| ITEM_WEAR_SHIELD | 512 | BIT_10 | "shield" | Shields with a keyword of 'spiked' will cause double damage on a bash attack. |
+| ITEM_WEAR_ABOUT | 1024 | BIT_11 | "about" | |
+| ITEM_WEAR_WAIST | 2048 | BIT_12 | "waist" | |
+| ITEM_WEAR_WRIST | 4096 | BIT_13 | "wrist" | |
+| ITEM_WIELD | 8192 | BIT_14 | "wield" | |
+| ITEM_HOLD | 16384 | BIT_15 | "hold" | |
+| ITEM_THROW | 32768 | BIT_16 | "throw" | Unused |
+| ITEM_LIGHT_SOURCE | 65536 | BIT_17 | "light" | Unused |
+| ITEM_WEAR_EYES | 131072 | BIT_18 | "eyes" | |
+| ITEM_WEAR_FACE | 262144 | BIT_19 | "face" | |
+| ITEM_WEAR_EARRING | 524288 | BIT_20 | "earring" | |
+| ITEM_WEAR_QUIVER | 1048576 | BIT_21 | "quiver" | |
+| ITEM_WEAR_BADGE | 2097152 | BIT_22 | "insignia" | |
+| ITEM_WEAR_TAIL | 4194304 | BIT_23 | "tail" | Obviously only works for yuanti |
+| ITEM_WEAR_COMPONENT_BAG | 8388608 | BIT_24 | "component bag" | |
 
 ## Object Anti Flags
 
@@ -1011,40 +1013,42 @@ If left blank, then this field defaults to zero.
 
 **NOTE** If you've scanned through the list, you've without a doubt noticed that half-orcs are absent from it, the reason is quite simple. Due to the nature of halforcs they are able to use both evil race and good race items, but if any item is restricted to either of their parent races (_humans_ or _orcs_) then they will not be able to use it. Keep this in mind when dealing with these races.
 
-| Anti flag | Bit number| Bit|
-| :--- | :--- | :--- |
-| ANTI_WARRIOR | 1 | BIT_1 |
-| ANTI_RANGER/HEX | 2 | BIT_2 |
-| ANTI_PALADIN | 4 | BIT_3 |
-| ANTI_BLACKGUARD | 8 | BIT_4 |
-| ANTI_CLERIC | 16 | BIT_5 |
-| ANTI_INVOKER | 32 | BIT_6 |
-| ANTI_DRUID | 64 | BIT_7 |
-| ANTI_SHAMAN | 128 | BIT_8 |
-| ANTI_ENCHANTER | 256 | BIT_9 |
-| ANTI_NECROMANCER | 512 | BIT_10 |
-| ANTI_ELEMENTALIST | 1024 | BIT_11 |
-| ANTI_PSIONICIST | 2048 | BIT_12 |
-| ANTI_ROGUE | 4096 | BIT_13 |
-| ANTI_ORC | 8192 | BIT_14 |
-| ANTI_ILLUSIONIST | 16384 | BIT_15 |
-| ANTI_BARD/BCHANT | 32768 | BIT_16 |
-| ANTI_HUMAN | 65536 | BIT_17 |
-| ANTI_GREYELF | 131072 | BIT_18 |
-| ANTI_HALFELF | 262144 | BIT_19 |
-| ANTI_DWARF | 524288 | BIT_20 |
-| ANTI_HALFLING | 1048576 | BIT_21 |
-| ANTI_GNOME | 2097152 | BIT_22 |
-| ANTI_BARBARIAN | 4194304 | BIT_23 |
-| ANTI_DUERGAR | 8388608 | BIT_24 |
-| ANTI_DROWELF | 16777216 | BIT_25 |
-| ANTI_TROLL | 33554432 | BIT_26 |
-| ANTI_OGRE | 67108864 | BIT_27 |
-| ANTI_ILLITHID | 134217728 | BIT_28 |
-| ANTI_YUANTI | 268435456 | BIT_29 |
-| ANTI_LICH | 536870912 | BIT_30 |
-| ANTI_MALE | 1073741824 | BIT_31 |
-| ANTI_FEMALE | 2147483648 | BIT_32 |
+[//]: # (This info is found in 38.json under domains. This section updated as of 5/7/2023.)
+
+| Anti flag | Bit number | Bit | Human Readable |
+| :--- | :--- | :--- | :--- |
+| ANTI_WARRIOR | 1 | BIT_1 | "warrior" |
+| ANTI_RANGER/HEX | 2 | BIT_2 | "ranger" |
+| ANTI_PALADIN | 4 | BIT_3 | "paladin" |
+| ANTI_BLACKGUARD | 8 | BIT_4 | "blackguard" |
+| ANTI_CLERIC | 16 | BIT_5 | "cleric" |
+| ANTI_INVOKER | 32 | BIT_6 | "invoker" |
+| ANTI_DRUID | 64 | BIT_7 | "druid" |
+| ANTI_SHAMAN | 128 | BIT_8 | "shaman" |
+| ANTI_ENCHANTER | 256 | BIT_9 | "enchanter" |
+| ANTI_NECROMANCER | 512 | BIT_10 | "necromancer" |
+| ANTI_ELEMENTALIST | 1024 | BIT_11 | "elementalist" |
+| ANTI_PSIONICIST | 2048 | BIT_12 | "psionicist" |
+| ANTI_ROGUE | 4096 | BIT_13 | "thief" |
+| ANTI_ORC | 8192 | BIT_14 | "orc" |
+| ANTI_ILLUSIONIST | 16384 | BIT_15 | "illusionist" |
+| ANTI_BARD/BCHANT | 32768 | BIT_16 | "bard" |
+| ANTI_HUMAN | 65536 | BIT_17 | "human" |
+| ANTI_GREYELF | 131072 | BIT_18 | "moon elf" |
+| ANTI_HALFELF | 262144 | BIT_19 | "half elf" |
+| ANTI_DWARF | 524288 | BIT_20 | "dwarf" |
+| ANTI_HALFLING | 1048576 | BIT_21 | "halfling" |
+| ANTI_GNOME | 2097152 | BIT_22 | "gnome" |
+| ANTI_BARBARIAN | 4194304 | BIT_23 | "barbarian" |
+| ANTI_DUERGAR | 8388608 | BIT_24 | "duergar" |
+| ANTI_DROWELF | 16777216 | BIT_25 | "drow" |
+| ANTI_TROLL | 33554432 | BIT_26 | "troll" |
+| ANTI_OGRE | 67108864 | BIT_27 | "ogre" |
+| ANTI_ILLITHID | 134217728 | BIT_28 | "illithid" |
+| ANTI_YUANTI | 268435456 | BIT_29 | "yuan-ti" |
+| ANTI_LICH | 536870912 | BIT_30 | "lich" |
+| ANTI_MALE | 1073741824 | BIT_31 | "male" |
+| ANTI_FEMALE | 2147483648 | BIT_32 | "female" |
 
 ## Object Basics
 
@@ -1074,80 +1078,82 @@ The cost to store the item in the reception overnight. (Right now is irrelevant 
 
 **NOTE:** Old or unused affects have been striked-out and should no longer be used.
 
-| Apply/Type| Value| Description|
-| :--- | :--- | :--- |
-| ~~APPLY_NONE~~ | 0 | DO NOT USE |
-| ~~APPLY_STR~~ | 1 | Replaced by 41 |
-| ~~APPLY_DEX~~ | 2 | Replaced by 42 |
-| ~~APPLY_INT~~ | 3 | Replaced by 43 |
-| ~~APPLY_WIS~~ | 4 | Replaced by 44 |
-| ~~APPLY_CON~~ | 5 | Replaced by 45 |
-| ~~APPLY_SEX~~ | 6 | DO NOT USE |
-| ~~APPLY_CLASS~~ | 7 | DO NOT USE |
-| ~~APPLY_LEVEL~~ | 8 | DO NOT USE |
-| ~~APPLY_AGE~~ | 9 | DO NOT USE |
-| ~~APPLY_CHAR_WEIGHT~~ | 10 | DO NOT USE |
-| ~~APPLY_CHAR_HEIGHT~~ | 11 | DO NOT USE |
-| APPLY_MANA | 12 | Adds PSP or Mana |
-| APPLY_HIT | 13 | Hit points |
-| APPLY_MOVE | 14 | Movement points |
-| ~~APPLY_GOLD~~ | 15 | DO NOT USE |
-| ~~APPLY_EXP~~ | 16 | DO NOT USE |
-| APPLY_AC | 17 | Negative value is beneficial |
-| APPLY_HITROLL | 18 | |
-| APPLY_DAMROLL | 19 | |
-| APPLY_SAVING_PARA | 20 | |
-| APPLY_SAVING_ROD | 21 | |
-| APPLY_SAVING_PETRI | 22 | |
-| APPLY_SAVING_BREATH | 23 | |
-| APPLY_SAVING_SPELL | 24 | |
-| ~~APPLY_FIRE_PROT~~ | 25 | DO NOT USE |
-| ~~APPLY_AGILITY~~ | 26 | Replaced by 46 |
-| ~~APPLY_POWER~~ | 27 | Replaced by 47 |
-| ~~APPLY_CHARISMA~~ | 28 | Replaced by 48 |
-| ~~APPLY_KARMA~~ | 29 | Replaced by 49 - NOT USED |
-| ~~APPLY_LUCK~~ | 30 | Replaced by 50 - NOT USED |
-| APPLY_STR_MAX | 31 | These will go over the 100 max |
-| APPLY_DEX_MAX | 32 | These will go over the 100 max |
-| APPLY_INT_MAX | 33 | These will go over the 100 max |
-| APPLY_WIS_MAX | 34 | These will go over the 100 max |
-| APPLY_CON_MAX | 35 | These will go over the 100 max |
-| APPLY_AGI_MAX | 36 | These will go over the 100 max |
-| APPLY_POW_MAX | 37 | These will go over the 100 max |
-| APPLY_CHA_MAX | 38 | These will go over the 100 max |
-| ~~APPLY_KARMA_MAX~~ | 39 | NOT USED |
-| ~~APPLY_LUCK_MAX~~ | 40 | NOT USED |
-| ~~APPLY_STR_RACE~~ | 41 | NOT USED |
-| ~~APPLY_DEX_RACE~~ | 42 | NOT USED |
-| ~~APPLY_INT_RACE~~ | 43 | NOT USED |
-| ~~APPLY_WIS_RACE~~ | 44 | NOT USED |
-| ~~APPLY_CON_RACE~~ | 45 | NOT USED |
-| ~~APPLY_AGI_RACE~~ | 46 | NOT USED |
-| ~~APPLY_POW_RACE~~ | 47 | NOT USED |
-| ~~APPLY_CHA_RACE~~ | 48 | NOT USED |
-| ~~APPLY_KARMA_RACE~~ | 49 | NOT USED |
-| ~~APPLY_LUCK_RACE~~ | 50 | NOT USED |
-| APPLY_MAGIC_RESIST | 51 | Maximum MR is 10% _untrue, think 15?_ |
-| APPLY_TRUE_STAT_STR | 53 | Adds Strength |
-| APPLY_TRUE_STAT_DEX | 54 | Adds Dexterity |
-| APPLY_TRUE_STAT_AGI | 55 | Adds Agility |
-| APPLY_TRUE_STAT_CON | 56 | Adds Constitution |
-| APPLY_TRUE_STAT_POW | 57 | Add Power |
-| APPLY_TRUE_STAT_INT | 58 | Adds Intelligence |
-| APPLY_TRUE_STAT_WIS | 59 | Adds Wisdom |
-| APPLY_TRUE_STAT_CHA | 60 | Adds Charisma |
-| ~~APPLY_TRUE_STAT_LUCK~~ | 61 | Adds Luck - NOT USED |
-| ~~APPLY_TRUE_STAT_KARMA~~ | 62 | Adds Karma - NOT USED |
-| SPELL_FOCUS_INVOCATION | 63 | Enhances spellcast invocation |
-| SPELL_FOCUS_ILLUSION | 64 | Enhances spellcast illusion |
-| SPELL_FOCUS_HEALING | 65 | Enhances spellcast healing |
-| SPELL_FOCUS_SUMMONING | 66 | Enhances spellcast summoning |
-| SPELL_FOCUS_PROTECTION | 67 | Enhances spellcast protection |
-| SPELL_FOCUS_NECROMANCY | 68 | Enhances spellcast necromancy |
-| SPELL_FOCUS_ENCHANT | 69 | Enhances spellcast enchantment |
-| SPELL_FOCUS_SPIRIT | 70 | Enhances spellcast spirit |
-| SPELL_FOCUS_NATURE | 71 | Enhances spellcast nature |
-| SPELL_FOCUS_ELEMENTAL | 72 | Enhances spellcast elemental |
+[//]: # (This info is found in 20.json under domains. This section updated as of 5/7/2023.)
+
+| Apply/Type | Value | Human Readable | Description |
+| :--- | :--- | :--- | :--- |
+| ~~APPLY_NONE~~ | 0 | | DO NOT USE |
+| ~~APPLY_STR~~ | 1 | "strength" | Replaced by 41 |
+| ~~APPLY_DEX~~ | 2 | "dexterity" | Replaced by 42 |
+| ~~APPLY_INT~~ | 3 | "intelligence" | Replaced by 43 |
+| ~~APPLY_WIS~~ | 4 | "wisdom" | Replaced by 44 |
+| ~~APPLY_CON~~ | 5 | "constitution" | Replaced by 45 |
+| ~~APPLY_SEX~~ | 6 | "sex" | DO NOT USE |
+| ~~APPLY_CLASS~~ | 7 | "class" | DO NOT USE |
+| ~~APPLY_LEVEL~~ | 8 | "level" | DO NOT USE |
+| ~~APPLY_AGE~~ | 9 | "age" | DO NOT USE |
+| ~~APPLY_CHAR_WEIGHT~~ | 10 | "weight" | DO NOT USE |
+| ~~APPLY_CHAR_HEIGHT~~ | 11 | "height" | DO NOT USE |
+| APPLY_MANA | 12 | "mana" | Adds PSP or Mana |
+| APPLY_HIT | 13 | "hitpoints" | Hit points |
+| APPLY_MOVE | 14 | "move" | Movement points |
+| ~~APPLY_GOLD~~ | 15 | "gold" | DO NOT USE |
+| ~~APPLY_EXP~~ | 16 | "experience" | DO NOT USE |
+| APPLY_AC | 17 | "armor" | Negative value is beneficial |
+| APPLY_HITROLL | 18 | "hitroll" | |
+| APPLY_DAMROLL | 19 | "damroll" | |
+| APPLY_SAVING_PARA | 20 | "save paralysis"  | |
+| APPLY_SAVING_ROD | 21 | "save rod" | |
+| APPLY_SAVING_PETRI | 22 | "save petrification" | |
+| APPLY_SAVING_BREATH | 23 | "save breath" | |
+| APPLY_SAVING_SPELL | 24 | "save spell" | |
+| ~~APPLY_FIRE_PROT~~ | 25 | "fire protection" | DO NOT USE |
+| ~~APPLY_AGILITY~~ | 26 | "agility" | Replaced by 46 |
+| ~~APPLY_POWER~~ | 27 | "power" | Replaced by 47 |
+| ~~APPLY_CHARISMA~~ | 28 | "charisma" | Replaced by 48 |
+| ~~APPLY_KARMA~~ | 29 | "karma" | Replaced by 49 - NOT USED |
+| ~~APPLY_LUCK~~ | 30 | "luck" | Replaced by 50 - NOT USED |
+| APPLY_STR_MAX | 31 | "max strength" | These will go over the 100 max |
+| APPLY_DEX_MAX | 32 | "max dexterity" | These will go over the 100 max |
+| APPLY_INT_MAX | 33 | "max intelligence" | These will go over the 100 max |
+| APPLY_WIS_MAX | 34 | "max wisdom" | These will go over the 100 max |
+| APPLY_CON_MAX | 35 | "max constitution" | These will go over the 100 max |
+| APPLY_AGI_MAX | 36 | "max agility" | These will go over the 100 max |
+| APPLY_POW_MAX | 37 | "max power" | These will go over the 100 max |
+| APPLY_CHA_MAX | 38 | "max charisma" | These will go over the 100 max |
+| ~~APPLY_KARMA_MAX~~ | 39 | "max karma" | NOT USED |
+| ~~APPLY_LUCK_MAX~~ | 40 | "max luck" | NOT USED |
+| ~~APPLY_STR_RACE~~ | 41 | "race strength" | NOT USED |
+| ~~APPLY_DEX_RACE~~ | 42 | "race dexterity" | NOT USED |
+| ~~APPLY_INT_RACE~~ | 43 | "race intelligence" | NOT USED |
+| ~~APPLY_WIS_RACE~~ | 44 | "race wisdom" | NOT USED |
+| ~~APPLY_CON_RACE~~ | 45 | "race constitution" | NOT USED |
+| ~~APPLY_AGI_RACE~~ | 46 | "race agility" | NOT USED |
+| ~~APPLY_POW_RACE~~ | 47 | "race power" | NOT USED |
+| ~~APPLY_CHA_RACE~~ | 48 | "race charisma" | NOT USED |
+| ~~APPLY_KARMA_RACE~~ | 49 | "race karma" | NOT USED |
+| ~~APPLY_LUCK_RACE~~ | 50 | "race luck" | NOT USED |
+| APPLY_MAGIC_RESIST | 51 | "magic resistance" | Maximum MR is 10% _untrue, think 15?_ |
+| APPLY_TRUE_STAT_STR | 53 | "true strength" | Adds Strength |
+| APPLY_TRUE_STAT_DEX | 54 | "true dexterity" | Adds Dexterity |
+| APPLY_TRUE_STAT_AGI | 55 | "true agility" | Adds Agility |
+| APPLY_TRUE_STAT_CON | 56 | "true constitution" | Adds Constitution |
+| APPLY_TRUE_STAT_POW | 57 | "true power" | Add Power |
+| APPLY_TRUE_STAT_INT | 58 | "true intelligence" | Adds Intelligence |
+| APPLY_TRUE_STAT_WIS | 59 | "true wisdom" | Adds Wisdom |
+| APPLY_TRUE_STAT_CHA | 60 | "true charisma" | Adds Charisma |
+| ~~APPLY_TRUE_STAT_LUCK~~ | 61 | "true luck" | Adds Luck - NOT USED |
+| ~~APPLY_TRUE_STAT_KARMA~~ | 62 | "true karma" | Adds Karma - NOT USED |
+| SPELL_FOCUS_INVOCATION | 63 | "spell focus invocation" | Enhances spellcast invocation |
+| SPELL_FOCUS_ILLUSION | 64 | "spell focus illusion" | Enhances spellcast illusion |
+| SPELL_FOCUS_HEALING | 65 | "spell focus healing" | Enhances spellcast healing |
+| SPELL_FOCUS_SUMMONING | 66 | "spell focus summoning" | Enhances spellcast summoning |
+| SPELL_FOCUS_PROTECTION | 67 | "spell focus protection" | Enhances spellcast protection |
+| SPELL_FOCUS_NECROMANCY | 68 | "spell focus necromancy" | Enhances spellcast necromancy |
+| SPELL_FOCUS_ENCHANT | 69 | "spell focus enchantment" | Enhances spellcast enchantment |
+| SPELL_FOCUS_SPIRIT | 70 | "spell focus spirit" | Enhances spellcast spirit |
+| SPELL_FOCUS_NATURE | 71 | "spell focus nature" | Enhances spellcast nature |
+| SPELL_FOCUS_ELEMENTAL | 72 | "spell focus elemental" | Enhances spellcast elemental |
 
 ### Affect Modifiers
 
