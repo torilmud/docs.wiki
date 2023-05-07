@@ -150,7 +150,7 @@ This field is used in most zone commands and triggers to define a subset of room
 * **vnums**: An array of room vnums. One will be chosen at random.
 * **vnumStart**: Used with _vnum_end_ to create a range of vnums to choose from at random.
 * **vnumEnd**: Used with _vnum_start_ to create a range of vnums to choose from at random.
-* **sector**: A sector name to restrict the load to. Used with the vnum range fields.
+* **sector**: A sector name to restrict the load to. Used with the vnum range fields. [Room Sector List](Wld-File#sector-types)
 * **subzone**: A subzone name to restrict the load to. Used with the vnum range fields.
 * **distro**: The name of a distro to use for loading. Defined in the template config file.
 
@@ -185,10 +185,10 @@ In the following example, we load 8 burly sailors from the same command, specify
 
 This field contains all of the flags used throughout the game.
 
-* **npc**: A list of NPC ACT flags to apply.
-* **affects**: A list of affect flags to apply.
-* **templates**: A list of racial templates to apply.
-* **exitFlags**: A list of exit flags to apply.
+* **npc**: A list of NPC ACT flags to apply. [Mob Act Flags](Mob-Act#list-of-act-flags)
+* **affects**: A list of affect flags to apply. [Affect Flags](Affect-Flags#affect-flags)
+* **templates**: A list of racial templates to apply. [Race Templates](Template-List)
+* **exitFlags**: A list of exit flags to apply. Exit flag values are `nobits`, `is door`, `closed`, `locked`, `pickable`, `secret`, `blocked`, `pickproof`, `trapped`.
 
 ```json
 "flags": {
@@ -203,7 +203,7 @@ This field contains all of the flags used throughout the game.
 The template load field contains a few standard fields used in template loading.
 
 * **name**: This is the name of the template to load. This should match the `name` field in the template file that you want to load.
-* **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are _overlay_ or _replace_. It will default to _overlay_.
+* **mode**: When loading a template, you can choose whether it overlays the existing commands or replaces them. The options are `overlay` or `replace`. It will default to `overlay`.
 * **chance**: This is the 0-100% chance to load the template. Defaults to 100.
 
 ```json
