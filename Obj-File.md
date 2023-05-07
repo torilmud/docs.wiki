@@ -30,11 +30,11 @@ The *.obj file, or the object file, contains all the items in your zone.
 | [M](#weapon-enchantments) (weapon enchantments- stackable) | M 12 100 50 -5 0 |
 | [[enchant type]](#enchantment-type) [[Damage%]](#damage) [[Frequency%]](#frequency) [[Modifier]](#modifier) [[Duration]](#duration) | M 25 100 15 -4 2 |
 | [POWER:](Pow-File) (Optional power line. Only if the object has one assigned) | POWER: Torms Blessing, Torms Strength |
-| [RESIST:](#resistances) (Optional resistances line.) | RESIST: phys 5, negative 5, elemental 5, slash 2, psi 3, fire 7 |
-| [AFFECTS:](Affect-Flags#full-affect-flag-list) name, name, name | AFFECTS: haste, prot_cold, nosleep|
-| [FLAGS:](#object-extra-flags) name, name, name | FLAGS: nodrop, noburn, bless |
+| [RESIST:](#resistances) (Optional resistances line.) | RESIST: melee 5, negative 5, elemental 5, Slash 2, Psi 3, fire 7 |
+| [AFFECTS:](Affect-Flags#full-affect-flag-list) name, name, name | AFFECTS: haste, protection from cold, no sleep|
+| [FLAGS:](#object-extra-flags) name, name, name | FLAGS: no drop, no burn, bless |
 | [WEAR:](#object-wear-flags) name, name | WEAR: take, wield |
-| [ANTI:](#object-anti-flags) name, name, name | ANTI: rogue, warrior, greyelf |
+| [ANTI:](#object-anti-flags) name, name, name | ANTI: thief, warrior, moon elf |
 | [TYPE:](#object-types) name | TYPE: weapon |
 
 ### Note
