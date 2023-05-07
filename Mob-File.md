@@ -261,6 +261,6 @@ The amount of prestige that killing this monster will grant a PC.
 * **[Affect1 Flags](Affect-Flags#special-affect-1)**
 * **[Affect2 Flags](Affect-Flags#special-affect-2)**
 * **[Affect3 Flags](Affect-Flags#special-affect-3)**
-* **[[Races|Races]]**
-* **[[Templates|Templates]]**
-* **[[Custom Races|Custom-Races]]**
+* **[Races](Races)**
+* **[Templates](Templates)**
+* **[Custom Races](Custom-Races)**
