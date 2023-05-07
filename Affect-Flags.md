@@ -1,4 +1,5 @@
 [//]: # (This info is found in 18.json under domains. This page updated as of 5/7/2023.)
+
 # Affect Flags
 
 ## Special Affect 1
