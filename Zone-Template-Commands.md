@@ -1,6 +1,6 @@
 # Zone Template Commands
 
-These commands are used in zone `.tpl` files. See the Zone Template documentation for more information
+These commands are used in zone `.tpl` files. See the [Zone Template](Zone-Templates) documentation for more information
 on standard fields like `roomTarget`, and `flags`.
 
 ## Command: load npc
@@ -143,7 +143,7 @@ Set exit flags on an exit in the zone.
 * **loadRooms** (optional): The standard room target field.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 * **exit**: The direction to set the flags on. Can be one of: _north_, _south_, _east_, _west_, _up_, or _down_.
-* **flags**: Set the `exitFlags` field within the standard flag field to specify the exit flags to be set. Exit flag values are `"nobits", "is door", "closed", "locked", "pickable", "secret", "blocked", "pickproof", "trapped"`.
+* **flags**: Set the `exitFlags` field within the standard flag field to specify the exit flags to be set. Exit flag values are `nobits`, `is door`, `closed`, `locked`, `pickable`, `secret`, `blocked`, `pickproof`, `trapped`.
 
 This example sets the south exit in room 98325 to closed:
 
