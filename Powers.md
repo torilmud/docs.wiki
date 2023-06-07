@@ -131,7 +131,7 @@ See [the examples page](Powers-Examples) for a list of common powers to use as a
 Let's breakdown all of the power settings and their possible values.
 
 * `name` : This is the unique name for this power. Make sure not to re-use an existing power name here.
-* `type`: Valid power types are: `Spell` and `Melee`. More types will be added in the future, but for now if it's not cast as a spell, just use melee.
+* `type`: Valid power types are: `Spell`, `Melee`, `Psionic`, `Enchantment`, and `Inherent`. More types will be added in the future, but for now if it's not cast as a spell, just use melee.
 * `attack`: This defines what target stat the power is trying to overcome to hit the target. Valid attack types are: `Armor`, `Strength`, `Dexterity`, `Constitution`, `Agility`, `Wisdom`, `Intelligence`, `Charisma`, `Auto`.  Use `Auto` for powers that you want to hit automatically.
 * `activate`: Cast time for spells only, zero for everything else. The time is in _pulses_, which are 1/4 of a second.
 * `recharge`: How long this power takes to recharge. The time is in _pulses_, and you can leave this as zero or omit it altogether for powers that do not have a recharge.
