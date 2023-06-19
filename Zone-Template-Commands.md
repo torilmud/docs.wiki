@@ -59,7 +59,7 @@ Loads one or more items in the zone.
 * **room** (optional): The vnum of the room to load in. Either this _or_ the `roomTarget` field must be set.
 * **loadRooms** (optional): The standard room target field. Used to random distribute the item load.
 * **quantity** (optional): The number of items to load. Defaults to 1.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to prevent an item from reloading.
 * **equipment** (optional): A list of item vnums to load inside the loaded item. Only works if the item is a container.
 * **contentQuantity** (optional): The quantity of items to load inside the container.
 
@@ -107,7 +107,7 @@ Loads one or more squads in the zone.
 * **room** (optional): The vnum of the room to load in. Either this _or_ the `roomTarget` field must be set.
 * **loadRooms** (optional): The standard room target field. Used to random distribute the squad load.
 * **quantity** (optional): The number of squads to load. Defaults to 1.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to prevent a squad from reloading.
 * **val1**: The size of the squad to load. See the squad docs for details.
 
 ```json
@@ -142,7 +142,7 @@ Set exit flags on an exit in the zone.
 
 * **room** (optional): The vnum of the room to set the exit flags in. Either this _or_ the `roomTarget` field must be set.
 * **loadRooms** (optional): The standard room target field.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to only set the exit once.
 * **exit**: The direction to set the flags on. Can be one of: _north_, _south_, _east_, _west_, _up_, or _down_.
 * **flags**: Set the `exitFlags` field within the standard flag field to specify the exit flags to be set. Exit flag values are `nobits`, `is door`, `closed`, `locked`, `pickable`, `secret`, `blocked`, `pickproof`, `trapped`.
 
@@ -166,7 +166,7 @@ Remove an NPC from the zone, or from a specific room.
 * **vnum**: The vnum of the NPC to remove.
 * **room** (optional): If set, the NPC will only be removed from this room.
 * **loadRooms** (optional): The standard room target field. If set, the NPC will only be removed from rooms that match.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to only remove the NPC(s) once.
 
 The following example will remove NPC 98301 from the rooms 98325 and 98350.
 
@@ -187,7 +187,7 @@ Remove an item from the zone, or from a specific room.
 * **vnum**: The vnum of the item to remove.
 * **room** (optional): If set, the item will only be removed from this room.
 * **loadRooms** (optional): The standard room target field. If set, the item will only be removed from rooms that match.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to only remove the item(s) one time.
 
 The following example will remove OBJ 98301 from the room 98325
 
@@ -206,7 +206,7 @@ Remove a squad from the zone, or from a specific room.
 * **vnum**: The vnum of the squad to remove.
 * **room** (optional): If set, the squad will only be removed from this room.
 * **loadRooms** (optional): The standard room target field. If set, the squad will only be removed from rooms that match.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to only remove the squad one time.
 
 ```json
 {
@@ -245,7 +245,7 @@ will be removed along with the template, not including items that have been pick
 * **template**: A standard `templateLoad` field.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
 
-The following example will load the template "Extra Rares" in overlay mode.
+The following example will remove the template "Extra Rares".
 
 ```json
 {
@@ -263,7 +263,7 @@ Shows a message in the zone. Can be limited to just a single room or a pattern o
 * **text**: The text of the message to show. Works with all color types.
 * **room** (optional): If set, the message will only be shown in this room.
 * **loadRooms** (optional): The standard room target field.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to only show the message one time.
 
 ```json
 {
