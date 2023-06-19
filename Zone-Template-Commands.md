@@ -11,7 +11,7 @@ Loads one or more NPCs in the zone.
 * **room** (optional): The vnum of the room to load in. Either this _or_ the `roomTarget` field must be set.
 * **loadRooms** (optional): The standard room target field. Used to random distribute the NPC load.
 * **quantity** (optional): The number of NPCs to load. Defaults to 1.
-* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time.
+* **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to prevent an NPC from reloading.
 * **equipment** (optional): An array of item vnums to load on the NPC. These will be automatically worn in the best slots.
 * **weapons** (optional): An array of weapon vnums. At load time, one of the weapons will be selected at random for the NPC.
 * **flags** (optional): The standard flags field. Any NPC flags set here will be set on the NPC at load time.
