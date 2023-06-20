@@ -80,5 +80,5 @@
 * `physical resistance`
 * `elemental resistance`
 * `all resistance`
-* `mental resistance`
 * `alignment resistance`
+* `mental resistance`
