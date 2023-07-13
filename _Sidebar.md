@@ -58,7 +58,7 @@
 <details><summary>[[Zone Config|Zone-Config]]</summary>
 <p>
 
-* [Templates](Zone-Configzone-templates)
+* [Templates](Zone-Config#zone-templates)
 * [Example](Zone-Config#example)
 * [Fields](Zone-Config#fields)
 * [Template Loads](Zone-Config#template-loads)
