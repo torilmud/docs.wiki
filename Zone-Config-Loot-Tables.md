@@ -69,7 +69,7 @@ Loot tables are defined in the zone config file. These tables are then referred 
 
 The `lootTables` field inside of the zone config contains a list of all of the zone's loot tables. A loot table consists of a name and a list of `items`. Despite the name, the `items` correspond to any type of reward, not just an object. An item can be a roll on a loot table, a game object, coins, or nothing at all.
 
-The example abobe shows three loot tables:
+The example above shows three loot tables:
 
   1. `entropis-test`: This contains just two options, a roll on another loot table and nothing.
   2. `entropis-items`: This contains three reward options, all vnums of gear objects.
@@ -94,7 +94,7 @@ Within `entropis-items`, we have an equal chance to get one of the three items i
 * **weight**: The relative weight of this item in the loot table. `-1` will always load. See below for more details.
 * **quantity**: If type is `coins`, this is the number of platinum to reward.
 
-### Zone Command: Loot Load
+### Zone Command: lootTables
 
 To add a loot table to a mob load, add a `lootTables` field to the `load npc` zone command:
 
