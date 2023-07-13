@@ -119,7 +119,7 @@ To add a loot table to a mob load, add a `lootTables` field to the `load npc` zo
 
 The above example defines a loot table load for this mob that says "When the mobs dies, each player will get 2 rolls for unique rewards on the entropis-test loot table. If they don't win anything, they will get 3 rolls on the consolation prize table."
 
-### Zone Command: Loot Load Fields
+### Zone Command: lootTables Fields
 
 * **chance**: The chance that the loot table will be rolled on. Defaults to 100%.
 * **mode**: One of `single` or `each`. `single` will load one instance of the reward. `each` will roll for each player and place it in their inventory.
