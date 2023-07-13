@@ -66,7 +66,7 @@
   * [templateLoadSingle](Zone-Config#templateloadsingle)
 * [Subzones](Zone-Config#subzones)
 * [Distros](Zone-Config#distros)
-* [Loot Tables](Zone-Config-Loot-Tables#zone-command-loot-tables)
+* [Loot Tables](Zone-Config-Loot-Tables#loot-tables)
 * [Havenport Example .config](Example-.config)
 
 </p>
