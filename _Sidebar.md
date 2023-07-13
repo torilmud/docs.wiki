@@ -66,6 +66,10 @@
   * [templateLoadSingle](Zone-Config#templateloadsingle)
 * [Subzones](Zone-Config#subzones)
 * [Distros](Zone-Config#distros)
+* [Loot Tables](Zone-Config-Loot-Tables#zone-command-lootTables)
+  * [Loot Load Fields](Zone-Config-Loot-Tables#zone-command-loot-load-fields)
+    * [Weights](Zone-Config-Loot-Tables#weights)
+    * [Reward Rules](Zone-Config-Loot-Tables#loot-table-reward-rules)
 * [Havenport Example .config](Example-.config)
 
 </p>
