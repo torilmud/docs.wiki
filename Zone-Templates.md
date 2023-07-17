@@ -155,12 +155,12 @@ This field is used in most zone commands and triggers to define a subset of room
 * **distro**: The name of a distro to use for loading. Defined in the template config file.
 
 ```json
-"loadRooms": {
-  "vnumStart": 98300,
-  "vnumEnd": 98399,
-  "sector": "desert",
-  "subzone": "desert"
-}
+"loadRooms": [
+  {"vnumStart": 98300},
+  {"vnumEnd": 98399},
+  {"sector": "desert"},
+  {"subzone": "desert"}
+]
 ```
 
 In the following example, we load 8 burly sailors from the same command, specifying where and how many to load in the loadRooms array:

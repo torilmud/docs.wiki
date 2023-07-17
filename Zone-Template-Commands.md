@@ -37,11 +37,11 @@ vnums, with some standard gear, a random weapon, and the aggressive flag:
   "command": "load npc",
   "vnum": 98301,
   "quantity": 10,
-  "loadRooms": {
-    "vnumStart": 98300,
-    "vnumEnd": 98350,
-    "sector": "forest"
-  },
+  "loadRooms": [
+    {"vnumStart": 98300},
+    {"vnumEnd": 98350},
+    {"sector": "forest"}
+  ],
   "resetTime": 5,
   "equipment": [98310, 98309, 98311],
   "weapons": [98335, 98336, 98337],
@@ -80,10 +80,10 @@ This loads 10 of 98301 and scatters them throughout a range of rooms:
   "command": "load item",
   "vnum": 98301,
   "quantity": 10,
-  "loadRooms": {
-    "vnumStart": 98300,
-    "vnumEnd": 98350
-    },
+  "loadRooms": [
+    {"vnumStart": 98300},
+    {"vnumEnd": 98350}
+  ],
 }
 ```
 
@@ -174,9 +174,9 @@ The following example will remove NPC 98301 from the rooms 98325 and 98350.
 {
   "command": "remove npc",
   "vnum": 98301,
-  "loadRooms": {
-    "vnums": [98325, 98350]
-  }
+  "loadRooms": [
+    {"vnums": [98325, 98350]}
+  ]
 }
 ```
 
