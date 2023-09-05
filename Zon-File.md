@@ -243,6 +243,11 @@ Enter one of the following for all four.
 | SEASON_HEATSTROKE | 10 _HP loss per tick_ |
 | SEASON_BOILING | 11 _HP Loss per tick_ |
 
+## Zone Descriptions
+
+Zone descriptions may now be added to your zones. These can be seen by players using the `world info <keywords>` command within the game.
+If you wish to add a description to your zone, please see this [page here](https://github.com/torilmud/docs/wiki/ZoneDescriptions).
+
 ## Zone Commands
 
 This is the real body of the zone file, it sets where doors are and what state they're in, what mobs load, objects, who to equip, locked chests, rare loads etc. The other files are like the ingredients for your zone, the zone file puts them all together.
