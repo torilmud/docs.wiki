@@ -14,7 +14,7 @@ Loads one or more NPCs in the zone.
 * **resetTime** (optional): The number of minutes until refreshing the command. Defaults to the zone refresh time. Set this to -1 to prevent an NPC from reloading.
 * **equipment** (optional): An array of item vnums to load on the NPC. These will be automatically worn in the best slots.
 * **weapons** (optional): An array of weapon vnums. At load time, one of the weapons will be selected at random for the NPC.
-* **flags** (optional): The standard flags field. Any NPC flags set here will be set on the NPC at load time.
+* **flags** (optional): The standard flags field. Any NPC flags set here will be set on the NPC at load time in addition to the flags set in the mob file.
 * **leaders** (optional): An array of NPC vnums. This NPC will automatically follow any of those NPCs in the room when loaded.
 * **followers** (optional): An array of NPC vnums. The listed NPCs will automatically follow the NPC loaded by this command in the room upon loading.
 * **lootTables** (optional): An array of loot tables the npc may have. See [Loot Tables](Zone-Config-Loot-Tables#zone-command-loottables) for more information.
