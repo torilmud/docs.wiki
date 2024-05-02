@@ -168,6 +168,8 @@ Sub zones are a new way or expressing arbitrary sections inside of a zone. Each 
 
 Note: Subzones are exclusive to each zone, so even if two zones connect to each other, and both rooms in zone A and zone B are marked with the same sub zone number, the mob will not cross over.
 
+Note 2: With the addition of the new .config and .tpl files, this option has been depreciated in favor of subzones created in the .config file.
+
 ```text
 #70004
 &+RThe Main Road&N~ 
