@@ -1189,6 +1189,7 @@ M [enchant type] [Damage%] [Frequency%] [Modifier] [Duration]
 | ENCHANT_W_ICY | 3 | +2d4 cold damage per hit |
 | ENCHANT_W_SHOCK | 4 | +2d4 electricity damage per hit |
 | ENCHANT_W_SONIC | 5 | +2d4 sonic damage per hit |
+| ENCHANT_W_NECROTC | 5 | +2d4 negative damage per hit |
 | ENCHANT_W_ACID_BURST | 7 | (+10d10 * crit mod of weapon) acid damage on critical hit |
 | ENCHANT_W_FLAMING_BURST | 8 | (+10d10 * crit mod of weapon) fire damage on critical hit |
 | ENCHANT_W_ICY_BURST | 9 | (+10d10 * crit mod of weapon) cold damage on critical hit |
@@ -1209,6 +1210,8 @@ M [enchant type] [Damage%] [Frequency%] [Modifier] [Duration]
 | ENCHANT_W_THUNDERING | 24 | stun |
 | ENCHANT_W_BRILLIANT | 25 | blind |
 | ENCHANT_W_FORCE | 26 | bash |
+| ENCHANT_W_NECROTIC_BURST | 27 | (+10d10 * crit mod of weapon) negative damage on critical hit |
+
 
 ### Damage%
 
