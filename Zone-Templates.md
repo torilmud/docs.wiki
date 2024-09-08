@@ -80,7 +80,7 @@ Each command uses a similar set of fields, but not all properties are available 
 
 The following fields are standard and can be used in any zone command:
 
-* **resetTime**: The amount of time in seconds until this command is executed again. By default, each command will use the zone's reset time, but you can override it by setting this field.
+* **resetTime**: The amount of time in minutes until this command is executed again. By default, each command will use the zone's reset time, but you can override it by setting this field.
 
 * **chance**: The percentage chance from 1-100 that this command will be executed at each reset. If omitted, the default chance is 100%.
 
