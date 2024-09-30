@@ -101,6 +101,10 @@ The items field is commonly used when loading NPCs or filling chests and the lik
 * **chance**: The percentage chance that it will load. Optional. Defaults to 100.
 * **reload**: Controls whether this item can reload after the first execution. Optional. Defaults to `false`.
 * **quantity**: Use this when loading a limited amount of items with a zone command whose quantity is greater than 1. The item will then only load x number of times regardless of how many NPCs are loaded from the command. If left blank, the item will load the same number of times specified in the command quantity. See the second example below.
+* **items**: Allows you to load items into a container on an NPC. This is useful for things like loading a quiver onto an NPC and loading arrows into that quiver. This option uses the `name`, `vnum`, `chance`, and `quantity` options as above. This option is not recursive. You can't load containers into containers into containers, and so on.
+
+Two examples are given below.
+The first is the normal usage of the `items` field to give an item to an NPC.
 
 ```json
   {
@@ -115,6 +119,33 @@ The items field is commonly used when loading NPCs or filling chests and the lik
         }
       ]
     },
+```
+
+The second example shows loading a quiver onto an NPC, then loading arrows into that quiver.
+
+```json
+    {
+      "comment": "a bandit archer",
+      "command": "load npc",
+      "vnum": 49008,
+      "room": 49086,
+      "equipment": [ 49000, 49005, 49009 ],
+      "weapons": [ 49013 ],
+      "items": [
+        {
+          "name": "an elk skin quiver",
+          "vnum": 49019,
+          "reload": "true",
+          "items": [
+            {
+              "name": "a pine wood arrow",
+              "vnum": 49020,
+              "quantity": 75
+            }
+          ]
+        }
+      ]
+    }
 ```
 
 In the next example, we load 8 burly sailors all over the zone. Only one of them has a shiny golden ring that loads at boot though, so by setting the `quantity` on the `item` field to 1, it will limit loading them on just the first sailor. If omitted, it would load 8 of them at boot.
