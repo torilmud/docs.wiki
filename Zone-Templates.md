@@ -95,6 +95,8 @@ The following expanded fields are used in multiple command types.
 ### Items
 
 The items field is commonly used when loading NPCs or filling chests and the like with gear. Unlike the `equipment` and `weapons` fields, items loaded via this field do not repop by default. Generally, use this field for loading gear desirable by PCs, and the others for stock items intended for flavor.
+All `ARMOR` and `WEAPON` type items given to an NPC via this option will attempt to be worn by the NPC unless flagged as `SECRET`. `NOSHOW` flagged items will still be worn to allow for hidden items giving NPCS extra stats/saves/powers/etc.
+Shopkeepers will not attempt to wear anything unless the item has a cost of `0` or is flagged as `NOSELL`. This keeps them from trying to wear the items they're supposed to be selling while still allowing you to equip them with flavor items if you'd like.
 
 * **name**: No use in game, but helpful for commenting the file. Optional.
 * **vnum**: The vnum of the item to load.
