@@ -37,7 +37,7 @@ for loading zone templates, which contain all of the commands used to load NPCs,
 * **resetMode**: The type of zone refresh. Valid options are: `never`, `empty`, `always`.
 * **lastRoom**: The vnum of the highest room in the zone.
 * **description**: The description of your zone when the player uses the `world info <keyword>` command. Optional, but must include this, `keywords`, and `maker` if you wish to use this feature. See this [page](https://github.com/torilmud/docs/wiki/ZoneDescriptions) for more info.
-* **keywords**: A list of keywords players may use to look up your zone. Optional.
+* **keywords**: A list of *lowercase* keywords players may use to look up your zone. Optional.
 * **maker**: The name of the zone writer. Optional.
 * **flags**: A list of zone flags.
 * **palette**: Color palette for the zone.
