@@ -234,9 +234,10 @@ You can set one class in this field.
 | ~~MONK~~      | 7     | INVOKER       | 20    |
 | DRUID         | 8     | ILLUSIONIST   | 21    |
 | SHAMAN        | 9     | BATTLECHANTER | 22    |
-| ~~SORCERER~~  | 10    | ROGUE         | 23    |
+| SORCERER      | 10    | ROGUE         | 23    |
 | NECROMANCER   | 11    | ELEMENTALIST  | 24    |
 | ~~CONJURER~~  | 12    | HEXBLADE      | 25    |
+| WIZARD        | 26    |               |       |
 
 * The classes marked by a ~~strikeout~~ are old classes that generally are not supported anymore, most of their skills have been removed from the game. _**DO NOT USE.**_
 
