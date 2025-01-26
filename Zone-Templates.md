@@ -1,6 +1,6 @@
 # Zone Templates
 
-Zone templates are where zones come alive. A template is a collection of commands and triggers that handle loading NPCs and items throughout the zone. Templates, combined with config files, replace the old `.zon` files.
+Zone templates are where zones come alive. A template is a collection of commands and triggers that handle loading NPCs and items throughout the zone. Templates, combined with config files, replace the old `.zon` files. Zone template files can be organized into folders under your main area's folder. For example, if you have a lot of mob templates for various areas of your zone, you can put them in a folder called Mobs to keep them together from your doors, objects, etc template files. However, this currently only works one level deep meaning you can't organize like <zone_name>/Mobs/Level-1/<template_name>, <zone_name>/Mobs/Level-2/<template_name>, etc.
 
 ## Features
 
