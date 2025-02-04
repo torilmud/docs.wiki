@@ -27,7 +27,7 @@ Since you can also use them in [powers](Pow-File) and procs with SET_CBIT() a fu
 | PROTECT_GOOD | 65536 | "protection from good" | good opponents have a harder time hitting |
 | SLEEP | 131072 | "sleep" | magically slept |
 | SNEAK | 524288 | "sneak" | perm sneak |
-| HIDE | 1048576 | "hide" | perm hide _**(do not use)**_ |
+| HIDE | 1048576 | "hide" | perm hide _**(do not use on objects!)**_ |
 | BARKSKIN | 16777216 | "barkskin" | not sure if it works |
 | INFRAVISION | 33554432 | "infravision" | only use this if the race doesn't have it |
 | LEVITATE | 67108864 | "levitate" | perm levitate |
