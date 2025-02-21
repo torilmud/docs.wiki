@@ -928,6 +928,25 @@ Development of this was abandoned. Don't use it.
 
 ***
 
+#### 49 SHIELD (UNUSED)
+
+TBD
+
+***
+
+#### 50 QUEST (UNUSED)
+
+TBD
+
+***
+
+#### 51 PET CATALOG
+
+Adds a pet to a players pet catalog.
+Usage information coming soon.
+
+***
+
 ## Object Extra Flags
 
 [//]: # (This info is found in 33.json under domains. This section updated as of 5/7/2023.)
