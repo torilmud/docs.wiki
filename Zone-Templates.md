@@ -15,7 +15,6 @@ Zone templates are where zones come alive. A template is a collection of command
 ## Template Fields
 
 * **name**: The name of this template. This name will be used wherever this template is loaded.
-* **resetTime**: The default number of minutes until this zone will be refreshed. This is optional, and overrides the base zone refresh time from the config file for all commands in this template.
 * **commands**: A list of commands to execute when this template is applied and refreshed.
 * **triggers**: A list of triggers to listen for.
 
