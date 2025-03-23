@@ -368,11 +368,11 @@ There are four special command numbers used for zone echoes:
 
 | Cmd# | Description |
 | :--- | :--- |
-| 1000 | Echo in every room flagged INSIDE in the zone (Room Flag INDOORS. Sector indoors does not count) |
-| 1001 | Echo in every room flagged OUTSIDE in the zone (Room Flag INDOORS. Sector indoors does not count) |
-| 1002 | Echo in every room in the zone |
-| 1003 | Echo in the ROOM the mob is in |
-| 1005 | Echo to a specific TARGETED room only (put vnum of room at start of echo string, e.g. "3001 The wind goes whoosh") |
+| 1000 | Echo in every room flagged INSIDE in the zone (Room Flag INDOORS. Sector indoors does not count.) |
+| 1001 | Echo in every room flagged OUTSIDE in the zone (Room Flag OUTSIDE. Sector outdoors does not count.) |
+| 1002 | Echo in every room in the zone. |
+| 1003 | Echo in the ROOM the mob is in. |
+| 1005 | Echo to a specific TARGETED room only (put vnum of room at start of echo string, e.g. "3001 The wind goes whoosh"). |
 
 Use one of these as the command number, and define the echo in the arguments field. [ANSI](Colors) color is allowed (and encouraged) in zone echoes.
 End the echo with "**`\n`**", which signifies a line break. Without it, the lines get all crunched together, it's not a pretty sight.
