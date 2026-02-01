@@ -31,7 +31,7 @@ The *.obj file, or the object file, contains all the items in your zone.
 | [[enchant type]](#enchantment-type) [[Damage%]](#damage) [[Frequency%]](#frequency) [[Modifier]](#modifier) [[Duration]](#duration) | M 25 100 15 -4 2 |
 | [POWER:](Pow-File) (Optional power line. Only if the object has one assigned) | POWER: Torms Blessing, Torms Strength |
 | [RESIST:](#resistances) (Optional resistances line.) | RESIST: melee 5, negative 5, elemental 5, Slash 2, Psi 3, fire 7 |
-| [AFFECTS:](Affect-Flags#full-affect-flag-list) name, name, name | AFFECTS: haste, protection from cold, no sleep|
+| [AFFECTS:](Affect-Flags#full-affect-flag-list) name, name, name | AFFECTS: haste, protection from cold, no sleep |
 | [FLAGS:](#object-extra-flags) name, name, name | FLAGS: no drop, no burn, bless |
 | [WEAR:](#object-wear-flags) name, name | WEAR: take, wield |
 | [ANTI:](#object-anti-flags) name, name, name | ANTI: thief, warrior, moon elf |
@@ -181,78 +181,78 @@ Melee weapons that you can `wield` and use to attack when in combat.
 * **Value[2]** Size of damage dice
 * **Value[3]** Attack type:
 
-| Value | CATEGORY | Message type| Related Skill| Notes|
+| Value | CATEGORY | Message type | Related Skill | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-|2 |Slash |"whip/whips"|1h/2h Misc|used to be "whip/whips", now "slash/slashes"|
-|3 |Slash |"slash/slashes"|1h/2h Slashing|
-|6 |Bludgeon| "crush/crushes"|1h/2h Bludgeon|used to be "crush/crushes", now "bludgeon/bludgeons"|
-|7 |Bludgeon |"pound/pounds"|1h/2h Bludgeon|used to be "pound/pounds", now "bludgeon/bludgeons"|
-|11| Pierce| "pierce/pierces"|1h/2h Piercing|
-|4 |Unknown| "crush/crushes"|1h/2h Bludgeon|These no longer work|
-|5 |Unknown| "crush/crushes"|1h/2h Bludgeon|properly. Now they only|
-|1 |Unknown|"whip/whips"|1h/2h Misc|display **"hit/hits"** as an attack|
-|8 |Unknown|"claw/claws"|1h/2h Misc|verb, rather than|
-|9 |Unknown|"claw/claws"|1h/2h Misc|their original attack|
-|10 |Unknown|"bite/bites"|1h/2h Misc| verbs. Don't use them.|
+| 2 | Slash | "whip/whips" | 1h/2h Misc | used to be "whip/whips", now "slash/slashes" |
+| 3 | Slash | "slash/slashes" | 1h/2h Slashing | |
+| 6 | Bludgeon | "crush/crushes" | 1h/2h Bludgeon | used to be "crush/crushes", now "bludgeon/bludgeons" |
+| 7 | Bludgeon | "pound/pounds" | 1h/2h Bludgeon | used to be "pound/pounds", now "bludgeon/bludgeons" |
+| 11 | Pierce | "pierce/pierces" | 1h/2h Piercing | |
+| 4 | Unknown | "crush/crushes" | 1h/2h Bludgeon | These no longer work |
+| 5 | Unknown | "crush/crushes" | 1h/2h Bludgeon | properly. Now they only |
+| 1 | Unknown | "whip/whips" | 1h/2h Misc | display **"hit/hits"** as an attack |
+| 8 | Unknown | "claw/claws" | 1h/2h Misc | verb, rather than |
+| 9 | Unknown | "claw/claws" | 1h/2h Misc | their original attack |
+| 10 | Unknown | "bite/bites" | 1h/2h Misc | verbs. Don't use them. |
 
 * **Value[4]** Weapon Type:
 
-| Value| Simple Weapons | Crit Range| Crit Multiplier|
+| Value | Simple Weapons | Crit Range | Crit Multiplier |
 | :--- | :--- | :--- | :--- |
-|1 |Gauntlet |3% |x2|
-|2 |Gauntlet, spiked |3% |x2|
-|3 |Dagger |6% |x2|
-|4 |Dagger, throwing |3% |x3|
-|5 |Mace, light |3% |x2|
-|6 |Sickle |3% |x2|
-|7 |Club |3% |x2|
-|8 |Mace, heavy |3%| x2|
-|9 |Morningstar |5% |x2|
-|10 |Spear, short |3% |x2|
-|11 |Spear, long |3% |x3|
-|12 |Quarterstaff |3% |x2|
-|13 |Spear |3% |x3|
-|14 |Crossbow, heavy |6%| x2|
-|15 |Crossbow, light |6% |x2|
-|16 |Dart |3% |x2|
-|17 |Javelin |3% |x2|
-|18 |Sling |3% |x2|
+| 1 | Gauntlet | 3% | x2 |
+| 2 | Gauntlet, spiked | 3% | x2 |
+| 3 | Dagger | 6% | x2 |
+| 4 | Dagger, throwing | 3% | x3 |
+| 5 | Mace, light | 3% | x2 |
+| 6 | Sickle | 3% | x2 |
+| 7 | Club | 3% | x2 |
+| 8 | Mace, heavy | 3% | x2 |
+| 9 | Morningstar | 5% | x2 |
+| 10 | Spear, short | 3% | x2 |
+| 11 | Spear, long | 3% | x3 |
+| 12 | Quarterstaff | 3% | x2 |
+| 13 | Spear | 3% | x3 |
+| 14 | Crossbow, heavy | 6% | x2 |
+| 15 | Crossbow, light | 6% | x2 |
+| 16 | Dart | 3% | x2 |
+| 17 | Javelin | 3% | x2 |
+| 18 | Sling | 3% | x2 |
 
-| Value| Martial Weapons | Crit Range | Crit Multiplier|
+| Value | Martial Weapons | Crit Range | Crit Multiplier |
 | :--- | :--- | :--- | :--- |
-|19 |Axe, throwing |3% |x2|
-|20 |Hammer, throwing |3% |x2|
-|21 |Hammer, light |3%| x2|
-|22 |Handaxe |3%| x3|
-|23 |Kukri |9% |x2|
-|24 |Pick, light |3% |x4|
-|25 |Sap |3% |x2|
-|26 |Shortsword |6% |x2|
-|27 |Battleaxe |3% |x3|
-|28 |Flail |3% |x2|
-|29 |Longsword |6% |x2|
-|30 |Pick, heavy |3% |x4|
-|31 |Rapier |9% |x2|
-|32 |Scimitar |9% |x2|
-|33 |Trident |3% |x2|
-|34 |Warhammer |3% |x3|
-|35 |Falchion |9% |x2|
-|36 |Glaive |3% |x3|
-|37 |Greataxe |3% |x3|
-|38 |Greatclub |3% |x2|
-|39 |Flail, heavy |6% |x2|
-|40 |Greatsword |6%| x2|
-|41 |Maul |2% |x5|
-|42 |Guisarme| 4% |x3|
-|43 |Halberd |4% |x3|
-|44 |Polearm |4% |x3|
-|45 |Lance |4% |x3|
-|46 |Ranseur |4% |x3|
-|47 |Scythe |3% |x4|
-|48 |Longbow |3% |x3|
-|49 |Longbow, composite |3% |x3|
-|50 |Shortbow |3% |x3|
-|51 |Shortbow, composite |3% |x3|
+| 19 | Axe, throwing | 3% | x2 |
+| 20 | Hammer, throwing | 3% | x2 |
+| 21 | Hammer, light | 3% | x2 |
+| 22 | Handaxe | 3% | x3 |
+| 23 | Kukri | 9% | x2 |
+| 24 | Pick, light | 3% | x4 |
+| 25 | Sap | 3% | x2 |
+| 26 | Shortsword | 6% | x2 |
+| 27 | Battleaxe | 3% | x3 |
+| 28 | Flail | 3% | x2 |
+| 29 | Longsword | 6% | x2 |
+| 30 | Pick, heavy | 3% | x4 |
+| 31 | Rapier | 9% | x2 |
+| 32 | Scimitar | 9% | x2 |
+| 33 | Trident | 3% | x2 |
+| 34 | Warhammer | 3% | x3 |
+| 35 | Falchion | 9% | x2 |
+| 36 | Glaive | 3% | x3 |
+| 37 | Greataxe | 3% | x3 |
+| 38 | Greatclub | 3% | x2 |
+| 39 | Flail, heavy | 6% | x2 |
+| 40 | Greatsword | 6% | x2 |
+| 41 | Maul | 2% | x5 |
+| 42 | Guisarme | 4% | x3 |
+| 43 | Halberd | 4% | x3 |
+| 44 | Polearm | 4% | x3 |
+| 45 | Lance | 4% | x3 |
+| 46 | Ranseur | 4% | x3 |
+| 47 | Scythe | 3% | x4 |
+| 48 | Longbow | 3% | x3 |
+| 49 | Longbow, composite | 3% | x3 |
+| 50 | Shortbow | 3% | x3 |
+| 51 | Shortbow, composite | 3% | x3 |
 
 | Value | Exotic Weapons | Crit Range| Crit Multiplier|
 | :--- | :--- | :--- | :--- |
@@ -447,10 +447,10 @@ Bags, boxes, chests etc. Anything you can put items inside of or get items out o
 
 | | |
 | :--- | :--- |
-|CLOSEABLE |1|
-|CLOSED |4|
-|LOCKED |8|
-|PICKPROOF |16|
+| CLOSEABLE | 1 |
+| CLOSED | 4 |
+| LOCKED | 8 |
+| PICKPROOF | 16 |
 
 * **Value[2]** Key: The item-number of the object which can open this. -1 means no lockability.
 * **Value[3]** DO NOT USE: Internal use for Corpses that must "rot".
@@ -722,18 +722,19 @@ A container that holds ammunition for bows and crossbows.
 
 | | |
 | :--- | :--- |
-|CLOSEABLE |1|
-|CLOSED |4|
-|LOCKED |8|
-|PICKPROOF |16|
+| CLOSEABLE | 1 |
+| CLOSED | 4 |
+| LOCKED | 8 |
+| PICKPROOF | 16 |
 
 * **Value[2]** Key Number (-1 for no lockability)
 * **Value[3]** Type of Quiver
 
 | | |
 | :--- | :--- |
-|1|arrows|
-|2|crossbow bolts & thrown weapons|
+| 78 | arrows |
+| 79 | crossbow bolts |
+| 80 | bullets |
 
 ***
 
