@@ -17,10 +17,10 @@ _**Example:**_
 
 ## List of ACT Flags
 
-| Flag Name | Bit Value | Bit # | Human Readable| Comments |
+| Flag Name | Bit Value | Bit # | Human Readable | Comments |
 | :--- | :--- | :--- | :--- | :--- |
 | SENTINEL | 2 | 2 | "sentinel" | Mob will not wander on it's own |
-| SCAV | 4 | 3 | "scavenger"  | Mob will pick up stuff lying around, fumbled weapons, etc |
+| SCAV | 4 | 3 | "scavenger" | Mob will pick up stuff lying around, fumbled weapons, etc |
 | PRETEND IS PC | 8 | 4 | "pretend is pc" | Mob will behave exactly like a pc |
 | NICE THIEF | 16 | 5 | "nice thief" | Set if a thief should NOT be killed |
 | AGG | 32 | 6 | "aggressive" | Set if automatic attack on PC's |
@@ -47,7 +47,7 @@ _**Example:**_
 | MOUNT | 134217728 | 28 | "mount" | MOB is a player mount |
 | AGGRESSIVE EVILRACE | 268435456 | 29 | "aggressive evilrace" | Aggressive towards evil races |
 | AGGRESSIVE GOODRACE | 536870912 | 30 | "aggressive goodrace" | Aggressive towards good races |
-| HUNTER | 1073741824 | 31 | "hunter" | Hunt mode, disregards sentinel until target is dead or mob cant find a trace|
+| HUNTER | 1073741824 | 31 | "hunter" | Hunt mode, disregards sentinel until target is dead or mob can't find a trace |
 | AGGRESSIVE OUTCAST | 2147483648 | 32 | "aggressive outcast" | Aggressive towards outcasts |
 | UNDEAD | 4294967296 | 33 | "undead" | Mob is Undead. This flag is set automatically to mobs with an undead race, or any mob with the keyword undead. This means you should not set it. |
 | AUTO_HUNT | | 34 | "auto hunt" | See below. |
@@ -57,5 +57,5 @@ _**Example:**_
 
 | Flag Name | These can only be set using the method 2 [detailed above](https://github.com/torilmud/docs/wiki/Mob-Act#method-2-flag-line) |
 | :--- | :--- |
-| AUTO_HUNT | new mob flag that will add all players inside of the mob's zone to their memory. If the mob is also flagged as a hunter, they will automatically start hunting. Note that they only add into their memory those players that they would be aggressive to according to their flags, like AGG_EVIL, AGG_GOODRACE and related flags. |
+| AUTO_HUNT | new mob flag that will add all players inside of the mob's zone to their memory. If the mob is also flagged as a `hunter`, they will automatically start hunting. Note that they only add into their memory those players that they would be aggressive to according to their flags, like `AGG_EVIL`, `AGG_GOODRACE` and related flags. |
 | STAY_SUBZONE | new mob flag that will ensure the mob is confined to the [subzone](Wld-File#subzone) it's loaded in. |
